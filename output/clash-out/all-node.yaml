@@ -101,42 +101,13 @@ dns:
 hosts: {}
 ipv6: false
 proxies:
-- name: 美国|US|🇺🇸|115ms|
-  network: ws
+- name: 美国|US|🇺🇸|73ms|
   port: 443
-  server: 185.18.250.2
-  servername: worker3.cidayo573832.workers.dev
-  sni: worker3.cidayo573832.workers.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: e7678bcb-be0c-4275-aa1d-6298324a003e
-  ws-opts:
-    headers:
-      Host: worker3.cidayo573832.workers.dev
-    path: /ZSwEHuFy9lC7zgDp
-- cipher: chacha20-ietf-poly1305
-  name: 美国|US|🇺🇸|115ms|-[1]
-  password: G5p6ww4o67HB
-  port: 443
-  server: 108.181.9.202
-  type: ss
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  host: www.cloudflare.com
-  name: 美国|US|🇺🇸|120ms|
-  port: 443
-  reality-opts:
-    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
-    short-id: 446efed1ff571486
-  server: 38.145.220.193
-  servername: www.cloudflare.com
+  server: 172.64.68.89
   skip-cert-verify: true
-  tfo: false
   tls: true
-  type: vless
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
-- name: 美国|US|🇺🇸|120ms|-[1]
+  type: http
+- name: 美国|US|🇺🇸|86ms|
   network: ws
   packet-encoding: xudp
   port: 80
@@ -151,113 +122,80 @@ proxies:
       User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; WAS-LX3 Build/HUAWEIWAS-LX3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
     path: /PRqCczzbfWhvkKK6
   xudp: true
-- cipher: rc4-md5
-  name: 美国|US|🇺🇸|120ms|-[2]
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 79.110.54.250
-  type: ss
-- client-fingerprint: chrome
-  name: 美国|US|🇺🇸|125ms|
-  network: ws
-  packet-encoding: xudp
-  port: 2053
-  server: 162.159.236.234
-  servername: jghj-4yv.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: jghj-4yv.pages.dev
-    path: /favs/proxyip=ProxyIP.US.CMLiussss.net
-- client-fingerprint: chrome
-  name: 美国|US|🇺🇸|126ms|
-  network: ws
-  packet-encoding: xudp
-  port: 2083
-  server: 162.159.158.225
-  servername: jghj-4yv.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: jghj-4yv.pages.dev
-    path: /season/game/proxyip=ProxyIP.US.CMLiussss.net
-- client-fingerprint: chrome
-  name: 美国|US|🇺🇸|126ms|-[1]
-  network: ws
-  packet-encoding: xudp
-  port: 2053
-  server: 104.17.160.163
-  servername: jghj-4yv.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: jghj-4yv.pages.dev
-    path: /app/api/proxyip=ProxyIP.US.CMLiussss.net
-- client-fingerprint: chrome
-  name: 美国|US|🇺🇸|132ms|
-  network: ws
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  host: www.amd.com
+  name: 美国|US|🇺🇸|100ms|
   port: 443
-  server: 104.19.56.65
-  servername: senflarelink-node-wvu0gh.pages.dev
-  sni: senflarelink-node-wvu0gh.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-wvu0gh.pages.dev
-    path: /
-- name: 美国|US|🇺🇸|133ms|
-  network: ws
-  port: 443
-  server: 104.17.154.249
-  servername: senflarelink-node-kcf6kb.pages.dev
+  reality-opts:
+    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
+    short-id: 99d2b87fbd
+  server: 18.144.176.31
+  servername: www.amd.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  uuid: 8251213a-d8d8-4386-990e-eb278943292d
+- alterId: 0
+  cipher: auto
+  name: 美国|US|🇺🇸|103ms|
+  network: tcp
+  port: 41740
+  server: 38.209.115.187
+  tls: false
+  type: vmess
+  uuid: 2afede5a-ff2d-4c98-8767-1849e34aa9d0
+- cipher: chacha20-ietf-poly1305
+  name: 美国|US|🇺🇸|104ms|
+  password: G5p6ww4o67HB
+  port: 443
+  server: 108.181.9.202
+  tfo: false
+  type: ss
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  host: www.cloudflare.com
+  name: 美国|US|🇺🇸|115ms|
+  port: 443
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
+  server: 38.145.220.193
+  servername: www.cloudflare.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+- alterId: 0
+  cipher: auto
+  name: 美国|US|🇺🇸|138ms|
+  network: ws
+  port: 20244
+  server: 154.9.249.77
+  tls: false
+  type: vmess
+  uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
   ws-opts:
     headers:
-      Host: senflarelink-node-kcf6kb.pages.dev
-    path: /
-- cipher: aes-256-gcm
-  name: 美国|US|🇺🇸|139ms|
-  password: itzvpn@321
-  port: 8388
-  server: 40.160.86.43
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 美国|US|🇺🇸|141ms|
-  password: 'null'
+      Host: 154.9.249.77
+    path: /b085d8e6
+- name: 美国|US|🇺🇸|153ms|
   port: 9002
-  server: 138.199.35.199
-  skip-cert-verify: true
-  sni: 138.199.35.199
-  tls: true
-  type: http
-  username: 'null'
-- name: 美国|US|🇺🇸|142ms|
-  password: None
-  port: 9002
-  server: 138.199.35.219
+  server: 138.199.35.201
   skip-cert-verify: true
   tfo: false
   tls: true
   type: http
-  username: 'null'
-- name: 美国|US|🇺🇸|142ms|-[1]
+- name: 美国|US|🇺🇸|156ms|
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
+- name: 美国|US|🇺🇸|157ms|
   password: ''
   port: 9002
   server: 138.199.35.203
@@ -266,49 +204,83 @@ proxies:
   type: http
   udp: true
   username: ''
-- name: 美国|US|🇺🇸|144ms|
+- name: 美国|US|🇺🇸|156ms|-[1]
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
+- alterId: 0
+  cipher: auto
+  name: 美国|US|🇺🇸|163ms|
+  network: ws
+  port: 443
+  server: us032012.westmgreen.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vmess
+  uuid: 013e4b3d-8cdc-4e94-ba9e-6bf1484dbc65
+  ws-opts:
+    path: /wes
+- client-fingerprint: random
+  host: www.microsoft.com
+  name: 美国|US|🇺🇸|168ms|
+  port: 443
+  reality-opts:
+    public-key: QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw
+    short-id: 85338d3f6157600a
+  server: us02.dedione.mirrorspeed.com
+  servername: www.microsoft.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: a0cbcae7-53b0-5972-a140-c896694207c2
+- cipher: aes-256-gcm
+  name: 美国|US|🇺🇸|209ms|
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.40.57.133
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 美国|US|🇺🇸|209ms|-[1]
+  password: TyWIy6paiFUX
+  port: 443
+  server: 38.99.82.34
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  host: gateway.icloud.com
+  name: 美国|US|🇺🇸|219ms|
+  port: 443
+  reality-opts:
+    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
+    short-id: b55cf7eaff554a3d
+  server: 38.76.150.25
+  servername: gateway.icloud.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
+- name: 美国|US|🇺🇸|159ms|
   password: 'null'
   port: 9002
-  server: 138.199.35.201
+  server: 138.199.35.198
   skip-cert-verify: true
-  sni: 138.199.35.201
+  sni: 138.199.35.198
   tls: true
   type: http
   username: 'null'
-- client-fingerprint: chrome
-  name: 美国|US|🇺🇸|150ms|
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 104.17.53.247
-  servername: senflarelink-node-7uv.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-7uv.pages.dev
-    path: /
-- client-fingerprint: chrome
-  name: 美国|US|🇺🇸|150ms|-[1]
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 172.67.76.35
-  servername: jghj-4yv.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: jghj-4yv.pages.dev
-    path: /redirect.html/proxyip=ProxyIP.US.CMLiussss.net
 - client-fingerprint: random
   flow: xtls-rprx-vision
   host: cloudflare.com
-  name: 美国|US|🇺🇸|178ms|
+  name: 美国|US|🇺🇸|249ms|
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -320,23 +292,45 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 美国|US|🇺🇸|186ms|
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: us010.fjolskylduoryggisverndar.com
+- name: 美国|US|🇺🇸|153ms|-[1]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.220
   skip-cert-verify: true
   tfo: false
-  type: anytls
-- cipher: aes-256-gcm
-  name: 美国|US|🇺🇸|191ms|
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.40.57.138
+  tls: true
+  type: http
+  username: 'null'
+- name: 美国|US|🇺🇸|270ms|
+  password: 7791bb300c8e7840b29e95b062148425
+  port: 8444
+  server: 154.23.160.126
+  skip-cert-verify: true
+  sni: 154.23.160.126
+  type: trojan
+- name: 墨西哥|MX|🇲🇽|289ms|
+  port: 999
+  server: 82.153.3.107
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: http
+- cipher: chacha20-ietf-poly1305
+  name: 美国|US|🇺🇸|289ms|
+  password: H12pAAJYL
+  port: 443
+  server: 108.181.133.138
+  type: ss
+- cipher: rc4-md5
+  name: 美国|US|🇺🇸|137ms|
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 107.151.182.197
   type: ss
 - client-fingerprint: random
   flow: xtls-rprx-vision
   host: cloudflare.com
-  name: 美国|US|🇺🇸|190ms|
+  name: 美国|US|🇺🇸|340ms|
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -348,38 +342,338 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: 美国|US|🇺🇸|208ms|
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.40.57.138
+  type: ss
 - client-fingerprint: random
   flow: xtls-rprx-vision
   host: cloudflare.com
-  name: 美国|US|🇺🇸|193ms|
+  name: 美国|US|🇺🇸|348ms|
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 38.121.43.102
+  server: 38.91.106.247
   servername: cloudflare.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: 美国|US|🇺🇸|210ms|
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.40.57.133
-  type: ss
-- name: 美国|US|🇺🇸|211ms|
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+- name: 加拿大|CA|🇨🇦|349ms|
+  port: 9443
+  server: 149.57.28.9
+  skip-cert-verify: true
+  sni: 149.57.28.9
+  tls: true
+  type: http
+- auth: d91XKJU2awhSJj-b67lPDD5I
+  name: 美国|US|🇺🇸|354ms|
+  password: d91XKJU2awhSJj-b67lPDD5I
   port: 443
-  server: us014.fjolskylduoryggisverndar.com
+  server: starlink-fus6.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: MxVP5vREzh_ugO-cdR8F7udW
+  name: 美国|US|🇺🇸|367ms|
+  password: MxVP5vREzh_ugO-cdR8F7udW
+  port: 443
+  server: starlink-fus3.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: 美国|US|🇺🇸|411ms|
+  password: test123
+  port: 1080
+  server: 23.158.200.158
   skip-cert-verify: true
   tfo: false
-  type: anytls
+  type: socks5
+  username: test123
+- name: 美国|US|🇺🇸|274ms|
+  password: tta09q3b
+  port: 62000
+  server: 23.230.200.136
+  skip-cert-verify: true
+  tfo: false
+  type: socks5
+  username: uqywawrz
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  host: www.microsoft.com
+  name: 日本|JP|🇯🇵|446ms|
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  server: 158.101.151.157
+  servername: www.microsoft.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 德国|DE|🇩🇪|448ms|
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 34.241.13.130
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 德国|DE|🇩🇪|464ms|
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-de8824.shopingggg.ir
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 荷兰|NL|🇳🇱|467ms|
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 82.38.31.61
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 德国|DE|🇩🇪|468ms|
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.209.100.119
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 德国|DE|🇩🇪|467ms|
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: leviko-de1835.shopingggg.ir
+  type: ss
+- cipher: rc4-md5
+  name: 美国|US|🇺🇸|114ms|
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 79.110.54.250
+  type: ss
+- name: 墨西哥|MX|🇲🇽|484ms|
+  password: DJy1T0dt
+  port: 42000
+  server: 144.225.47.82
+  skip-cert-verify: true
+  tfo: false
+  type: socks5
+  username: Tek2x6av
+- cipher: chacha20-ietf-poly1305
+  name: 法国|FR|🇫🇷|485ms|
+  password: ySGkGhr2sKHV
+  port: 443
+  server: leviko-fr2471.shopingggg.ir
+  type: ss
+- cipher: aes-256-gcm
+  name: 法国|FR|🇫🇷|514ms|
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-fr0994.shopingggg.ir
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 荷兰|NL|🇳🇱|515ms|
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: leviko-nl9195.shopingggg.ir
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: 美国|US|🇺🇸|521ms|
+  password: Elysia20009=
+  port: 8001
+  server: disp.oxylabs.io
+  skip-cert-verify: true
+  tfo: false
+  type: socks5
+  username: user-disp_7bfce1e5
+- name: 德国|DE|🇩🇪|523ms|
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  port: 443
+  server: 45.139.196.56
+  sni: edge1.oneokser.com
+  type: hysteria2
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 德国|DE|🇩🇪|525ms|
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 15.237.186.144
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 奥地利|AT|🇦🇹|530ms|
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-at4270.shopingggg.ir
+  tfo: false
+  type: ss
+- name: 荷兰|NL|🇳🇱|531ms|
+  password: 9acefc01-f649-42f8-a09e-9d62414f140b
+  port: 443
+  ports: 443
+  server: 146.103.102.187
+  skip-cert-verify: true
+  sni: docs.blog-forme.ru
+  tfo: false
+  type: hysteria2
+- cipher: chacha20-ietf-poly1305
+  name: 西班牙|ES|🇪🇸|531ms|
+  password: WSyL4XTwNsdv
+  port: 443
+  server: 108.181.121.178
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 德国|DE|🇩🇪|537ms|
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 34.245.102.218
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- name: 德国|DE|🇩🇪|540ms|
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  port: 443
+  server: 45.139.196.53
+  sni: us.oneokser.com
+  type: hysteria2
+  udp: true
+- cipher: aes-256-gcm
+  name: 意大利|IT|🇮🇹|539ms|
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-it5734.shopingggg.ir
+  type: ss
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 荷兰|NL|🇳🇱|547ms|
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
+    short-id: 76fcb5564b425e62
+  server: 144.124.236.237
+  servername: nl1.nfnpx.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- client-fingerprint: chrome
+  name: 美国|US|🇺🇸|549ms|
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+  server: 5.8.93.203
+  servername: melious.ai
+  sni: melious.ai
+  tls: true
+  type: vless
+  udp: true
+  uuid: 84f81436-fd50-4dc3-a129-a98e0b34462e
+  xhttp-opts:
+    host: melious.ai
+    mode: auto
+    path: /
+- cipher: aes-256-gcm
+  name: 新加坡|SG|🇸🇬|572ms|
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-sg1123.shopingggg.ir
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 德国|DE|🇩🇪|574ms|
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.209.65.214
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: 美国|US|🇺🇸|227ms|
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 138.199.42.68
+  type: ss
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 美国|US|🇺🇸|586ms|
+  network: ws
+  port: 443
+  server: t2.w-8.de5.net
+  servername: t2.w-8.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
+  ws-opts:
+    headers:
+      Host: t2.w-8.de5.net
+    path: /cAZEFdwMKxCQ5Ururch94
+    v2ray-http-upgrade: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  host: betmenvpn.store
+  name: 德国|DE|🇩🇪|615ms|
+  port: 443
+  reality-opts:
+    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
+    short-id: 29ec2393169cc890
+  server: 201.4.100.9
+  servername: betmenvpn.store
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+- grpc-opts:
+    grpc-service-name: lqf494l6wg00q71y
+  name: 芬兰|FI|🇫🇮|616ms|
+  network: grpc
+  port: 443
+  server: 187.55.160.179
+  servername: alder-fen.cdn.cachefleet.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7ea64823-220c-470d-80f4-ee157299e41f
+- grpc-opts:
+    grpc-service-name: lqf494l6wg00q71y
+  name: 芬兰|FI|🇫🇮|617ms|
+  network: grpc
+  port: 443
+  server: 187.55.160.3
+  servername: heron-glade.cdn.cachefleet.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: beba0174-8eaa-4061-b1db-ef1481a9b296
+- name: 美国|US|🇺🇸|467ms|
+  password: ''
+  port: 9443
+  server: 152.233.50.145
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
 - client-fingerprint: random
   flow: xtls-rprx-vision
   host: www.apple.com
-  name: 美国|US|🇺🇸|219ms|
+  name: 美国|US|🇺🇸|335ms|
   path: /
   port: 443
   reality-opts:
@@ -392,208 +686,276 @@ proxies:
   tls: true
   type: vless
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- client-fingerprint: chrome
-  name: 美国|US|🇺🇸|229ms|
-  network: ws
-  packet-encoding: xudp
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: api.v1.StreamService
+  name: 瑞典|SE|🇸🇪|631ms|
+  network: grpc
   port: 443
-  server: 172.66.129.65
-  servername: jghj-4yv.pages.dev
+  reality-opts:
+    public-key: shReJB9qcFJwR2jR0CElV3nrLVsxbi6DCQhA2nBLN3Q
+    short-id: d1a124bd123d6fd6
+  server: 88.216.130.52
+  servername: cloud.on3ok.com
+  skip-cert-verify: false
+  sni: cloud.on3ok.com
   tls: true
   type: vless
   udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: jghj-4yv.pages.dev
-    path: /documents/sort/proxyip=ProxyIP.US.CMLiussss.net
-- alpn:
-  - http/1.1
-  name: 美国|US|🇺🇸|104ms|
-  network: ws
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+- cipher: chacha20-ietf-poly1305
+  name: 西班牙|ES|🇪🇸|539ms|
+  password: qItG8SueYQcP
   port: 443
-  server: 188.114.98.0
-  servername: farsnewsir.pages.dev
+  server: 108.181.121.170
+  type: ss
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 瑞典|SE|🇸🇪|649ms|
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc
+    short-id: ''
+  server: 136.148.219.215
+  servername: samtalsrum.mooo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
+  xudp: true
+- flow: xtls-rprx-vision
+  name: 日本|JP|🇯🇵|498ms|
+  port: 443
+  server: 64.110.117.244
+  servername: oracle.hdgame.top
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  ws-opts:
-    headers:
-      Host: farsnewsir.pages.dev
-- client-fingerprint: chrome
-  name: 美国|US|🇺🇸|141ms|-[1]
-  network: ws
+  uuid: 6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d
+- alpn:
+  - h2
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: assets0949de8b9829
+  name: 英国|GB|🇬🇧|658ms|
+  network: grpc
   port: 443
-  server: 104.19.58.37
-  servername: senflarelink-node-npq9cm.pages.dev
-  sni: senflarelink-node-npq9cm.pages.dev
+  server: 45.61.138.145
+  servername: lond-1.turbo-tunnel.com
+  skip-cert-verify: true
+  tfo: false
   tls: true
   type: vless
+  uuid: afaa13a7-f578-4d29-9396-caf1cc7fe49b
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ajv
+  name: 芬兰|FI|🇫🇮|664ms|
+  network: grpc
+  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
+  port: '443'
+  server: 31.77.138.59
+  skip-cert-verify: false
+  sni: fl.global-cdn.org
+  type: trojan
   udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-npq9cm.pages.dev
-    path: /
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  host: cdn.jsdelivr.net
+  name: 德国|DE|🇩🇪|665ms|
+  port: 3444
+  reality-opts:
+    public-key: -pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc
+    short-id: ee51be1a0a1a8ca7
+  server: 151.244.72.56
+  servername: cdn.jsdelivr.net
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: ec55cce3-9349-42a5-a90e-75755f636a4a
+- name: 德国|DE|🇩🇪|665ms|-[1]
+  obfs: salamander
+  obfs-password: sKt8jyHeuoAfPlYZqNqULtZAknPZatHF
+  password: /ePbb0p3SYbaNNNHIaV+f9jineCeAv0h
+  port: 8444
+  ports: 8444
+  server: 151.244.72.56
+  skip-cert-verify: true
+  sni: n-eu-kdcs.cedarloopsync.com
+  tfo: false
+  type: hysteria2
 - cipher: aes-256-gcm
-  name: 美国|US|🇺🇸|126ms|-[2]
+  name: 美国|US|🇺🇸|141ms|
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 95.215.201.18
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 美国|US|🇺🇸|152ms|
-  password: TyWIy6paiFUX
-  port: 443
-  server: 38.99.82.34
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 美国|US|🇺🇸|153ms|
-  password: H12pAAJYL
-  port: 443
-  server: 108.181.133.138
-  type: ss
-- name: 美国|US|🇺🇸|312ms|
-  password: ''
-  port: 9443
-  server: 152.233.50.145
+- name: 未知|UNKNOWN|🏳️|676ms|
+  password: freeuser1
+  port: 9251
+  server: ma1-gb.freeconnect.link
   skip-cert-verify: true
+  tfo: false
   tls: true
   type: http
-  udp: true
-  username: ''
-- client-fingerprint: chrome
-  name: 美国|US|🇺🇸|318ms|
-  network: ws
+  username: freeuser1
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 德国|DE|🇩🇪|465ms|
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   port: 443
-  server: 104.168.152.26
-  servername: senflarelink-node-7mofj4.pages.dev
-  sni: senflarelink-node-7mofj4.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-7mofj4.pages.dev
-    path: /
-- client-fingerprint: chrome
-  name: 美国|US|🇺🇸|192ms|
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 104.16.66.53
-  servername: senflarelink-node-x0ud9q.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-x0ud9q.pages.dev
-    path: /
-- cipher: rc4-md5
-  name: 美国|US|🇺🇸|348ms|
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 138.199.42.68
+  server: 18.132.35.164
+  tfo: false
   type: ss
+- name: 美国|US|🇺🇸|153ms|-[2]
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
 - client-fingerprint: chrome
-  name: 美国|US|🇺🇸|378ms|
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 188.255.156.218
-  servername: senflarelink-node-nwz76h.pages.dev
+  flow: xtls-rprx-vision
+  name: 德国|DE|🇩🇪|683ms|
+  port: 3444
+  reality-opts:
+    public-key: -pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc
+    short-id: ee51be1a0a1a8ca7
+  server: n-eu-kdcs.cedarloopsync.com
+  servername: cdn.jsdelivr.net
   tls: true
   type: vless
   udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-nwz76h.pages.dev
-    path: /
-- client-fingerprint: random
+  uuid: ec55cce3-9349-42a5-a90e-75755f636a4a
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  host: cloudflare.com
-  name: 美国|US|🇺🇸|169ms|
+  name: 未知|UNKNOWN|🏳️|685ms|
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 38.91.106.247
+  server: 186.190.215.12
   servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: chacha20-ietf-poly1305
+  name: 瑞士|CH|🇨🇭|688ms|
+  password: ncIkubmoDGslAA
+  port: 443
+  server: 208.69.78.133
+  type: ss
+- name: 美国|US|🇺🇸|163ms|-[1]
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: us010.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  tfo: false
+  type: anytls
+- alterId: 0
+  cipher: auto
+  name: 德国|DE|🇩🇪|691ms|
+  network: ws
+  port: 7777
+  server: 62.60.217.179
+  tls: false
+  type: vmess
+  uuid: 27848739-7e62-4138-9fd3-938a63964b6b
+  ws-opts:
+    path: /Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY
+- flow: xtls-rprx-vision
+  host: direct.tkteam-shop.com
+  name: 德国|DE|🇩🇪|692ms|
+  port: 8080
+  server: 2.31.216.133
+  servername: direct.tkteam-shop.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: 德国|DE|🇩🇪|392ms|
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-de8824.shopingggg.ir
-  sub_tag: A004-260618
+  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
+- alpn:
+  - h2
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: mobile.api.Event
+  name: 塞尔维亚|RS|🇷🇸|693ms|
+  network: grpc
+  port: 443
+  server: 150.40.126.39
+  servername: store-s73x.sagereef.org
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+- cipher: rc4-md5
+  name: 美国|US|🇺🇸|144ms|
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 23.251.121.242
+  type: ss
+- name: 德国|DE|🇩🇪|539ms|
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  port: 443
+  server: 45.139.196.59
+  sni: proxy.oneokser.com
+  type: hysteria2
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 瑞士|CH|🇨🇭|699ms|
+  password: ncIkubmoDGslAA
+  port: 443
+  server: leviko-ch0902.shopingggg.ir
   type: ss
   udp: true
-- cipher: aes-128-cfb
-  name: 荷兰|NL|🇳🇱|395ms|
-  password: shadowsocks
-  port: 443
-  server: 109.201.152.181
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 德国|DE|🇩🇪|398ms|
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.209.100.119
-  type: ss
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  host: www.amd.com
-  name: 美国|US|🇺🇸|171ms|
-  port: 443
+  host: tgju.org
+  name: 德国|DE|🇩🇪|700ms|
+  port: 2083
   reality-opts:
-    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
-    short-id: 99d2b87fbd
-  server: 18.144.176.31
-  servername: www.amd.com
+    public-key: 7hRu7YMiWOLpuGFZlfvkxHzjYWlykKdlWeW6R3fo8RY
+    short-id: e17a4b39c5853660
+  server: 2.31.216.133
+  servername: tgju.org
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
-  uuid: 8251213a-d8d8-4386-990e-eb278943292d
-- cipher: chacha20-ietf-poly1305
-  name: 荷兰|NL|🇳🇱|413ms|
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 82.38.31.61
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: 2022-blake3-aes-128-gcm
-  name: 德国|DE|🇩🇪|414ms|
-  password: 1JvlmtT4v8y1yGczDtT6Ww==:SMQE/Dhsx4w9ILIH7Z/OpQ==
-  port: 4680
-  server: 178.105.36.17
-  tfo: false
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 德国|DE|🇩🇪|418ms|
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+  name: 塞尔维亚|RS|🇷🇸|699ms|
+  network: grpc
   port: 443
-  server: leviko-de0601.shopingggg.ir
-  sub_tag: B007-260618
-  type: ss
+  server: 150.40.126.36
+  servername: static-7wpa.sagereef.org
+  skip-cert-verify: false
+  sni: static-7wpa.sagereef.org
+  tls: true
+  type: vless
   udp: true
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 德国|DE|🇩🇪|700ms|-[1]
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 13.38.64.168
+  type: ss
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: 美国|US|🇺🇸|420ms|
+  name: 美国|US|🇺🇸|599ms|
   network: ws
   port: 443
   server: mild-wolf.nyc.boxd.sh
@@ -608,202 +970,54 @@ proxies:
     headers:
       Host: mild-wolf.nyc.boxd.sh
     path: /api
-- cipher: aes-256-gcm
-  name: 法国|FR|🇫🇷|421ms|
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-fr0994.shopingggg.ir
-  tfo: false
-  type: ss
-- name: 美国|US|🇺🇸|141ms|-[2]
-  port: 9002
-  server: 138.199.35.220
-  skip-cert-verify: true
-  sni: 138.199.35.220
-  tls: true
-  type: http
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 德国|DE|🇩🇪|441ms|
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 15.237.216.112
-  type: ss
-- name: 美国|US|🇺🇸|252ms|
-  password: tta09q3b
-  port: 62000
-  server: 23.230.200.136
-  skip-cert-verify: true
-  tfo: false
-  type: socks5
-  username: uqywawrz
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 美国|US|🇺🇸|181ms|
-  network: tcp
-  packet-encoding: xudp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 38.121.43.108
-  servername: cloudflare.com
-  sub_tag: A004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- cipher: 2022-blake3-aes-128-gcm
-  name: 芬兰|FI|🇫🇮|466ms|
-  password: 1JvlmtT4v8y1yGczDtT6Ww==:SMQE/Dhsx4w9ILIH7Z/OpQ==
-  port: 4680
-  server: 65.109.163.3
-  tfo: false
-  type: ss
-- name: 荷兰|NL|🇳🇱|490ms|
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  port: 443
-  server: 50.7.38.243
-  sni: promo.betust.net
-  type: hysteria2
-  udp: true
-- alpn:
-  - h2
-  grpc-opts:
+- grpc-opts:
     grpc-mode: gun
-    grpc-service-name: assets0949de8b9829
-  name: 英国|GB|🇬🇧|499ms|
+    grpc-service-name: mobile.api.Event
+  name: 塞尔维亚|RS|🇷🇸|706ms|
   network: grpc
   port: 443
-  server: lond-1.turbo-tunnel.com
-  servername: lond-1.turbo-tunnel.com
+  server: store-s73x.sagereef.org
+  servername: store-s73x.sagereef.org
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
-  uuid: afaa13a7-f578-4d29-9396-caf1cc7fe49b
-- name: 德国|DE|🇩🇪|503ms|
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  ports: 443
-  server: 45.139.196.59
-  skip-cert-verify: true
-  sni: proxy.oneokser.com
-  tfo: false
-  type: hysteria2
-- cipher: chacha20-ietf-poly1305
-  name: 西班牙|ES|🇪🇸|503ms|
-  password: WSyL4XTwNsdv
-  port: 443
-  server: 108.181.121.178
-  type: ss
-- name: 德国|DE|🇩🇪|503ms|-[1]
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  ports: 443
-  server: 45.139.196.56
-  skip-cert-verify: true
-  sni: edge1.oneokser.com
-  tfo: false
-  type: hysteria2
-- name: 美国|US|🇺🇸|503ms|
-  network: ws
-  port: 443
-  server: res.plumstatic.com
-  servername: res.plumstatic.com
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+- name: 美国|US|🇺🇸|159ms|-[1]
+  password: None
+  port: 9002
+  server: 138.199.35.210
   skip-cert-verify: true
   tfo: false
   tls: true
-  type: vless
-  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
-  ws-opts:
-    headers:
-      Host: res.plumstatic.com
-    path: /ws
-- name: 德国|DE|🇩🇪|504ms|
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  ports: 443
-  server: 45.139.196.53
-  skip-cert-verify: true
-  sni: us.oneokser.com
-  tfo: false
-  type: hysteria2
-- name: 德国|DE|🇩🇪|505ms|
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  ports: 443
-  server: 45.139.196.60
-  skip-cert-verify: true
-  sni: cache.oneokser.com
-  tfo: false
-  type: hysteria2
+  type: http
 - alpn:
   - h2
   client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 荷兰|NL|🇳🇱|520ms|
-  network: tcp
-  port: 8443
-  server: 196.240.125.237
-  servername: api-v1-6b18bb8f.sirius.com.de
-  sni: api-v1-6b18bb8f.sirius.com.de
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+  name: 塞尔维亚|RS|🇷🇸|707ms|
+  network: grpc
+  port: 443
+  server: static-7wpa.sagereef.org
+  servername: static-7wpa.sagereef.org
+  skip-cert-verify: false
+  sni: static-7wpa.sagereef.org
   tls: true
   type: vless
   udp: true
-  uuid: 6b79c862-21da-4a27-aba4-40a08d4a5464
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: 西班牙|ES|🇪🇸|523ms|
-  network: xhttp
-  port: 2087
-  server: demsnp.welnax.ir
-  servername: demsnp.welnax.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: cf333cda-0935-5b11-3b59-2617f7f59afd
-  xhttp-opts:
-    host: demsnp.welnax.ir
-    mode: auto
-    path: /945746c7d0
-    x-padding-bytes: 100-1000
-- client-fingerprint: chrome
-  name: 美国|US|🇺🇸|130ms|
-  network: ws
-  packet-encoding: xudp
-  port: 2096
-  server: 172.64.146.100
-  servername: jghj-4yv.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: jghj-4yv.pages.dev
-    path: /res/downloads/image/proxyip=ProxyIP.US.CMLiussss.net
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  host: cdn.jsdelivr.net
-  name: 德国|DE|🇩🇪|526ms|
-  port: 3444
-  reality-opts:
-    public-key: -pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc
-    short-id: ee51be1a0a1a8ca7
-  server: n-eu-kdcs.cedarloopsync.com
-  servername: cdn.jsdelivr.net
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+- name: 未知|UNKNOWN|🏳️|628ms|
+  port: 3280
+  server: 134.122.111.42
   skip-cert-verify: true
   tfo: false
-  tls: true
-  type: vless
-  uuid: ec55cce3-9349-42a5-a90e-75755f636a4a
+  tls: false
+  type: http
 - client-fingerprint: random
   flow: xtls-rprx-vision
   host: www.bing.com
-  name: 荷兰|NL|🇳🇱|526ms|
+  name: 荷兰|NL|🇳🇱|720ms|
   port: 443
   reality-opts:
     public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
@@ -815,447 +1029,52 @@ proxies:
   tls: true
   type: vless
   uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
-- client-fingerprint: chrome
-  encryption: none
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 荷兰|NL|🇳🇱|528ms|
-  network: tcp
-  packet-encoding: xudp
+  name: 荷兰|NL|🇳🇱|723ms|
+  port: 25497
+  reality-opts:
+    public-key: M3cW3uVtrRj74OwV9utDH4GtkPOFYTplPZvON6zTlno
+    short-id: cf26ac9caceaca85
+  server: api-netherlands.peregrine-sub.net
+  servername: api-netherlands.peregrine-sub.net
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  host: www.bing.com
+  name: 荷兰|NL|🇳🇱|724ms|
   port: 443
   reality-opts:
     public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
     short-id: be7988e8
   server: nl-egl-1.opentun.net
   servername: www.bing.com
-  sub_tag: B007-260618
+  skip-cert-verify: true
+  tfo: false
   tls: true
   type: vless
-  udp: true
   uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
-  xudp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 德国|DE|🇩🇪|529ms|
-  network: tcp
+- name: 德国|DE|🇩🇪|732ms|
+  password: a297506d-7144-40dd-95a8-8f36294ca7ba
   port: 443
-  reality-opts:
-    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
-    short-id: 29ec2393169cc890
-  server: 201.4.100.9
-  servername: betmenvpn.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
-- alterId: 0
-  cipher: auto
-  name: 德国|DE|🇩🇪|529ms|-[1]
-  network: ws
-  port: 8080
-  server: 172.104.240.130
-  servername: vlesse.fsonwon.tech
+  server: 201.58.184.209
   skip-cert-verify: false
-  sni: vlesse.fsonwon.tech
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  ws-opts:
-    headers:
-      Host: vlesse.fsonwon.tech
-    path: /vmess
-- grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: assets0949de8b9829
-  name: 英国|GB|🇬🇧|537ms|
-  network: grpc
-  port: 443
-  server: 45.61.138.145
-  servername: lond-1.turbo-tunnel.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: afaa13a7-f578-4d29-9396-caf1cc7fe49b
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  host: www.bing.com
-  name: 荷兰|NL|🇳🇱|537ms|
-  port: 443
-  reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  server: 2.27.12.161
-  servername: www.bing.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  host: ads.x5.ru
-  name: 德国|DE|🇩🇪|541ms|
-  port: 8455
-  reality-opts:
-    public-key: Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA
-    short-id: 802d309a6102f126
-  server: 178.104.236.189
-  servername: ads.x5.ru
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 4e2534df-7edd-40a7-9da9-9e8eb80cd4e9
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 荷兰|NL|🇳🇱|540ms|
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  server: 178.254.168.56
-  servername: brointelengence.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 23330bd9-62f9-0001-b0a2-41c7951bb51b
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  host: n-eu-kdcs.cedarloopsync.com
-  name: 德国|DE|🇩🇪|540ms|
-  port: 8443
-  reality-opts:
-    public-key: -pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc
-    short-id: 05f38d9594e5b99b
-  server: n-eu-kdcs.cedarloopsync.com
-  servername: n-eu-kdcs.cedarloopsync.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 88896e1e-f57f-4756-8b8c-03c957c52638
-- name: 美国|US|🇺🇸|143ms|
-  password: None
+  sni: de.alderfield.apruxdomain.xyz
+  type: hysteria2
+- name: 荷兰|NL|🇳🇱|739ms|
+  password: 'null'
   port: 9002
-  server: 138.199.35.198
+  server: 84.17.47.146
   skip-cert-verify: true
-  sni: 138.199.35.198
+  tfo: false
   tls: true
   type: http
   username: 'null'
-- cipher: aes-256-cfb
-  name: 韩国|KR|🇰🇷|551ms|
-  password: amazonskr05
-  port: 443
-  server: 3.36.122.11
-  type: ss
-- name: 英国|GB|🇬🇧|552ms|
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: gb002.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  tfo: false
-  type: anytls
-- name: 美国|US|🇺🇸|111ms|
-  network: ws
-  port: 2053
-  server: 104.20.0.89
-  servername: farsnewsir.pages.dev
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  ws-opts:
-    headers:
-      Host: farsnewsir.pages.dev
-    path: /
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 德国|DE|🇩🇪|562ms|
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
-    short-id: 10e6b484e4ec
-  server: leviko-de4263.shopingggg.ir
-  servername: www.github.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 德国|DE|🇩🇪|577ms|
-  port: 8443
-  reality-opts:
-    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
-    short-id: 10e6b484e4ec
-  server: 152.53.182.222
-  servername: www.github.com
-  skip-cert-verify: false
-  sni: www.github.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
-- name: 荷兰|NL|🇳🇱|577ms|
-  network: ws
-  port: 2095
-  server: 104.16.62.25
-  servername: render.com
-  tls: false
-  type: vless
-  udp: true
-  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
-  ws-opts:
-    headers:
-      Host: xn--alspeedtest.net.onlinewebsite24.ir
-    path: /
-    v2ray-http-upgrade: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 德国|DE|🇩🇪|398ms|-[1]
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.209.65.214
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  host: cloudflare.com
-  name: 瑞士|CH|🇨🇭|580ms|
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 186.190.215.12
-  servername: cloudflare.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 美国|US|🇺🇸|440ms|
-  network: ws
-  port: 443
-  server: US032011.westmgreen.com
-  tls: true
-  type: vmess
-  uuid: 3718c10f-221f-45cf-8fe9-fb37b637c93e
-  ws-opts:
-    path: /wes
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  host: www.cloudflare.com
-  name: 意大利|IT|🇮🇹|584ms|
-  port: 63409
-  reality-opts:
-    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
-    short-id: 1f2519bb96e5589c
-  server: 104.105.78.166
-  servername: www.cloudflare.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: ace100cb-9a4b-4412-ae3c-92de6d3362ff
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  host: cloudflare.com
-  name: 瑞士|CH|🇨🇭|584ms|
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 186.190.215.47
-  servername: cloudflare.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alpn:
-  - http/1.1
-  name: 美国|US|🇺🇸|119ms|
-  network: ws
-  port: 443
-  server: leviko-us7966.shopingggg.ir
-  servername: farsnewsir.pages.dev
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  ws-opts:
-    headers:
-      Host: farsnewsir.pages.dev
-    path: /fp
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  host: tradingview.com
-  name: 德国|DE|🇩🇪|590ms|
-  port: 443
-  reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: 8f3c6e2a1b5d4f09
-  server: 177.3.216.57
-  servername: tradingview.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
-- cipher: chacha20-ietf-poly1305
-  name: 美国|US|🇺🇸|479ms|
-  password: wtrTx2LG4p1e237J4TyDWm8ubRE7j6mxPjjtr4CvMNqG23kMfzoiNSdgqfaTTkDe95whzu2wR11egEjwWn5Qg3AAYMrKTCsj
-  port: 48048
-  server: lists.damnsanket.link
-  type: ss
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  host: tr1.nfnpx.online
-  name: 土耳其|TR|🇹🇷|596ms|
-  port: 443
-  reality-opts:
-    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-    short-id: 76fcb5564b425e62
-  server: 144.31.130.96
-  servername: tr1.nfnpx.online
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  host: cloudflare.com
-  name: 瑞典|SE|🇸🇪|599ms|
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 62.93.166.168
-  servername: cloudflare.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 芬兰|FI|🇫🇮|604ms|
-  obfs: salamander
-  obfs-password: RdUhzis2KPCYxV3y
-  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
-  port: 8444
-  ports: 8444
-  server: 95.216.27.15
-  skip-cert-verify: true
-  sni: vpn.local
-  tfo: false
-  type: hysteria2
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: trgrpc
-  name: 瑞典|SE|🇸🇪|611ms|
-  network: grpc
-  password: Vv_seVKb5HuKLQn2DJdW7sCee5KJf2sv
-  port: 443
-  server: 45.89.196.146
-  servername: info.cdn-ui.info
-  skip-cert-verify: true
-  type: trojan
-  x-toolall-mihomo: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  host: no2.starmy.store
-  name: 挪威|NO|🇳🇴|618ms|
-  port: 443
-  reality-opts:
-    public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
-    short-id: e956f10dc81ca4e0
-  server: no2.starmy.store
-  servername: no2.starmy.store
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 芬兰|FI|🇫🇮|620ms|
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8
-    short-id: 90f9d05bf95cb335
-  server: 2.27.26.145
-  servername: aq-1.global-cdn.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: cdfec011-66ee-4b1e-ace6-c8a73eced29b
-- client-fingerprint: chrome
-  name: 美国|US|🇺🇸|222ms|
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 172.64.155.42
-  servername: senflarelink-node-l0zzug.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-l0zzug.pages.dev
-    path: /
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 瑞典|SE|🇸🇪|627ms|
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
-    short-id: a712c20c9ae9fc24
-  server: 84.75.64.131
-  servername: e9cc2et.se-p1.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7c68bc4b-06d6-4467-b35a-a23227932d7b
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  host: gateway.icloud.com
-  name: 美国|US|🇺🇸|200ms|
-  path: /
-  port: 443
-  reality-opts:
-    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
-    short-id: c5265be9bcd5c30c
-  server: clash.zehh.de5.net
-  servername: gateway.icloud.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 753c69a3-c2c5-42fc-b212-d65be44eff11
-- cipher: chacha20-ietf-poly1305
-  name: 荷兰|NL|🇳🇱|426ms|
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: leviko-nl2957.shopingggg.ir
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- name: 荷兰|NL|🇳🇱|641ms|
+- name: 荷兰|NL|🇳🇱|739ms|-[1]
   password: ''
   port: 9002
   server: 84.17.47.146
@@ -1265,385 +1084,31 @@ proxies:
   type: http
   udp: true
   username: ''
-- cipher: rc4-md5
-  name: 美国|US|🇺🇸|115ms|-[2]
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 107.151.182.197
-  sub_tag: A004-260618
+- cipher: aes-128-cfb
+  name: 荷兰|NL|🇳🇱|472ms|
+  password: shadowsocks
+  port: 443
+  server: 109.201.152.181
   type: ss
-  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  host: www.microsoft.com
-  name: 日本|JP|🇯🇵|525ms|
-  port: 443
+  host: www.cloudflare.com
+  name: 巴西|BR|🇧🇷|748ms|
+  port: 65008
   reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  server: 158.101.151.157
-  servername: www.microsoft.com
+    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+    short-id: 1f2519bb96e5589c
+  server: 172.233.21.78
+  servername: www.cloudflare.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- name: 美国|US|🇺🇸|142ms|-[2]
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: http
-- name: 美国|US|🇺🇸|145ms|
-  password: 'null'
-  port: 9002
-  server: 138.199.35.204
-  skip-cert-verify: true
-  sni: 138.199.35.204
-  tls: true
-  type: http
-  username: 'null'
-- cipher: chacha20-ietf-poly1305
-  name: 西班牙|ES|🇪🇸|509ms|
-  password: qItG8SueYQcP
-  port: 443
-  server: 108.181.121.170
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: 德国|DE|🇩🇪|648ms|
-  network: ws
-  port: 10443
-  server: n-eu-kdcs.cedarloopsync.com
-  servername: n-eu-kdcs.cedarloopsync.com
-  sni: n-eu-kdcs.cedarloopsync.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec55cce3-9349-42a5-a90e-75755f636a4a
-  ws-opts:
-    headers:
-      Host: n-eu-kdcs.cedarloopsync.com
-    path: /ws-vless-free
-- alterId: 0
-  cipher: auto
-  name: 德国|DE|🇩🇪|649ms|
-  network: ws
-  port: 443
-  server: 172.104.240.130
-  servername: vlesse.fsonwon.tech
-  skip-cert-verify: false
-  sni: vlesse.fsonwon.tech
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  ws-opts:
-    headers:
-      Host: vlesse.fsonwon.tech
-    path: /vmess
-- name: 荷兰|NL|🇳🇱|652ms|
-  password: None
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: http
-- name: 波兰|PL|🇵🇱|654ms|
-  password: B-70cy1QP1N_4kLM9gmHoJH6_9Ab4dmg
-  port: 443
-  server: 151.115.101.137
-  skip-cert-verify: true
-  sni: static.24ip.me
-  tfo: false
-  type: trojan
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 荷兰|NL|🇳🇱|512ms|
-  network: tcp
-  port: 8443
-  server: 196.240.125.237
-  servername: api-v1-6b18bb80.sirius.com.de
-  sni: api-v1-6b18bb80.sirius.com.de
-  tls: true
-  type: vless
-  udp: true
-  uuid: a7db48c8-f072-4dac-ac17-32eb6f04d11d
-- cipher: rc4-md5
-  name: 美国|US|🇺🇸|242ms|
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 23.251.121.242
-  type: ss
-- name: 法国|FR|🇫🇷|664ms|
-  network: ws
-  port: 443
-  server: upload.plumstatic.com
-  servername: upload.plumstatic.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
-  ws-opts:
-    headers:
-      Host: upload.plumstatic.com
-    path: /ws
-- client-fingerprint: chrome
-  name: 美国|US|🇺🇸|129ms|
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 104.18.41.157
-  servername: jghj-4yv.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: jghj-4yv.pages.dev
-    path: /novels/stars/star/proxyip=ProxyIP.US.CMLiussss.net
-- name: 荷兰|NL|🇳🇱|680ms|
-  port: 9443
-  server: 88.210.11.158
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: http
+  uuid: bb7021de-934a-4d67-a339-9ca00c4ff2f3
 - client-fingerprint: random
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: opentun-grpc
-  name: 荷兰|NL|🇳🇱|533ms|
-  network: grpc
-  port: 8443
-  reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  server: leviko-nl3664.shopingggg.ir
-  servername: www.bing.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
-- flow: xtls-rprx-vision
-  host: oracle.hdgame.top
-  name: 日本|JP|🇯🇵|557ms|
-  path: /
-  port: 443
-  server: 64.110.117.244
-  servername: oracle.hdgame.top
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 塞尔维亚|RS|🇷🇸|686ms|
-  network: grpc
-  packet-encoding: xudp
-  port: 443
-  server: 150.40.126.39
-  servername: store-s73x.sagereef.org
-  sub_tag: A004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  xudp: true
-- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 丹麦|DK|🇩🇰|566ms|
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg
-    short-id: 3e58f1cd0d95a553
-  server: 9.205.153.93
-  servername: www.msftconnecttest.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4001213f-540e-42b3-8b70-b812a6ae981f
-- grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: mobile.api.Event
-  name: 塞尔维亚|RS|🇷🇸|694ms|
-  network: grpc
-  port: 443
-  server: static-7wpa.sagereef.org
-  servername: static-7wpa.sagereef.org
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-- client-fingerprint: chrome
-  name: 美国|US|🇺🇸|173ms|
-  network: ws
-  port: 443
-  server: 104.17.158.168
-  servername: senflarelink-node-7mofj4.pages.dev
-  sni: senflarelink-node-7mofj4.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-7mofj4.pages.dev
-    path: /
-- cipher: rc4-md5
-  name: 德国|DE|🇩🇪|528ms|
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 146.70.20.147
-  type: ss
-- name: 韩国|KR|🇰🇷|716ms|
-  password: x
-  port: 7167
-  server: by-us-fmt-5-edge-1.bringyour.com
-  sni: by-us-fmt-5-edge-1.bringyour.com
-  tls: true
-  type: http
-  username: 06H2VK1M24UEOEIK4IDHB9M81L8F4FO9BF0ALSHG28D1P0GJRV5UI7FBHO
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 德国|DE|🇩🇪|577ms|-[1]
-  port: 8443
-  reality-opts:
-    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
-    short-id: 10e6b484e4ec
-  server: leviko-de2021.shopingggg.ir
-  servername: www.github.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
-  x-toolall-mihomo: true
-- name: 德国|DE|🇩🇪|722ms|
-  password: 'null'
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 美国|US|🇺🇸|231ms|
-  port: 443
-  server: 3.224.225.34
-  skip-cert-verify: true
-  tls: true
-  type: http
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 瑞典|SE|🇸🇪|737ms|
-  port: 443
-  reality-opts:
-    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
-    short-id: a712c20c9ae9fc24
-  server: 212.2.36.103
-  servername: e9cc2et.se-p1.hopnode.icu
-  tls: true
-  type: vless
-  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
-  x-toolall-mihomo: true
-- client-fingerprint: firefox
-  name: 瑞士|CH|🇨🇭|740ms|
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-    short-id: 8e80a263986b5eac
-  server: 84.75.64.42
-  servername: db66aft.ch1.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- cipher: chacha20-ietf-poly1305
-  name: 瑞士|CH|🇨🇭|442ms|
-  password: ncIkubmoDGslAA
-  port: 443
-  server: leviko-ch0902.shopingggg.ir
-  type: ss
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 芬兰|FI|🇫🇮|765ms|
-  network: ws
-  port: '443'
-  server: 18.64.46.166
-  servername: d2gxbug39qnklw.cloudfront.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 656823aa-f266-4698-b462-1c7d68076d14
-  ws-opts:
-    headers:
-      Host: d2gxbug39qnklw.cloudfront.net
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//
-  xudp: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: 西班牙|ES|🇪🇸|509ms|-[1]
-  network: xhttp
-  port: 2087
-  server: 104.21.50.146
-  servername: demsnp.welnax.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4b4c75c8-d676-5215-e937-512446a5638b
-  xhttp-opts:
-    host: demsnp.welnax.ir
-    path: /945746c7d0
-- auth: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  name: 美国|US|🇺🇸|458ms|
-  obfs: salamander
-  obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
-  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  port: 8443
-  server: 179.254.186.152
-  skip-cert-verify: true
-  sni: portal-702s5.tokmods.top
-  type: hysteria2
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 挪威|NO|🇳🇴|773ms|
-  network: ws
-  port: '443'
-  server: 18.245.62.76
-  servername: d2a1gr4sy2alwn.cloudfront.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 656823aa-f266-4698-b462-1c7d68076d14
-  ws-opts:
-    headers:
-      Host: d2a1gr4sy2alwn.cloudfront.net
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/32.0.1700.107 Safari/537.36
-    path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//
-  xudp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 芬兰|FI|🇫🇮|621ms|
+  host: aq-1.global-cdn.org
+  name: 芬兰|FI|🇫🇮|749ms|
   port: 443
   reality-opts:
     public-key: HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8
@@ -1654,236 +1119,24 @@ proxies:
   tfo: false
   tls: true
   type: vless
-  udp: true
   uuid: 2b884bbc-5674-4360-a782-62189b5ec314
-- name: 荷兰|NL|🇳🇱|549ms|
-  password: 9acefc01-f649-42f8-a09e-9d62414f140b
+- name: 美国|US|🇺🇸|306ms|
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: 146.103.102.187
-  sni: docs.blog-forme.ru
-  type: hysteria2
-  udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  host: cloudflare.com
-  name: 瑞典|SE|🇸🇪|595ms|
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 138.199.55.246
-  servername: cloudflare.com
+  server: us014.fjolskylduoryggisverndar.com
   skip-cert-verify: true
   tfo: false
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alpn:
-  - h2
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: mobile.api.Event
-  name: 克罗地亚|HR|🇭🇷|786ms|
-  network: grpc
-  port: 443
-  server: 45.95.169.35
-  servername: pages-q2dd.sagereef.org
+  type: anytls
+- name: 荷兰|NL|🇳🇱|752ms|
+  port: 9002
+  server: 84.17.47.150
   skip-cert-verify: true
   tfo: false
-  tls: true
-  type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-- cipher: chacha20-ietf-poly1305
-  name: 瑞士|CH|🇨🇭|440ms|
-  password: ncIkubmoDGslAA
-  port: 443
-  server: 208.69.78.133
-  type: ss
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 克罗地亚|HR|🇭🇷|803ms|
-  network: grpc
-  port: 443
-  server: 45.95.169.44
-  servername: shop-2pbd.sagereef.org
-  sni: shop-2pbd.sagereef.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: mobile.api.Event
-  name: 克罗地亚|HR|🇭🇷|808ms|
-  network: grpc
-  port: 443
-  server: 45.95.169.31
-  servername: cloud-3ijg.sagereef.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-- flow: xtls-rprx-vision
-  name: 美国|US|🇺🇸|833ms|
-  port: 8443
-  server: 196.198.111.230
-  servername: 6b128932-v4.cervantes.org.uk
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-  name: 德国|DE|🇩🇪|833ms|
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  server: 89.150.40.253
-  servername: c2a3fcg.de27.hopnode.icu
-  skip-cert-verify: false
-  sni: c2a3fcg.de27.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- client-fingerprint: chrome
-  encryption: none
-  name: 瑞士|CH|🇨🇭|843ms|
-  network: xhttp
-  port: '443'
-  reality-opts:
-    public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
-    short-id: c898929c408fec52
-  server: 153.56.229.45
-  servername: e3b2d8x.ch1.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  xhttp-opts:
-    path: /958588e311e6
-  xudp: true
-- flow: xtls-rprx-vision
-  host: 6b128932-v4.cervantes.org.uk
-  name: 美国|US|🇺🇸|844ms|
-  port: 8443
-  server: 196.198.111.244
-  servername: 6b128932-v4.cervantes.org.uk
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-- alpn:
-  - h2
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: mobile.api.Event
-  name: 克罗地亚|HR|🇭🇷|744ms|
-  network: grpc
-  port: 443
-  server: shop-2pbd.sagereef.org
-  servername: shop-2pbd.sagereef.org
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-- cipher: chacha20-ietf-poly1305
-  name: 未知|UNKNOWN|🏳️|323ms|
-  password: xkGgYccTJ8ngwNAg
-  port: 443
-  server: 40.112.65.152
-  tfo: false
-  type: ss
-- name: 法国|FR|🇫🇷|695ms|
-  port: 443
-  server: 82.64.255.151
-  skip-cert-verify: true
-  sni: 82.64.255.151
   tls: true
   type: http
 - client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: api.v1.StreamService
-  name: 瑞典|SE|🇸🇪|570ms|
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: shReJB9qcFJwR2jR0CElV3nrLVsxbi6DCQhA2nBLN3Q
-    short-id: d1a124bd123d6fd6
-  server: 88.216.130.52
-  servername: cloud.on3ok.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-- client-fingerprint: firefox
-  name: 芬兰|FI|🇫🇮|693ms|
-  network: xhttp
-  port: 8010
-  server: 31.76.30.253
-  servername: fi2.detectivegame.world
-  tls: true
-  type: vless
-  udp: true
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  xhttp-opts:
-    host: fi2.detectivegame.world
-    mode: auto
-    path: /xh
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 德国|DE|🇩🇪|397ms|
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  port: 443
-  server: 34.251.50.14
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 德国|DE|🇩🇪|412ms|
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: leviko-de1835.shopingggg.ir
-  type: ss
-- alpn:
-  - h2
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: mobile.api.Event
-  name: 塞尔维亚|RS|🇷🇸|694ms|-[1]
-  network: grpc
-  port: 443
-  server: 150.40.126.36
-  servername: static-7wpa.sagereef.org
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-- cipher: chacha20-ietf-poly1305
-  name: 荷兰|NL|🇳🇱|574ms|
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: leviko-nl9195.shopingggg.ir
-  tfo: false
-  type: ss
-- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 芬兰|FI|🇫🇮|602ms|
+  name: 芬兰|FI|🇫🇮|754ms|
   network: tcp
   port: 443
   reality-opts:
@@ -1896,142 +1149,204 @@ proxies:
   type: vless
   udp: true
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- cipher: 2022-blake3-aes-128-gcm
-  name: 芬兰|FI|🇫🇮|466ms|-[1]
-  password: 1JvlmtT4v8y1yGczDtT6Ww==:SMQE/Dhsx4w9ILIH7Z/OpQ==
-  port: 4680
-  server: 37.27.41.131
-  tfo: false
-  type: ss
-- cipher: aes-256-gcm
-  name: 奥地利|AT|🇦🇹|478ms|
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-at4270.shopingggg.ir
-  tfo: false
-  type: ss
-- client-fingerprint: firefox
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 意大利|IT|🇮🇹|583ms|
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: NQNGpXmYPxeXuLlEQhWppsXRqCiv1MT2M5ry7gmVSAE
-    short-id: 8d068b86dc62227f
-  server: 172.213.240.54
-  servername: dl.google.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 385773c5-dcda-436f-a271-7226ec6da178
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: 瑞士|CH|🇨🇭|588ms|
-  network: tcp
-  packet-encoding: xudp
+  host: cloudflare.com
+  name: 美国|US|🇺🇸|308ms|
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 134.195.199.16
+  server: 38.121.43.108
   servername: cloudflare.com
-  sub_tag: A004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- client-fingerprint: random
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: opentun-grpc
-  name: 荷兰|NL|🇳🇱|520ms|-[1]
-  network: grpc
-  port: 8443
-  reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  server: nl-egl-1.opentun.net
-  servername: www.bing.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
-  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
-- client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 未知|UNKNOWN|🏳️|762ms|
+  password: freeuser1
+  port: 9251
+  server: nl228.freeconnect.link
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
+  username: freeuser1
+- name: 未知|UNKNOWN|🏳️|763ms|
+  password: freeuser1
+  port: 9251
+  server: nl206.freeconnect.link
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
+  username: freeuser1
+- name: 未知|UNKNOWN|🏳️|765ms|
+  password: freeuser1
+  port: 9251
+  server: nl229.freeconnect.link
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
+  username: freeuser1
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 荷兰|NL|🇳🇱|512ms|-[1]
-  network: tcp
-  port: 8443
-  server: nl.alpheratzz.org
-  servername: api-v2-6b128932.vmagnum.win
+  host: brointelengence.com
+  name: 荷兰|NL|🇳🇱|768ms|
+  port: 443
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  server: 178.254.168.56
+  servername: brointelengence.com
+  skip-cert-verify: true
+  tfo: false
   tls: true
   type: vless
+  uuid: 23330bd9-62f9-0001-b0a2-41c7951bb51b
+- name: 荷兰|NL|🇳🇱|770ms|
+  password: 'null'
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
   udp: true
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-- name: 波兰|PL|🇵🇱|639ms|
-  password: h8dhLh-35rDZgGLgWpDQsZXQ1FUR0vHR
+  username: 'null'
+- auth: n1COk2K1Imo1pf3rIGqxPl7R
+  name: 新加坡|SG|🇸🇬|771ms|
+  password: n1COk2K1Imo1pf3rIGqxPl7R
+  port: 443
+  server: starlink-fsg7.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- cipher: aes-256-gcm
+  name: 美国|US|🇺🇸|245ms|
+  password: itzvpn@321
+  port: 8388
+  server: 40.160.86.43
+  type: ss
+- name: 德国|DE|🇩🇪|534ms|
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  port: 443
+  ports: 443
+  server: 45.139.196.60
+  skip-cert-verify: true
+  sni: cache.oneokser.com
+  tfo: false
+  type: hysteria2
+- name: 德国|DE|🇩🇪|788ms|
+  password: 4fe6b45f9f1a4556b3161ce716e7ebd3
+  port: 443
+  ports: 443
+  server: 201.34.134.10
+  skip-cert-verify: true
+  sni: ru12.abyssguard.online
+  tfo: false
+  type: hysteria2
+- name: 印度尼西亚|ID|🇮🇩|793ms|
+  password: APJ7RmY9
+  port: 62000
+  server: 202.155.99.32
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: http
+  username: gebHTLF6
+- name: 波兰|PL|🇵🇱|805ms|
+  password: 2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh
   port: 443
   server: 151.115.101.137
   skip-cert-verify: true
   sni: static.24ip.me
   tfo: false
   type: trojan
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  host: ads.x5.ru
-  name: 德国|DE|🇩🇪|580ms|
-  port: 8455
-  reality-opts:
-    public-key: Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA
-    short-id: 802d309a6102f126
-  server: 178.104.236.189
-  servername: ads.x5.ru
+- name: 未知|UNKNOWN|🏳️|809ms|
+  password: freeuser1
+  port: 9251
+  server: nl202.freeconnect.link
   skip-cert-verify: true
   tfo: false
   tls: true
-  type: vless
-  uuid: d321f7ae-eb2d-493e-b8fe-0d72bf37a326
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  host: tradingview.com
-  name: 德国|DE|🇩🇪|587ms|
+  type: http
+  username: freeuser1
+- auth: d91XKJU2awhSJj-b67lPDD5I
+  name: 法国|FR|🇫🇷|810ms|
+  password: d91XKJU2awhSJj-b67lPDD5I
   port: 443
-  reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: 8f3c6e2a1b5d4f09
-  server: leviko-de5009.shopingggg.ir
-  servername: tradingview.com
+  server: starlink-ffr1.251313.xyz
   skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  host: cloudflare.com
-  name: 瑞士|CH|🇨🇭|572ms|
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 23.166.88.229
-  servername: cloudflare.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-cfb
-  name: 韩国|KR|🇰🇷|558ms|
-  password: amazonskr05
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: 德国|DE|🇩🇪|818ms|
+  password: 4fe6b45f9f1a4556b3161ce716e7ebd3
   port: 443
-  server: 13.124.183.182
+  ports: 443
+  server: 201.24.51.186
+  skip-cert-verify: true
+  sni: ru12.abyssguard.online
+  tfo: false
+  type: hysteria2
+- auth: 224KGDpajJ8B4SYqxtC-lfh2
+  name: 法国|FR|🇫🇷|844ms|
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  port: 443
+  server: starlink-ffr2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: 日本|JP|🇯🇵|560ms|
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  port: 443
+  ports: 443
+  server: 185.184.223.135
+  skip-cert-verify: true
+  sni: bing.com
+  tfo: false
+  type: hysteria2
+- name: 德国|DE|🇩🇪|865ms|
+  password: 'null'
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  sni: 158.173.154.4
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- flow: xtls-rprx-vision
+  host: 6b128932-v4.cervantes.org.uk
+  name: 美国|US|🇺🇸|866ms|
+  port: 8443
+  server: 196.198.111.244
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+- cipher: chacha20-ietf-poly1305
+  name: 荷兰|NL|🇳🇱|475ms|
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 443
+  server: leviko-nl2957.shopingggg.ir
   type: ss
+- name: 荷兰|NL|🇳🇱|570ms|
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  port: 443
+  server: 50.7.38.243
+  sni: promo.betust.net
+  type: hysteria2
+  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
   host: no1.nfnpx.online
-  name: 挪威|NO|🇳🇴|619ms|
+  name: 挪威|NO|🇳🇴|725ms|
   port: 8443
   reality-opts:
     public-key: 0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ
@@ -2043,104 +1358,233 @@ proxies:
   tls: true
   type: vless
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- name: 波兰|PL|🇵🇱|660ms|
-  password: LWu8e6StnEM9z40X5PeBNpX6nGr97ZD3
+- auth: MxVP5vREzh_ugO-cdR8F7udW
+  name: 意大利|IT|🇮🇹|849ms|
+  password: MxVP5vREzh_ugO-cdR8F7udW
   port: 443
-  server: 151.115.101.137
-  skip-cert-verify: false
-  sni: static.24ip.me
-  type: trojan
-- name: 荷兰|NL|🇳🇱|640ms|
-  password: 'null'
-  port: 9002
-  server: 84.17.47.147
+  server: starlink-fit2.251313.xyz
   skip-cert-verify: true
-  sub_tag: K001-260618
+  sni: www.cloudflare.com
+  type: hysteria2
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 德国|DE|🇩🇪|467ms|-[1]
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: leviko-de0601.shopingggg.ir
+  type: ss
+- name: 未知|UNKNOWN|🏳️|845ms|
+  password: freeuser1
+  port: 9251
+  server: fr012.freeconnect.link
+  skip-cert-verify: true
+  tfo: false
   tls: true
   type: http
-  udp: true
-  username: 'null'
-- client-fingerprint: firefox
+  username: freeuser1
+- auth: n1COk2K1Imo1pf3rIGqxPl7R
+  name: 新加坡|SG|🇸🇬|738ms|
+  password: n1COk2K1Imo1pf3rIGqxPl7R
+  port: 443
+  server: starlink-fsg3.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: 未知|UNKNOWN|🏳️|780ms|
+  password: freeuser1
+  port: 9251
+  server: nl209.freeconnect.link
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
+  username: freeuser1
+- cipher: aes-256-gcm
+  name: 瑞士|CH|🇨🇭|538ms|
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-ch4663.shopingggg.ir
+  tfo: false
+  type: ss
+- alpn:
+  - h2
   grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 美国|US|🇺🇸|800ms|
+    grpc-mode: gun
+    grpc-service-name: assets0949de8b9829
+  name: 英国|GB|🇬🇧|582ms|
   network: grpc
   port: 443
-  server: 89.35.14.41
-  servername: feeds-k8uw.sagereef.org
-  sni: feeds-k8uw.sagereef.org
+  server: lond-1.turbo-tunnel.com
+  servername: lond-1.turbo-tunnel.com
+  skip-cert-verify: true
+  tfo: false
   tls: true
   type: vless
-  udp: true
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  uuid: afaa13a7-f578-4d29-9396-caf1cc7fe49b
+- name: 香港|HK|🇭🇰|600ms|
+  password: x
+  port: 7119
+  server: by-us-fmt-5-edge-0.bringyour.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
+  username: 06H4KT33DMRTKEPN5MTEQMEH67B94FCM4P1OOONTE2GULQVH14HOTK394C
+- name: 德国|DE|🇩🇪|571ms|
+  password: x
+  port: 7149
+  server: by-us-fmt-5-edge-3.bringyour.com
+  sni: by-us-fmt-5-edge-3.bringyour.com
+  tls: true
+  type: http
+  username: 06H2VKML2KPC2B9GQEGFJRQSMRKIMD8SL0I26NHFOLFM14JL899V5EHEN4
+- name: 荷兰|NL|🇳🇱|757ms|
+  password: None
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
+- cipher: 2022-blake3-aes-256-gcm
+  name: 巴林|BH|🇧🇭|786ms|
+  password: xsJ1P6STGKfIMQeEYxV7nz/89/4UARIulGK8gpJ5OnU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
+  port: 21655
+  server: 16.192.160.83
+  tfo: false
+  type: ss
 - client-fingerprint: random
-  host: www.apple.com
-  name: 韩国|KR|🇰🇷|768ms|
-  port: 9001
-  reality-opts:
-    public-key: Ep_RxUq0kSY2xhXtVRHJNQPgl3V_T4UGhTzOYXVPQEk
-    short-id: 458ff70ea97eeac2
-  server: kr.kefenhuimin.com
-  servername: www.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: dda82e57-02c8-4d0b-9c6c-c2945e5509e5
-- flow: xtls-rprx-vision
-  host: 6b128932-v4.cervantes.org.uk
-  name: 美国|US|🇺🇸|796ms|
-  port: 8443
-  server: 196.198.111.237
-  servername: 6b128932-v4.cervantes.org.uk
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 土耳其|TR|🇹🇷|768ms|
-  network: tcp
+  host: gateway.icloud.com
+  name: 美国|US|🇺🇸|818ms|
+  path: /
   port: 443
   reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  server: 6eceedt.tr2.safetunn.shop
-  servername: 6eceedt.tr2.safetunn.shop
+    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
+    short-id: c5265be9bcd5c30c
+  server: clash.zehh.de5.net
+  servername: gateway.icloud.com
+  skip-cert-verify: true
+  tfo: false
   tls: true
   type: vless
-  udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-- alterId: 0
-  cipher: auto
-  name: 波兰|PL|🇵🇱|862ms|
-  network: tcp
-  port: 8443
-  server: 51.83.225.123
-  tls: false
-  type: vmess
-  uuid: cd4ffcc0-c1cc-4ffe-843d-202abc332dbe
-- name: 罗马尼亚|RO|🇷🇴|805ms|
-  password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
-  port: 443
-  ports: 443
-  server: 72.5.43.195
+  uuid: 753c69a3-c2c5-42fc-b212-d65be44eff11
+- name: 芬兰|FI|🇫🇮|677ms|
+  obfs: salamander
+  obfs-password: RdUhzis2KPCYxV3y
+  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
+  port: 8444
+  ports: 8444
+  server: 95.216.27.15
   skip-cert-verify: true
-  sni: buch-3.turbo-tunnel.com
+  sni: vpn.local
   tfo: false
   type: hysteria2
-- flow: xtls-rprx-vision
-  name: 美国|US|🇺🇸|817ms|
+- cipher: 2022-blake3-aes-256-gcm
+  name: 塔吉克斯坦|TJ|🇹🇯|718ms|
+  password: sQZmP/odcgBN4wWgtUaKZ/aLjyRx4SarOFWNIRk7yhU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
+  port: 21656
+  server: credit.last-man-app.tokenized.name
+  type: ss
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 德国|DE|🇩🇪|740ms|
   network: tcp
-  port: 8443
-  server: 196.198.111.229
-  servername: 6b128932-v4.cervantes.org.uk
-  sni: 6b128932-v4.cervantes.org.uk
+  packet-encoding: xudp
+  port: 443
+  reality-opts:
+    public-key: NVkfKQribA_P8Q5kWg2-IEf6VP_FpURKxtz_WvSr1X4
+    short-id: 21bd66a6eed6fbff
+  server: 84.75.64.122
+  servername: 875527t.de-p2.hopnode.icu
+  sub_tag: A004-260618
   tls: true
   type: vless
   udp: true
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  uuid: 0c68b325-5c39-4b0d-b528-cdab82fc767e
+  xudp: true
+- auth: V_PzBLuAVI339iLj3pn7Opbd
+  name: 法国|FR|🇫🇷|801ms|
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-ffr1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  host: n-eu-kdcs.cedarloopsync.com
+  name: 德国|DE|🇩🇪|704ms|
+  port: 8443
+  reality-opts:
+    public-key: -pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc
+    short-id: 05f38d9594e5b99b
+  server: n-eu-kdcs.cedarloopsync.com
+  servername: n-eu-kdcs.cedarloopsync.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: 88896e1e-f57f-4756-8b8c-03c957c52638
+- auth: G56238Q0EQESm3j5LFzql2DR
+  name: 新加坡|SG|🇸🇬|765ms|
+  password: G56238Q0EQESm3j5LFzql2DR
+  port: 443
+  server: starlink-fsg7.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: 法国|FR|🇫🇷|780ms|
+  port: 443
+  server: 51.15.185.53
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
+- name: 荷兰|NL|🇳🇱|736ms|
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  host: cloudflare.com
+  name: 瑞士|CH|🇨🇭|687ms|
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 23.166.88.229
+  servername: cloudflare.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 德国|DE|🇩🇪|844ms|
+  network: ws
+  port: 10443
+  server: n-eu-kdcs.cedarloopsync.com
+  servername: n-eu-kdcs.cedarloopsync.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: ec55cce3-9349-42a5-a90e-75755f636a4a
+  ws-opts:
+    headers:
+      Host: n-eu-kdcs.cedarloopsync.com
+    path: /ws-vless-free
+- name: 未知|UNKNOWN|🏳️|863ms|
+  password: freeuser1
+  port: 9251
+  server: fr003.freeconnect.link
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
+  username: freeuser1
 proxy-groups:
 - name: 代理模式
   proxies:
@@ -2153,178 +1597,155 @@ proxy-groups:
   lazy: true
   name: 手工选择
   proxies:
-  - 美国|US|🇺🇸|115ms|
-  - 美国|US|🇺🇸|115ms|-[1]
-  - 美国|US|🇺🇸|120ms|
-  - 美国|US|🇺🇸|120ms|-[1]
-  - 美国|US|🇺🇸|120ms|-[2]
-  - 美国|US|🇺🇸|125ms|
-  - 美国|US|🇺🇸|126ms|
-  - 美国|US|🇺🇸|126ms|-[1]
-  - 美国|US|🇺🇸|132ms|
-  - 美国|US|🇺🇸|133ms|
-  - 美国|US|🇺🇸|139ms|
-  - 美国|US|🇺🇸|141ms|
-  - 美国|US|🇺🇸|142ms|
-  - 美国|US|🇺🇸|142ms|-[1]
-  - 美国|US|🇺🇸|144ms|
-  - 美国|US|🇺🇸|150ms|
-  - 美国|US|🇺🇸|150ms|-[1]
-  - 美国|US|🇺🇸|178ms|
-  - 美国|US|🇺🇸|186ms|
-  - 美国|US|🇺🇸|191ms|
-  - 美国|US|🇺🇸|190ms|
-  - 美国|US|🇺🇸|193ms|
-  - 美国|US|🇺🇸|210ms|
-  - 美国|US|🇺🇸|211ms|
-  - 美国|US|🇺🇸|219ms|
-  - 美国|US|🇺🇸|229ms|
+  - 美国|US|🇺🇸|73ms|
+  - 美国|US|🇺🇸|86ms|
+  - 美国|US|🇺🇸|100ms|
+  - 美国|US|🇺🇸|103ms|
   - 美国|US|🇺🇸|104ms|
-  - 美国|US|🇺🇸|141ms|-[1]
-  - 美国|US|🇺🇸|126ms|-[2]
-  - 美国|US|🇺🇸|152ms|
+  - 美国|US|🇺🇸|115ms|
+  - 美国|US|🇺🇸|138ms|
   - 美国|US|🇺🇸|153ms|
-  - 美国|US|🇺🇸|312ms|
-  - 美国|US|🇺🇸|318ms|
-  - 美国|US|🇺🇸|192ms|
+  - 美国|US|🇺🇸|156ms|
+  - 美国|US|🇺🇸|157ms|
+  - 美国|US|🇺🇸|156ms|-[1]
+  - 美国|US|🇺🇸|163ms|
+  - 美国|US|🇺🇸|168ms|
+  - 美国|US|🇺🇸|209ms|
+  - 美国|US|🇺🇸|209ms|-[1]
+  - 美国|US|🇺🇸|219ms|
+  - 美国|US|🇺🇸|159ms|
+  - 美国|US|🇺🇸|249ms|
+  - 美国|US|🇺🇸|153ms|-[1]
+  - 美国|US|🇺🇸|270ms|
+  - 墨西哥|MX|🇲🇽|289ms|
+  - 美国|US|🇺🇸|289ms|
+  - 美国|US|🇺🇸|137ms|
+  - 美国|US|🇺🇸|340ms|
+  - 美国|US|🇺🇸|208ms|
   - 美国|US|🇺🇸|348ms|
-  - 美国|US|🇺🇸|378ms|
-  - 美国|US|🇺🇸|169ms|
-  - 德国|DE|🇩🇪|392ms|
-  - 荷兰|NL|🇳🇱|395ms|
-  - 德国|DE|🇩🇪|398ms|
-  - 美国|US|🇺🇸|171ms|
-  - 荷兰|NL|🇳🇱|413ms|
-  - 德国|DE|🇩🇪|414ms|
-  - 德国|DE|🇩🇪|418ms|
-  - 美国|US|🇺🇸|420ms|
-  - 法国|FR|🇫🇷|421ms|
-  - 美国|US|🇺🇸|141ms|-[2]
-  - 德国|DE|🇩🇪|441ms|
-  - 美国|US|🇺🇸|252ms|
-  - 美国|US|🇺🇸|181ms|
-  - 芬兰|FI|🇫🇮|466ms|
-  - 荷兰|NL|🇳🇱|490ms|
-  - 英国|GB|🇬🇧|499ms|
-  - 德国|DE|🇩🇪|503ms|
-  - 西班牙|ES|🇪🇸|503ms|
-  - 德国|DE|🇩🇪|503ms|-[1]
-  - 美国|US|🇺🇸|503ms|
-  - 德国|DE|🇩🇪|504ms|
-  - 德国|DE|🇩🇪|505ms|
-  - 荷兰|NL|🇳🇱|520ms|
-  - 西班牙|ES|🇪🇸|523ms|
-  - 美国|US|🇺🇸|130ms|
-  - 德国|DE|🇩🇪|526ms|
-  - 荷兰|NL|🇳🇱|526ms|
-  - 荷兰|NL|🇳🇱|528ms|
-  - 德国|DE|🇩🇪|529ms|
-  - 德国|DE|🇩🇪|529ms|-[1]
-  - 英国|GB|🇬🇧|537ms|
-  - 荷兰|NL|🇳🇱|537ms|
-  - 德国|DE|🇩🇪|541ms|
-  - 荷兰|NL|🇳🇱|540ms|
+  - 加拿大|CA|🇨🇦|349ms|
+  - 美国|US|🇺🇸|354ms|
+  - 美国|US|🇺🇸|367ms|
+  - 美国|US|🇺🇸|411ms|
+  - 美国|US|🇺🇸|274ms|
+  - 日本|JP|🇯🇵|446ms|
+  - 德国|DE|🇩🇪|448ms|
+  - 德国|DE|🇩🇪|464ms|
+  - 荷兰|NL|🇳🇱|467ms|
+  - 德国|DE|🇩🇪|468ms|
+  - 德国|DE|🇩🇪|467ms|
+  - 美国|US|🇺🇸|114ms|
+  - 墨西哥|MX|🇲🇽|484ms|
+  - 法国|FR|🇫🇷|485ms|
+  - 法国|FR|🇫🇷|514ms|
+  - 荷兰|NL|🇳🇱|515ms|
+  - 美国|US|🇺🇸|521ms|
+  - 德国|DE|🇩🇪|523ms|
+  - 德国|DE|🇩🇪|525ms|
+  - 奥地利|AT|🇦🇹|530ms|
+  - 荷兰|NL|🇳🇱|531ms|
+  - 西班牙|ES|🇪🇸|531ms|
+  - 德国|DE|🇩🇪|537ms|
   - 德国|DE|🇩🇪|540ms|
-  - 美国|US|🇺🇸|143ms|
-  - 韩国|KR|🇰🇷|551ms|
-  - 英国|GB|🇬🇧|552ms|
-  - 美国|US|🇺🇸|111ms|
-  - 德国|DE|🇩🇪|562ms|
-  - 德国|DE|🇩🇪|577ms|
-  - 荷兰|NL|🇳🇱|577ms|
-  - 德国|DE|🇩🇪|398ms|-[1]
-  - 瑞士|CH|🇨🇭|580ms|
-  - 美国|US|🇺🇸|440ms|
-  - 意大利|IT|🇮🇹|584ms|
-  - 瑞士|CH|🇨🇭|584ms|
-  - 美国|US|🇺🇸|119ms|
-  - 德国|DE|🇩🇪|590ms|
-  - 美国|US|🇺🇸|479ms|
-  - 土耳其|TR|🇹🇷|596ms|
-  - 瑞典|SE|🇸🇪|599ms|
-  - 芬兰|FI|🇫🇮|604ms|
-  - 瑞典|SE|🇸🇪|611ms|
-  - 挪威|NO|🇳🇴|618ms|
-  - 芬兰|FI|🇫🇮|620ms|
-  - 美国|US|🇺🇸|222ms|
-  - 瑞典|SE|🇸🇪|627ms|
-  - 美国|US|🇺🇸|200ms|
-  - 荷兰|NL|🇳🇱|426ms|
-  - 荷兰|NL|🇳🇱|641ms|
-  - 美国|US|🇺🇸|115ms|-[2]
-  - 日本|JP|🇯🇵|525ms|
-  - 美国|US|🇺🇸|142ms|-[2]
-  - 美国|US|🇺🇸|145ms|
-  - 西班牙|ES|🇪🇸|509ms|
-  - 德国|DE|🇩🇪|648ms|
-  - 德国|DE|🇩🇪|649ms|
-  - 荷兰|NL|🇳🇱|652ms|
-  - 波兰|PL|🇵🇱|654ms|
-  - 荷兰|NL|🇳🇱|512ms|
-  - 美国|US|🇺🇸|242ms|
-  - 法国|FR|🇫🇷|664ms|
-  - 美国|US|🇺🇸|129ms|
-  - 荷兰|NL|🇳🇱|680ms|
-  - 荷兰|NL|🇳🇱|533ms|
-  - 日本|JP|🇯🇵|557ms|
-  - 塞尔维亚|RS|🇷🇸|686ms|
-  - 丹麦|DK|🇩🇰|566ms|
-  - 塞尔维亚|RS|🇷🇸|694ms|
-  - 美国|US|🇺🇸|173ms|
-  - 德国|DE|🇩🇪|528ms|
-  - 韩国|KR|🇰🇷|716ms|
-  - 德国|DE|🇩🇪|577ms|-[1]
-  - 德国|DE|🇩🇪|722ms|
-  - 美国|US|🇺🇸|231ms|
-  - 瑞典|SE|🇸🇪|737ms|
-  - 瑞士|CH|🇨🇭|740ms|
-  - 瑞士|CH|🇨🇭|442ms|
-  - 芬兰|FI|🇫🇮|765ms|
-  - 西班牙|ES|🇪🇸|509ms|-[1]
-  - 美国|US|🇺🇸|458ms|
-  - 挪威|NO|🇳🇴|773ms|
-  - 芬兰|FI|🇫🇮|621ms|
-  - 荷兰|NL|🇳🇱|549ms|
-  - 瑞典|SE|🇸🇪|595ms|
-  - 克罗地亚|HR|🇭🇷|786ms|
-  - 瑞士|CH|🇨🇭|440ms|
-  - 克罗地亚|HR|🇭🇷|803ms|
-  - 克罗地亚|HR|🇭🇷|808ms|
-  - 美国|US|🇺🇸|833ms|
-  - 德国|DE|🇩🇪|833ms|
-  - 瑞士|CH|🇨🇭|843ms|
-  - 美国|US|🇺🇸|844ms|
-  - 克罗地亚|HR|🇭🇷|744ms|
-  - 未知|UNKNOWN|🏳️|323ms|
-  - 法国|FR|🇫🇷|695ms|
-  - 瑞典|SE|🇸🇪|570ms|
-  - 芬兰|FI|🇫🇮|693ms|
-  - 德国|DE|🇩🇪|397ms|
-  - 德国|DE|🇩🇪|412ms|
-  - 塞尔维亚|RS|🇷🇸|694ms|-[1]
-  - 荷兰|NL|🇳🇱|574ms|
-  - 芬兰|FI|🇫🇮|602ms|
-  - 芬兰|FI|🇫🇮|466ms|-[1]
-  - 奥地利|AT|🇦🇹|478ms|
-  - 意大利|IT|🇮🇹|583ms|
-  - 瑞士|CH|🇨🇭|588ms|
-  - 荷兰|NL|🇳🇱|520ms|-[1]
-  - 荷兰|NL|🇳🇱|512ms|-[1]
-  - 波兰|PL|🇵🇱|639ms|
-  - 德国|DE|🇩🇪|580ms|
-  - 德国|DE|🇩🇪|587ms|
-  - 瑞士|CH|🇨🇭|572ms|
-  - 韩国|KR|🇰🇷|558ms|
-  - 挪威|NO|🇳🇴|619ms|
-  - 波兰|PL|🇵🇱|660ms|
-  - 荷兰|NL|🇳🇱|640ms|
-  - 美国|US|🇺🇸|800ms|
-  - 韩国|KR|🇰🇷|768ms|
-  - 美国|US|🇺🇸|796ms|
-  - 土耳其|TR|🇹🇷|768ms|
-  - 波兰|PL|🇵🇱|862ms|
-  - 罗马尼亚|RO|🇷🇴|805ms|
-  - 美国|US|🇺🇸|817ms|
+  - 意大利|IT|🇮🇹|539ms|
+  - 荷兰|NL|🇳🇱|547ms|
+  - 美国|US|🇺🇸|549ms|
+  - 新加坡|SG|🇸🇬|572ms|
+  - 德国|DE|🇩🇪|574ms|
+  - 美国|US|🇺🇸|227ms|
+  - 美国|US|🇺🇸|586ms|
+  - 德国|DE|🇩🇪|615ms|
+  - 芬兰|FI|🇫🇮|616ms|
+  - 芬兰|FI|🇫🇮|617ms|
+  - 美国|US|🇺🇸|467ms|
+  - 美国|US|🇺🇸|335ms|
+  - 瑞典|SE|🇸🇪|631ms|
+  - 西班牙|ES|🇪🇸|539ms|
+  - 瑞典|SE|🇸🇪|649ms|
+  - 日本|JP|🇯🇵|498ms|
+  - 英国|GB|🇬🇧|658ms|
+  - 芬兰|FI|🇫🇮|664ms|
+  - 德国|DE|🇩🇪|665ms|
+  - 德国|DE|🇩🇪|665ms|-[1]
+  - 美国|US|🇺🇸|141ms|
+  - 未知|UNKNOWN|🏳️|676ms|
+  - 德国|DE|🇩🇪|465ms|
+  - 美国|US|🇺🇸|153ms|-[2]
+  - 德国|DE|🇩🇪|683ms|
+  - 未知|UNKNOWN|🏳️|685ms|
+  - 瑞士|CH|🇨🇭|688ms|
+  - 美国|US|🇺🇸|163ms|-[1]
+  - 德国|DE|🇩🇪|691ms|
+  - 德国|DE|🇩🇪|692ms|
+  - 塞尔维亚|RS|🇷🇸|693ms|
+  - 美国|US|🇺🇸|144ms|
+  - 德国|DE|🇩🇪|539ms|
+  - 瑞士|CH|🇨🇭|699ms|
+  - 德国|DE|🇩🇪|700ms|
+  - 塞尔维亚|RS|🇷🇸|699ms|
+  - 德国|DE|🇩🇪|700ms|-[1]
+  - 美国|US|🇺🇸|599ms|
+  - 塞尔维亚|RS|🇷🇸|706ms|
+  - 美国|US|🇺🇸|159ms|-[1]
+  - 塞尔维亚|RS|🇷🇸|707ms|
+  - 未知|UNKNOWN|🏳️|628ms|
+  - 荷兰|NL|🇳🇱|720ms|
+  - 荷兰|NL|🇳🇱|723ms|
+  - 荷兰|NL|🇳🇱|724ms|
+  - 德国|DE|🇩🇪|732ms|
+  - 荷兰|NL|🇳🇱|739ms|
+  - 荷兰|NL|🇳🇱|739ms|-[1]
+  - 荷兰|NL|🇳🇱|472ms|
+  - 巴西|BR|🇧🇷|748ms|
+  - 芬兰|FI|🇫🇮|749ms|
+  - 美国|US|🇺🇸|306ms|
+  - 荷兰|NL|🇳🇱|752ms|
+  - 芬兰|FI|🇫🇮|754ms|
+  - 美国|US|🇺🇸|308ms|
+  - 未知|UNKNOWN|🏳️|762ms|
+  - 未知|UNKNOWN|🏳️|763ms|
+  - 未知|UNKNOWN|🏳️|765ms|
+  - 荷兰|NL|🇳🇱|768ms|
+  - 荷兰|NL|🇳🇱|770ms|
+  - 新加坡|SG|🇸🇬|771ms|
+  - 美国|US|🇺🇸|245ms|
+  - 德国|DE|🇩🇪|534ms|
+  - 德国|DE|🇩🇪|788ms|
+  - 印度尼西亚|ID|🇮🇩|793ms|
+  - 波兰|PL|🇵🇱|805ms|
+  - 未知|UNKNOWN|🏳️|809ms|
+  - 法国|FR|🇫🇷|810ms|
+  - 德国|DE|🇩🇪|818ms|
+  - 法国|FR|🇫🇷|844ms|
+  - 日本|JP|🇯🇵|560ms|
+  - 德国|DE|🇩🇪|865ms|
+  - 美国|US|🇺🇸|866ms|
+  - 荷兰|NL|🇳🇱|475ms|
+  - 荷兰|NL|🇳🇱|570ms|
+  - 挪威|NO|🇳🇴|725ms|
+  - 意大利|IT|🇮🇹|849ms|
+  - 德国|DE|🇩🇪|467ms|-[1]
+  - 未知|UNKNOWN|🏳️|845ms|
+  - 新加坡|SG|🇸🇬|738ms|
+  - 未知|UNKNOWN|🏳️|780ms|
+  - 瑞士|CH|🇨🇭|538ms|
+  - 英国|GB|🇬🇧|582ms|
+  - 香港|HK|🇭🇰|600ms|
+  - 德国|DE|🇩🇪|571ms|
+  - 荷兰|NL|🇳🇱|757ms|
+  - 巴林|BH|🇧🇭|786ms|
+  - 美国|US|🇺🇸|818ms|
+  - 芬兰|FI|🇫🇮|677ms|
+  - 塔吉克斯坦|TJ|🇹🇯|718ms|
+  - 德国|DE|🇩🇪|740ms|
+  - 法国|FR|🇫🇷|801ms|
+  - 德国|DE|🇩🇪|704ms|
+  - 新加坡|SG|🇸🇬|765ms|
+  - 法国|FR|🇫🇷|780ms|
+  - 荷兰|NL|🇳🇱|736ms|
+  - 瑞士|CH|🇨🇭|687ms|
+  - 德国|DE|🇩🇪|844ms|
+  - 未知|UNKNOWN|🏳️|863ms|
   timeout: 5000
   type: select
   url: https://www.google.com/generate_204
@@ -2333,178 +1754,155 @@ proxy-groups:
   lazy: true
   name: 超时自动换
   proxies:
-  - 美国|US|🇺🇸|115ms|
-  - 美国|US|🇺🇸|115ms|-[1]
-  - 美国|US|🇺🇸|120ms|
-  - 美国|US|🇺🇸|120ms|-[1]
-  - 美国|US|🇺🇸|120ms|-[2]
-  - 美国|US|🇺🇸|125ms|
-  - 美国|US|🇺🇸|126ms|
-  - 美国|US|🇺🇸|126ms|-[1]
-  - 美国|US|🇺🇸|132ms|
-  - 美国|US|🇺🇸|133ms|
-  - 美国|US|🇺🇸|139ms|
-  - 美国|US|🇺🇸|141ms|
-  - 美国|US|🇺🇸|142ms|
-  - 美国|US|🇺🇸|142ms|-[1]
-  - 美国|US|🇺🇸|144ms|
-  - 美国|US|🇺🇸|150ms|
-  - 美国|US|🇺🇸|150ms|-[1]
-  - 美国|US|🇺🇸|178ms|
-  - 美国|US|🇺🇸|186ms|
-  - 美国|US|🇺🇸|191ms|
-  - 美国|US|🇺🇸|190ms|
-  - 美国|US|🇺🇸|193ms|
-  - 美国|US|🇺🇸|210ms|
-  - 美国|US|🇺🇸|211ms|
-  - 美国|US|🇺🇸|219ms|
-  - 美国|US|🇺🇸|229ms|
+  - 美国|US|🇺🇸|73ms|
+  - 美国|US|🇺🇸|86ms|
+  - 美国|US|🇺🇸|100ms|
+  - 美国|US|🇺🇸|103ms|
   - 美国|US|🇺🇸|104ms|
-  - 美国|US|🇺🇸|141ms|-[1]
-  - 美国|US|🇺🇸|126ms|-[2]
-  - 美国|US|🇺🇸|152ms|
+  - 美国|US|🇺🇸|115ms|
+  - 美国|US|🇺🇸|138ms|
   - 美国|US|🇺🇸|153ms|
-  - 美国|US|🇺🇸|312ms|
-  - 美国|US|🇺🇸|318ms|
-  - 美国|US|🇺🇸|192ms|
+  - 美国|US|🇺🇸|156ms|
+  - 美国|US|🇺🇸|157ms|
+  - 美国|US|🇺🇸|156ms|-[1]
+  - 美国|US|🇺🇸|163ms|
+  - 美国|US|🇺🇸|168ms|
+  - 美国|US|🇺🇸|209ms|
+  - 美国|US|🇺🇸|209ms|-[1]
+  - 美国|US|🇺🇸|219ms|
+  - 美国|US|🇺🇸|159ms|
+  - 美国|US|🇺🇸|249ms|
+  - 美国|US|🇺🇸|153ms|-[1]
+  - 美国|US|🇺🇸|270ms|
+  - 墨西哥|MX|🇲🇽|289ms|
+  - 美国|US|🇺🇸|289ms|
+  - 美国|US|🇺🇸|137ms|
+  - 美国|US|🇺🇸|340ms|
+  - 美国|US|🇺🇸|208ms|
   - 美国|US|🇺🇸|348ms|
-  - 美国|US|🇺🇸|378ms|
-  - 美国|US|🇺🇸|169ms|
-  - 德国|DE|🇩🇪|392ms|
-  - 荷兰|NL|🇳🇱|395ms|
-  - 德国|DE|🇩🇪|398ms|
-  - 美国|US|🇺🇸|171ms|
-  - 荷兰|NL|🇳🇱|413ms|
-  - 德国|DE|🇩🇪|414ms|
-  - 德国|DE|🇩🇪|418ms|
-  - 美国|US|🇺🇸|420ms|
-  - 法国|FR|🇫🇷|421ms|
-  - 美国|US|🇺🇸|141ms|-[2]
-  - 德国|DE|🇩🇪|441ms|
-  - 美国|US|🇺🇸|252ms|
-  - 美国|US|🇺🇸|181ms|
-  - 芬兰|FI|🇫🇮|466ms|
-  - 荷兰|NL|🇳🇱|490ms|
-  - 英国|GB|🇬🇧|499ms|
-  - 德国|DE|🇩🇪|503ms|
-  - 西班牙|ES|🇪🇸|503ms|
-  - 德国|DE|🇩🇪|503ms|-[1]
-  - 美国|US|🇺🇸|503ms|
-  - 德国|DE|🇩🇪|504ms|
-  - 德国|DE|🇩🇪|505ms|
-  - 荷兰|NL|🇳🇱|520ms|
-  - 西班牙|ES|🇪🇸|523ms|
-  - 美国|US|🇺🇸|130ms|
-  - 德国|DE|🇩🇪|526ms|
-  - 荷兰|NL|🇳🇱|526ms|
-  - 荷兰|NL|🇳🇱|528ms|
-  - 德国|DE|🇩🇪|529ms|
-  - 德国|DE|🇩🇪|529ms|-[1]
-  - 英国|GB|🇬🇧|537ms|
-  - 荷兰|NL|🇳🇱|537ms|
-  - 德国|DE|🇩🇪|541ms|
-  - 荷兰|NL|🇳🇱|540ms|
+  - 加拿大|CA|🇨🇦|349ms|
+  - 美国|US|🇺🇸|354ms|
+  - 美国|US|🇺🇸|367ms|
+  - 美国|US|🇺🇸|411ms|
+  - 美国|US|🇺🇸|274ms|
+  - 日本|JP|🇯🇵|446ms|
+  - 德国|DE|🇩🇪|448ms|
+  - 德国|DE|🇩🇪|464ms|
+  - 荷兰|NL|🇳🇱|467ms|
+  - 德国|DE|🇩🇪|468ms|
+  - 德国|DE|🇩🇪|467ms|
+  - 美国|US|🇺🇸|114ms|
+  - 墨西哥|MX|🇲🇽|484ms|
+  - 法国|FR|🇫🇷|485ms|
+  - 法国|FR|🇫🇷|514ms|
+  - 荷兰|NL|🇳🇱|515ms|
+  - 美国|US|🇺🇸|521ms|
+  - 德国|DE|🇩🇪|523ms|
+  - 德国|DE|🇩🇪|525ms|
+  - 奥地利|AT|🇦🇹|530ms|
+  - 荷兰|NL|🇳🇱|531ms|
+  - 西班牙|ES|🇪🇸|531ms|
+  - 德国|DE|🇩🇪|537ms|
   - 德国|DE|🇩🇪|540ms|
-  - 美国|US|🇺🇸|143ms|
-  - 韩国|KR|🇰🇷|551ms|
-  - 英国|GB|🇬🇧|552ms|
-  - 美国|US|🇺🇸|111ms|
-  - 德国|DE|🇩🇪|562ms|
-  - 德国|DE|🇩🇪|577ms|
-  - 荷兰|NL|🇳🇱|577ms|
-  - 德国|DE|🇩🇪|398ms|-[1]
-  - 瑞士|CH|🇨🇭|580ms|
-  - 美国|US|🇺🇸|440ms|
-  - 意大利|IT|🇮🇹|584ms|
-  - 瑞士|CH|🇨🇭|584ms|
-  - 美国|US|🇺🇸|119ms|
-  - 德国|DE|🇩🇪|590ms|
-  - 美国|US|🇺🇸|479ms|
-  - 土耳其|TR|🇹🇷|596ms|
-  - 瑞典|SE|🇸🇪|599ms|
-  - 芬兰|FI|🇫🇮|604ms|
-  - 瑞典|SE|🇸🇪|611ms|
-  - 挪威|NO|🇳🇴|618ms|
-  - 芬兰|FI|🇫🇮|620ms|
-  - 美国|US|🇺🇸|222ms|
-  - 瑞典|SE|🇸🇪|627ms|
-  - 美国|US|🇺🇸|200ms|
-  - 荷兰|NL|🇳🇱|426ms|
-  - 荷兰|NL|🇳🇱|641ms|
-  - 美国|US|🇺🇸|115ms|-[2]
-  - 日本|JP|🇯🇵|525ms|
-  - 美国|US|🇺🇸|142ms|-[2]
-  - 美国|US|🇺🇸|145ms|
-  - 西班牙|ES|🇪🇸|509ms|
-  - 德国|DE|🇩🇪|648ms|
-  - 德国|DE|🇩🇪|649ms|
-  - 荷兰|NL|🇳🇱|652ms|
-  - 波兰|PL|🇵🇱|654ms|
-  - 荷兰|NL|🇳🇱|512ms|
-  - 美国|US|🇺🇸|242ms|
-  - 法国|FR|🇫🇷|664ms|
-  - 美国|US|🇺🇸|129ms|
-  - 荷兰|NL|🇳🇱|680ms|
-  - 荷兰|NL|🇳🇱|533ms|
-  - 日本|JP|🇯🇵|557ms|
-  - 塞尔维亚|RS|🇷🇸|686ms|
-  - 丹麦|DK|🇩🇰|566ms|
-  - 塞尔维亚|RS|🇷🇸|694ms|
-  - 美国|US|🇺🇸|173ms|
-  - 德国|DE|🇩🇪|528ms|
-  - 韩国|KR|🇰🇷|716ms|
-  - 德国|DE|🇩🇪|577ms|-[1]
-  - 德国|DE|🇩🇪|722ms|
-  - 美国|US|🇺🇸|231ms|
-  - 瑞典|SE|🇸🇪|737ms|
-  - 瑞士|CH|🇨🇭|740ms|
-  - 瑞士|CH|🇨🇭|442ms|
-  - 芬兰|FI|🇫🇮|765ms|
-  - 西班牙|ES|🇪🇸|509ms|-[1]
-  - 美国|US|🇺🇸|458ms|
-  - 挪威|NO|🇳🇴|773ms|
-  - 芬兰|FI|🇫🇮|621ms|
-  - 荷兰|NL|🇳🇱|549ms|
-  - 瑞典|SE|🇸🇪|595ms|
-  - 克罗地亚|HR|🇭🇷|786ms|
-  - 瑞士|CH|🇨🇭|440ms|
-  - 克罗地亚|HR|🇭🇷|803ms|
-  - 克罗地亚|HR|🇭🇷|808ms|
-  - 美国|US|🇺🇸|833ms|
-  - 德国|DE|🇩🇪|833ms|
-  - 瑞士|CH|🇨🇭|843ms|
-  - 美国|US|🇺🇸|844ms|
-  - 克罗地亚|HR|🇭🇷|744ms|
-  - 未知|UNKNOWN|🏳️|323ms|
-  - 法国|FR|🇫🇷|695ms|
-  - 瑞典|SE|🇸🇪|570ms|
-  - 芬兰|FI|🇫🇮|693ms|
-  - 德国|DE|🇩🇪|397ms|
-  - 德国|DE|🇩🇪|412ms|
-  - 塞尔维亚|RS|🇷🇸|694ms|-[1]
-  - 荷兰|NL|🇳🇱|574ms|
-  - 芬兰|FI|🇫🇮|602ms|
-  - 芬兰|FI|🇫🇮|466ms|-[1]
-  - 奥地利|AT|🇦🇹|478ms|
-  - 意大利|IT|🇮🇹|583ms|
-  - 瑞士|CH|🇨🇭|588ms|
-  - 荷兰|NL|🇳🇱|520ms|-[1]
-  - 荷兰|NL|🇳🇱|512ms|-[1]
-  - 波兰|PL|🇵🇱|639ms|
-  - 德国|DE|🇩🇪|580ms|
-  - 德国|DE|🇩🇪|587ms|
-  - 瑞士|CH|🇨🇭|572ms|
-  - 韩国|KR|🇰🇷|558ms|
-  - 挪威|NO|🇳🇴|619ms|
-  - 波兰|PL|🇵🇱|660ms|
-  - 荷兰|NL|🇳🇱|640ms|
-  - 美国|US|🇺🇸|800ms|
-  - 韩国|KR|🇰🇷|768ms|
-  - 美国|US|🇺🇸|796ms|
-  - 土耳其|TR|🇹🇷|768ms|
-  - 波兰|PL|🇵🇱|862ms|
-  - 罗马尼亚|RO|🇷🇴|805ms|
-  - 美国|US|🇺🇸|817ms|
+  - 意大利|IT|🇮🇹|539ms|
+  - 荷兰|NL|🇳🇱|547ms|
+  - 美国|US|🇺🇸|549ms|
+  - 新加坡|SG|🇸🇬|572ms|
+  - 德国|DE|🇩🇪|574ms|
+  - 美国|US|🇺🇸|227ms|
+  - 美国|US|🇺🇸|586ms|
+  - 德国|DE|🇩🇪|615ms|
+  - 芬兰|FI|🇫🇮|616ms|
+  - 芬兰|FI|🇫🇮|617ms|
+  - 美国|US|🇺🇸|467ms|
+  - 美国|US|🇺🇸|335ms|
+  - 瑞典|SE|🇸🇪|631ms|
+  - 西班牙|ES|🇪🇸|539ms|
+  - 瑞典|SE|🇸🇪|649ms|
+  - 日本|JP|🇯🇵|498ms|
+  - 英国|GB|🇬🇧|658ms|
+  - 芬兰|FI|🇫🇮|664ms|
+  - 德国|DE|🇩🇪|665ms|
+  - 德国|DE|🇩🇪|665ms|-[1]
+  - 美国|US|🇺🇸|141ms|
+  - 未知|UNKNOWN|🏳️|676ms|
+  - 德国|DE|🇩🇪|465ms|
+  - 美国|US|🇺🇸|153ms|-[2]
+  - 德国|DE|🇩🇪|683ms|
+  - 未知|UNKNOWN|🏳️|685ms|
+  - 瑞士|CH|🇨🇭|688ms|
+  - 美国|US|🇺🇸|163ms|-[1]
+  - 德国|DE|🇩🇪|691ms|
+  - 德国|DE|🇩🇪|692ms|
+  - 塞尔维亚|RS|🇷🇸|693ms|
+  - 美国|US|🇺🇸|144ms|
+  - 德国|DE|🇩🇪|539ms|
+  - 瑞士|CH|🇨🇭|699ms|
+  - 德国|DE|🇩🇪|700ms|
+  - 塞尔维亚|RS|🇷🇸|699ms|
+  - 德国|DE|🇩🇪|700ms|-[1]
+  - 美国|US|🇺🇸|599ms|
+  - 塞尔维亚|RS|🇷🇸|706ms|
+  - 美国|US|🇺🇸|159ms|-[1]
+  - 塞尔维亚|RS|🇷🇸|707ms|
+  - 未知|UNKNOWN|🏳️|628ms|
+  - 荷兰|NL|🇳🇱|720ms|
+  - 荷兰|NL|🇳🇱|723ms|
+  - 荷兰|NL|🇳🇱|724ms|
+  - 德国|DE|🇩🇪|732ms|
+  - 荷兰|NL|🇳🇱|739ms|
+  - 荷兰|NL|🇳🇱|739ms|-[1]
+  - 荷兰|NL|🇳🇱|472ms|
+  - 巴西|BR|🇧🇷|748ms|
+  - 芬兰|FI|🇫🇮|749ms|
+  - 美国|US|🇺🇸|306ms|
+  - 荷兰|NL|🇳🇱|752ms|
+  - 芬兰|FI|🇫🇮|754ms|
+  - 美国|US|🇺🇸|308ms|
+  - 未知|UNKNOWN|🏳️|762ms|
+  - 未知|UNKNOWN|🏳️|763ms|
+  - 未知|UNKNOWN|🏳️|765ms|
+  - 荷兰|NL|🇳🇱|768ms|
+  - 荷兰|NL|🇳🇱|770ms|
+  - 新加坡|SG|🇸🇬|771ms|
+  - 美国|US|🇺🇸|245ms|
+  - 德国|DE|🇩🇪|534ms|
+  - 德国|DE|🇩🇪|788ms|
+  - 印度尼西亚|ID|🇮🇩|793ms|
+  - 波兰|PL|🇵🇱|805ms|
+  - 未知|UNKNOWN|🏳️|809ms|
+  - 法国|FR|🇫🇷|810ms|
+  - 德国|DE|🇩🇪|818ms|
+  - 法国|FR|🇫🇷|844ms|
+  - 日本|JP|🇯🇵|560ms|
+  - 德国|DE|🇩🇪|865ms|
+  - 美国|US|🇺🇸|866ms|
+  - 荷兰|NL|🇳🇱|475ms|
+  - 荷兰|NL|🇳🇱|570ms|
+  - 挪威|NO|🇳🇴|725ms|
+  - 意大利|IT|🇮🇹|849ms|
+  - 德国|DE|🇩🇪|467ms|-[1]
+  - 未知|UNKNOWN|🏳️|845ms|
+  - 新加坡|SG|🇸🇬|738ms|
+  - 未知|UNKNOWN|🏳️|780ms|
+  - 瑞士|CH|🇨🇭|538ms|
+  - 英国|GB|🇬🇧|582ms|
+  - 香港|HK|🇭🇰|600ms|
+  - 德国|DE|🇩🇪|571ms|
+  - 荷兰|NL|🇳🇱|757ms|
+  - 巴林|BH|🇧🇭|786ms|
+  - 美国|US|🇺🇸|818ms|
+  - 芬兰|FI|🇫🇮|677ms|
+  - 塔吉克斯坦|TJ|🇹🇯|718ms|
+  - 德国|DE|🇩🇪|740ms|
+  - 法国|FR|🇫🇷|801ms|
+  - 德国|DE|🇩🇪|704ms|
+  - 新加坡|SG|🇸🇬|765ms|
+  - 法国|FR|🇫🇷|780ms|
+  - 荷兰|NL|🇳🇱|736ms|
+  - 瑞士|CH|🇨🇭|687ms|
+  - 德国|DE|🇩🇪|844ms|
+  - 未知|UNKNOWN|🏳️|863ms|
   timeout: 5000
   type: fallback
   url: https://www.google.com/generate_204
@@ -2513,178 +1911,155 @@ proxy-groups:
   lazy: true
   name: 速度最快
   proxies:
-  - 美国|US|🇺🇸|115ms|
-  - 美国|US|🇺🇸|115ms|-[1]
-  - 美国|US|🇺🇸|120ms|
-  - 美国|US|🇺🇸|120ms|-[1]
-  - 美国|US|🇺🇸|120ms|-[2]
-  - 美国|US|🇺🇸|125ms|
-  - 美国|US|🇺🇸|126ms|
-  - 美国|US|🇺🇸|126ms|-[1]
-  - 美国|US|🇺🇸|132ms|
-  - 美国|US|🇺🇸|133ms|
-  - 美国|US|🇺🇸|139ms|
-  - 美国|US|🇺🇸|141ms|
-  - 美国|US|🇺🇸|142ms|
-  - 美国|US|🇺🇸|142ms|-[1]
-  - 美国|US|🇺🇸|144ms|
-  - 美国|US|🇺🇸|150ms|
-  - 美国|US|🇺🇸|150ms|-[1]
-  - 美国|US|🇺🇸|178ms|
-  - 美国|US|🇺🇸|186ms|
-  - 美国|US|🇺🇸|191ms|
-  - 美国|US|🇺🇸|190ms|
-  - 美国|US|🇺🇸|193ms|
-  - 美国|US|🇺🇸|210ms|
-  - 美国|US|🇺🇸|211ms|
-  - 美国|US|🇺🇸|219ms|
-  - 美国|US|🇺🇸|229ms|
+  - 美国|US|🇺🇸|73ms|
+  - 美国|US|🇺🇸|86ms|
+  - 美国|US|🇺🇸|100ms|
+  - 美国|US|🇺🇸|103ms|
   - 美国|US|🇺🇸|104ms|
-  - 美国|US|🇺🇸|141ms|-[1]
-  - 美国|US|🇺🇸|126ms|-[2]
-  - 美国|US|🇺🇸|152ms|
+  - 美国|US|🇺🇸|115ms|
+  - 美国|US|🇺🇸|138ms|
   - 美国|US|🇺🇸|153ms|
-  - 美国|US|🇺🇸|312ms|
-  - 美国|US|🇺🇸|318ms|
-  - 美国|US|🇺🇸|192ms|
+  - 美国|US|🇺🇸|156ms|
+  - 美国|US|🇺🇸|157ms|
+  - 美国|US|🇺🇸|156ms|-[1]
+  - 美国|US|🇺🇸|163ms|
+  - 美国|US|🇺🇸|168ms|
+  - 美国|US|🇺🇸|209ms|
+  - 美国|US|🇺🇸|209ms|-[1]
+  - 美国|US|🇺🇸|219ms|
+  - 美国|US|🇺🇸|159ms|
+  - 美国|US|🇺🇸|249ms|
+  - 美国|US|🇺🇸|153ms|-[1]
+  - 美国|US|🇺🇸|270ms|
+  - 墨西哥|MX|🇲🇽|289ms|
+  - 美国|US|🇺🇸|289ms|
+  - 美国|US|🇺🇸|137ms|
+  - 美国|US|🇺🇸|340ms|
+  - 美国|US|🇺🇸|208ms|
   - 美国|US|🇺🇸|348ms|
-  - 美国|US|🇺🇸|378ms|
-  - 美国|US|🇺🇸|169ms|
-  - 德国|DE|🇩🇪|392ms|
-  - 荷兰|NL|🇳🇱|395ms|
-  - 德国|DE|🇩🇪|398ms|
-  - 美国|US|🇺🇸|171ms|
-  - 荷兰|NL|🇳🇱|413ms|
-  - 德国|DE|🇩🇪|414ms|
-  - 德国|DE|🇩🇪|418ms|
-  - 美国|US|🇺🇸|420ms|
-  - 法国|FR|🇫🇷|421ms|
-  - 美国|US|🇺🇸|141ms|-[2]
-  - 德国|DE|🇩🇪|441ms|
-  - 美国|US|🇺🇸|252ms|
-  - 美国|US|🇺🇸|181ms|
-  - 芬兰|FI|🇫🇮|466ms|
-  - 荷兰|NL|🇳🇱|490ms|
-  - 英国|GB|🇬🇧|499ms|
-  - 德国|DE|🇩🇪|503ms|
-  - 西班牙|ES|🇪🇸|503ms|
-  - 德国|DE|🇩🇪|503ms|-[1]
-  - 美国|US|🇺🇸|503ms|
-  - 德国|DE|🇩🇪|504ms|
-  - 德国|DE|🇩🇪|505ms|
-  - 荷兰|NL|🇳🇱|520ms|
-  - 西班牙|ES|🇪🇸|523ms|
-  - 美国|US|🇺🇸|130ms|
-  - 德国|DE|🇩🇪|526ms|
-  - 荷兰|NL|🇳🇱|526ms|
-  - 荷兰|NL|🇳🇱|528ms|
-  - 德国|DE|🇩🇪|529ms|
-  - 德国|DE|🇩🇪|529ms|-[1]
-  - 英国|GB|🇬🇧|537ms|
-  - 荷兰|NL|🇳🇱|537ms|
-  - 德国|DE|🇩🇪|541ms|
-  - 荷兰|NL|🇳🇱|540ms|
+  - 加拿大|CA|🇨🇦|349ms|
+  - 美国|US|🇺🇸|354ms|
+  - 美国|US|🇺🇸|367ms|
+  - 美国|US|🇺🇸|411ms|
+  - 美国|US|🇺🇸|274ms|
+  - 日本|JP|🇯🇵|446ms|
+  - 德国|DE|🇩🇪|448ms|
+  - 德国|DE|🇩🇪|464ms|
+  - 荷兰|NL|🇳🇱|467ms|
+  - 德国|DE|🇩🇪|468ms|
+  - 德国|DE|🇩🇪|467ms|
+  - 美国|US|🇺🇸|114ms|
+  - 墨西哥|MX|🇲🇽|484ms|
+  - 法国|FR|🇫🇷|485ms|
+  - 法国|FR|🇫🇷|514ms|
+  - 荷兰|NL|🇳🇱|515ms|
+  - 美国|US|🇺🇸|521ms|
+  - 德国|DE|🇩🇪|523ms|
+  - 德国|DE|🇩🇪|525ms|
+  - 奥地利|AT|🇦🇹|530ms|
+  - 荷兰|NL|🇳🇱|531ms|
+  - 西班牙|ES|🇪🇸|531ms|
+  - 德国|DE|🇩🇪|537ms|
   - 德国|DE|🇩🇪|540ms|
-  - 美国|US|🇺🇸|143ms|
-  - 韩国|KR|🇰🇷|551ms|
-  - 英国|GB|🇬🇧|552ms|
-  - 美国|US|🇺🇸|111ms|
-  - 德国|DE|🇩🇪|562ms|
-  - 德国|DE|🇩🇪|577ms|
-  - 荷兰|NL|🇳🇱|577ms|
-  - 德国|DE|🇩🇪|398ms|-[1]
-  - 瑞士|CH|🇨🇭|580ms|
-  - 美国|US|🇺🇸|440ms|
-  - 意大利|IT|🇮🇹|584ms|
-  - 瑞士|CH|🇨🇭|584ms|
-  - 美国|US|🇺🇸|119ms|
-  - 德国|DE|🇩🇪|590ms|
-  - 美国|US|🇺🇸|479ms|
-  - 土耳其|TR|🇹🇷|596ms|
-  - 瑞典|SE|🇸🇪|599ms|
-  - 芬兰|FI|🇫🇮|604ms|
-  - 瑞典|SE|🇸🇪|611ms|
-  - 挪威|NO|🇳🇴|618ms|
-  - 芬兰|FI|🇫🇮|620ms|
-  - 美国|US|🇺🇸|222ms|
-  - 瑞典|SE|🇸🇪|627ms|
-  - 美国|US|🇺🇸|200ms|
-  - 荷兰|NL|🇳🇱|426ms|
-  - 荷兰|NL|🇳🇱|641ms|
-  - 美国|US|🇺🇸|115ms|-[2]
-  - 日本|JP|🇯🇵|525ms|
-  - 美国|US|🇺🇸|142ms|-[2]
-  - 美国|US|🇺🇸|145ms|
-  - 西班牙|ES|🇪🇸|509ms|
-  - 德国|DE|🇩🇪|648ms|
-  - 德国|DE|🇩🇪|649ms|
-  - 荷兰|NL|🇳🇱|652ms|
-  - 波兰|PL|🇵🇱|654ms|
-  - 荷兰|NL|🇳🇱|512ms|
-  - 美国|US|🇺🇸|242ms|
-  - 法国|FR|🇫🇷|664ms|
-  - 美国|US|🇺🇸|129ms|
-  - 荷兰|NL|🇳🇱|680ms|
-  - 荷兰|NL|🇳🇱|533ms|
-  - 日本|JP|🇯🇵|557ms|
-  - 塞尔维亚|RS|🇷🇸|686ms|
-  - 丹麦|DK|🇩🇰|566ms|
-  - 塞尔维亚|RS|🇷🇸|694ms|
-  - 美国|US|🇺🇸|173ms|
-  - 德国|DE|🇩🇪|528ms|
-  - 韩国|KR|🇰🇷|716ms|
-  - 德国|DE|🇩🇪|577ms|-[1]
-  - 德国|DE|🇩🇪|722ms|
-  - 美国|US|🇺🇸|231ms|
-  - 瑞典|SE|🇸🇪|737ms|
-  - 瑞士|CH|🇨🇭|740ms|
-  - 瑞士|CH|🇨🇭|442ms|
-  - 芬兰|FI|🇫🇮|765ms|
-  - 西班牙|ES|🇪🇸|509ms|-[1]
-  - 美国|US|🇺🇸|458ms|
-  - 挪威|NO|🇳🇴|773ms|
-  - 芬兰|FI|🇫🇮|621ms|
-  - 荷兰|NL|🇳🇱|549ms|
-  - 瑞典|SE|🇸🇪|595ms|
-  - 克罗地亚|HR|🇭🇷|786ms|
-  - 瑞士|CH|🇨🇭|440ms|
-  - 克罗地亚|HR|🇭🇷|803ms|
-  - 克罗地亚|HR|🇭🇷|808ms|
-  - 美国|US|🇺🇸|833ms|
-  - 德国|DE|🇩🇪|833ms|
-  - 瑞士|CH|🇨🇭|843ms|
-  - 美国|US|🇺🇸|844ms|
-  - 克罗地亚|HR|🇭🇷|744ms|
-  - 未知|UNKNOWN|🏳️|323ms|
-  - 法国|FR|🇫🇷|695ms|
-  - 瑞典|SE|🇸🇪|570ms|
-  - 芬兰|FI|🇫🇮|693ms|
-  - 德国|DE|🇩🇪|397ms|
-  - 德国|DE|🇩🇪|412ms|
-  - 塞尔维亚|RS|🇷🇸|694ms|-[1]
-  - 荷兰|NL|🇳🇱|574ms|
-  - 芬兰|FI|🇫🇮|602ms|
-  - 芬兰|FI|🇫🇮|466ms|-[1]
-  - 奥地利|AT|🇦🇹|478ms|
-  - 意大利|IT|🇮🇹|583ms|
-  - 瑞士|CH|🇨🇭|588ms|
-  - 荷兰|NL|🇳🇱|520ms|-[1]
-  - 荷兰|NL|🇳🇱|512ms|-[1]
-  - 波兰|PL|🇵🇱|639ms|
-  - 德国|DE|🇩🇪|580ms|
-  - 德国|DE|🇩🇪|587ms|
-  - 瑞士|CH|🇨🇭|572ms|
-  - 韩国|KR|🇰🇷|558ms|
-  - 挪威|NO|🇳🇴|619ms|
-  - 波兰|PL|🇵🇱|660ms|
-  - 荷兰|NL|🇳🇱|640ms|
-  - 美国|US|🇺🇸|800ms|
-  - 韩国|KR|🇰🇷|768ms|
-  - 美国|US|🇺🇸|796ms|
-  - 土耳其|TR|🇹🇷|768ms|
-  - 波兰|PL|🇵🇱|862ms|
-  - 罗马尼亚|RO|🇷🇴|805ms|
-  - 美国|US|🇺🇸|817ms|
+  - 意大利|IT|🇮🇹|539ms|
+  - 荷兰|NL|🇳🇱|547ms|
+  - 美国|US|🇺🇸|549ms|
+  - 新加坡|SG|🇸🇬|572ms|
+  - 德国|DE|🇩🇪|574ms|
+  - 美国|US|🇺🇸|227ms|
+  - 美国|US|🇺🇸|586ms|
+  - 德国|DE|🇩🇪|615ms|
+  - 芬兰|FI|🇫🇮|616ms|
+  - 芬兰|FI|🇫🇮|617ms|
+  - 美国|US|🇺🇸|467ms|
+  - 美国|US|🇺🇸|335ms|
+  - 瑞典|SE|🇸🇪|631ms|
+  - 西班牙|ES|🇪🇸|539ms|
+  - 瑞典|SE|🇸🇪|649ms|
+  - 日本|JP|🇯🇵|498ms|
+  - 英国|GB|🇬🇧|658ms|
+  - 芬兰|FI|🇫🇮|664ms|
+  - 德国|DE|🇩🇪|665ms|
+  - 德国|DE|🇩🇪|665ms|-[1]
+  - 美国|US|🇺🇸|141ms|
+  - 未知|UNKNOWN|🏳️|676ms|
+  - 德国|DE|🇩🇪|465ms|
+  - 美国|US|🇺🇸|153ms|-[2]
+  - 德国|DE|🇩🇪|683ms|
+  - 未知|UNKNOWN|🏳️|685ms|
+  - 瑞士|CH|🇨🇭|688ms|
+  - 美国|US|🇺🇸|163ms|-[1]
+  - 德国|DE|🇩🇪|691ms|
+  - 德国|DE|🇩🇪|692ms|
+  - 塞尔维亚|RS|🇷🇸|693ms|
+  - 美国|US|🇺🇸|144ms|
+  - 德国|DE|🇩🇪|539ms|
+  - 瑞士|CH|🇨🇭|699ms|
+  - 德国|DE|🇩🇪|700ms|
+  - 塞尔维亚|RS|🇷🇸|699ms|
+  - 德国|DE|🇩🇪|700ms|-[1]
+  - 美国|US|🇺🇸|599ms|
+  - 塞尔维亚|RS|🇷🇸|706ms|
+  - 美国|US|🇺🇸|159ms|-[1]
+  - 塞尔维亚|RS|🇷🇸|707ms|
+  - 未知|UNKNOWN|🏳️|628ms|
+  - 荷兰|NL|🇳🇱|720ms|
+  - 荷兰|NL|🇳🇱|723ms|
+  - 荷兰|NL|🇳🇱|724ms|
+  - 德国|DE|🇩🇪|732ms|
+  - 荷兰|NL|🇳🇱|739ms|
+  - 荷兰|NL|🇳🇱|739ms|-[1]
+  - 荷兰|NL|🇳🇱|472ms|
+  - 巴西|BR|🇧🇷|748ms|
+  - 芬兰|FI|🇫🇮|749ms|
+  - 美国|US|🇺🇸|306ms|
+  - 荷兰|NL|🇳🇱|752ms|
+  - 芬兰|FI|🇫🇮|754ms|
+  - 美国|US|🇺🇸|308ms|
+  - 未知|UNKNOWN|🏳️|762ms|
+  - 未知|UNKNOWN|🏳️|763ms|
+  - 未知|UNKNOWN|🏳️|765ms|
+  - 荷兰|NL|🇳🇱|768ms|
+  - 荷兰|NL|🇳🇱|770ms|
+  - 新加坡|SG|🇸🇬|771ms|
+  - 美国|US|🇺🇸|245ms|
+  - 德国|DE|🇩🇪|534ms|
+  - 德国|DE|🇩🇪|788ms|
+  - 印度尼西亚|ID|🇮🇩|793ms|
+  - 波兰|PL|🇵🇱|805ms|
+  - 未知|UNKNOWN|🏳️|809ms|
+  - 法国|FR|🇫🇷|810ms|
+  - 德国|DE|🇩🇪|818ms|
+  - 法国|FR|🇫🇷|844ms|
+  - 日本|JP|🇯🇵|560ms|
+  - 德国|DE|🇩🇪|865ms|
+  - 美国|US|🇺🇸|866ms|
+  - 荷兰|NL|🇳🇱|475ms|
+  - 荷兰|NL|🇳🇱|570ms|
+  - 挪威|NO|🇳🇴|725ms|
+  - 意大利|IT|🇮🇹|849ms|
+  - 德国|DE|🇩🇪|467ms|-[1]
+  - 未知|UNKNOWN|🏳️|845ms|
+  - 新加坡|SG|🇸🇬|738ms|
+  - 未知|UNKNOWN|🏳️|780ms|
+  - 瑞士|CH|🇨🇭|538ms|
+  - 英国|GB|🇬🇧|582ms|
+  - 香港|HK|🇭🇰|600ms|
+  - 德国|DE|🇩🇪|571ms|
+  - 荷兰|NL|🇳🇱|757ms|
+  - 巴林|BH|🇧🇭|786ms|
+  - 美国|US|🇺🇸|818ms|
+  - 芬兰|FI|🇫🇮|677ms|
+  - 塔吉克斯坦|TJ|🇹🇯|718ms|
+  - 德国|DE|🇩🇪|740ms|
+  - 法国|FR|🇫🇷|801ms|
+  - 德国|DE|🇩🇪|704ms|
+  - 新加坡|SG|🇸🇬|765ms|
+  - 法国|FR|🇫🇷|780ms|
+  - 荷兰|NL|🇳🇱|736ms|
+  - 瑞士|CH|🇨🇭|687ms|
+  - 德国|DE|🇩🇪|844ms|
+  - 未知|UNKNOWN|🏳️|863ms|
   timeout: 5000
   tolerance: 200
   type: url-test
@@ -2694,178 +2069,155 @@ proxy-groups:
   lazy: true
   name: 负载均衡
   proxies:
-  - 美国|US|🇺🇸|115ms|
-  - 美国|US|🇺🇸|115ms|-[1]
-  - 美国|US|🇺🇸|120ms|
-  - 美国|US|🇺🇸|120ms|-[1]
-  - 美国|US|🇺🇸|120ms|-[2]
-  - 美国|US|🇺🇸|125ms|
-  - 美国|US|🇺🇸|126ms|
-  - 美国|US|🇺🇸|126ms|-[1]
-  - 美国|US|🇺🇸|132ms|
-  - 美国|US|🇺🇸|133ms|
-  - 美国|US|🇺🇸|139ms|
-  - 美国|US|🇺🇸|141ms|
-  - 美国|US|🇺🇸|142ms|
-  - 美国|US|🇺🇸|142ms|-[1]
-  - 美国|US|🇺🇸|144ms|
-  - 美国|US|🇺🇸|150ms|
-  - 美国|US|🇺🇸|150ms|-[1]
-  - 美国|US|🇺🇸|178ms|
-  - 美国|US|🇺🇸|186ms|
-  - 美国|US|🇺🇸|191ms|
-  - 美国|US|🇺🇸|190ms|
-  - 美国|US|🇺🇸|193ms|
-  - 美国|US|🇺🇸|210ms|
-  - 美国|US|🇺🇸|211ms|
-  - 美国|US|🇺🇸|219ms|
-  - 美国|US|🇺🇸|229ms|
+  - 美国|US|🇺🇸|73ms|
+  - 美国|US|🇺🇸|86ms|
+  - 美国|US|🇺🇸|100ms|
+  - 美国|US|🇺🇸|103ms|
   - 美国|US|🇺🇸|104ms|
-  - 美国|US|🇺🇸|141ms|-[1]
-  - 美国|US|🇺🇸|126ms|-[2]
-  - 美国|US|🇺🇸|152ms|
+  - 美国|US|🇺🇸|115ms|
+  - 美国|US|🇺🇸|138ms|
   - 美国|US|🇺🇸|153ms|
-  - 美国|US|🇺🇸|312ms|
-  - 美国|US|🇺🇸|318ms|
-  - 美国|US|🇺🇸|192ms|
+  - 美国|US|🇺🇸|156ms|
+  - 美国|US|🇺🇸|157ms|
+  - 美国|US|🇺🇸|156ms|-[1]
+  - 美国|US|🇺🇸|163ms|
+  - 美国|US|🇺🇸|168ms|
+  - 美国|US|🇺🇸|209ms|
+  - 美国|US|🇺🇸|209ms|-[1]
+  - 美国|US|🇺🇸|219ms|
+  - 美国|US|🇺🇸|159ms|
+  - 美国|US|🇺🇸|249ms|
+  - 美国|US|🇺🇸|153ms|-[1]
+  - 美国|US|🇺🇸|270ms|
+  - 墨西哥|MX|🇲🇽|289ms|
+  - 美国|US|🇺🇸|289ms|
+  - 美国|US|🇺🇸|137ms|
+  - 美国|US|🇺🇸|340ms|
+  - 美国|US|🇺🇸|208ms|
   - 美国|US|🇺🇸|348ms|
-  - 美国|US|🇺🇸|378ms|
-  - 美国|US|🇺🇸|169ms|
-  - 德国|DE|🇩🇪|392ms|
-  - 荷兰|NL|🇳🇱|395ms|
-  - 德国|DE|🇩🇪|398ms|
-  - 美国|US|🇺🇸|171ms|
-  - 荷兰|NL|🇳🇱|413ms|
-  - 德国|DE|🇩🇪|414ms|
-  - 德国|DE|🇩🇪|418ms|
-  - 美国|US|🇺🇸|420ms|
-  - 法国|FR|🇫🇷|421ms|
-  - 美国|US|🇺🇸|141ms|-[2]
-  - 德国|DE|🇩🇪|441ms|
-  - 美国|US|🇺🇸|252ms|
-  - 美国|US|🇺🇸|181ms|
-  - 芬兰|FI|🇫🇮|466ms|
-  - 荷兰|NL|🇳🇱|490ms|
-  - 英国|GB|🇬🇧|499ms|
-  - 德国|DE|🇩🇪|503ms|
-  - 西班牙|ES|🇪🇸|503ms|
-  - 德国|DE|🇩🇪|503ms|-[1]
-  - 美国|US|🇺🇸|503ms|
-  - 德国|DE|🇩🇪|504ms|
-  - 德国|DE|🇩🇪|505ms|
-  - 荷兰|NL|🇳🇱|520ms|
-  - 西班牙|ES|🇪🇸|523ms|
-  - 美国|US|🇺🇸|130ms|
-  - 德国|DE|🇩🇪|526ms|
-  - 荷兰|NL|🇳🇱|526ms|
-  - 荷兰|NL|🇳🇱|528ms|
-  - 德国|DE|🇩🇪|529ms|
-  - 德国|DE|🇩🇪|529ms|-[1]
-  - 英国|GB|🇬🇧|537ms|
-  - 荷兰|NL|🇳🇱|537ms|
-  - 德国|DE|🇩🇪|541ms|
-  - 荷兰|NL|🇳🇱|540ms|
+  - 加拿大|CA|🇨🇦|349ms|
+  - 美国|US|🇺🇸|354ms|
+  - 美国|US|🇺🇸|367ms|
+  - 美国|US|🇺🇸|411ms|
+  - 美国|US|🇺🇸|274ms|
+  - 日本|JP|🇯🇵|446ms|
+  - 德国|DE|🇩🇪|448ms|
+  - 德国|DE|🇩🇪|464ms|
+  - 荷兰|NL|🇳🇱|467ms|
+  - 德国|DE|🇩🇪|468ms|
+  - 德国|DE|🇩🇪|467ms|
+  - 美国|US|🇺🇸|114ms|
+  - 墨西哥|MX|🇲🇽|484ms|
+  - 法国|FR|🇫🇷|485ms|
+  - 法国|FR|🇫🇷|514ms|
+  - 荷兰|NL|🇳🇱|515ms|
+  - 美国|US|🇺🇸|521ms|
+  - 德国|DE|🇩🇪|523ms|
+  - 德国|DE|🇩🇪|525ms|
+  - 奥地利|AT|🇦🇹|530ms|
+  - 荷兰|NL|🇳🇱|531ms|
+  - 西班牙|ES|🇪🇸|531ms|
+  - 德国|DE|🇩🇪|537ms|
   - 德国|DE|🇩🇪|540ms|
-  - 美国|US|🇺🇸|143ms|
-  - 韩国|KR|🇰🇷|551ms|
-  - 英国|GB|🇬🇧|552ms|
-  - 美国|US|🇺🇸|111ms|
-  - 德国|DE|🇩🇪|562ms|
-  - 德国|DE|🇩🇪|577ms|
-  - 荷兰|NL|🇳🇱|577ms|
-  - 德国|DE|🇩🇪|398ms|-[1]
-  - 瑞士|CH|🇨🇭|580ms|
-  - 美国|US|🇺🇸|440ms|
-  - 意大利|IT|🇮🇹|584ms|
-  - 瑞士|CH|🇨🇭|584ms|
-  - 美国|US|🇺🇸|119ms|
-  - 德国|DE|🇩🇪|590ms|
-  - 美国|US|🇺🇸|479ms|
-  - 土耳其|TR|🇹🇷|596ms|
-  - 瑞典|SE|🇸🇪|599ms|
-  - 芬兰|FI|🇫🇮|604ms|
-  - 瑞典|SE|🇸🇪|611ms|
-  - 挪威|NO|🇳🇴|618ms|
-  - 芬兰|FI|🇫🇮|620ms|
-  - 美国|US|🇺🇸|222ms|
-  - 瑞典|SE|🇸🇪|627ms|
-  - 美国|US|🇺🇸|200ms|
-  - 荷兰|NL|🇳🇱|426ms|
-  - 荷兰|NL|🇳🇱|641ms|
-  - 美国|US|🇺🇸|115ms|-[2]
-  - 日本|JP|🇯🇵|525ms|
-  - 美国|US|🇺🇸|142ms|-[2]
-  - 美国|US|🇺🇸|145ms|
-  - 西班牙|ES|🇪🇸|509ms|
-  - 德国|DE|🇩🇪|648ms|
-  - 德国|DE|🇩🇪|649ms|
-  - 荷兰|NL|🇳🇱|652ms|
-  - 波兰|PL|🇵🇱|654ms|
-  - 荷兰|NL|🇳🇱|512ms|
-  - 美国|US|🇺🇸|242ms|
-  - 法国|FR|🇫🇷|664ms|
-  - 美国|US|🇺🇸|129ms|
-  - 荷兰|NL|🇳🇱|680ms|
-  - 荷兰|NL|🇳🇱|533ms|
-  - 日本|JP|🇯🇵|557ms|
-  - 塞尔维亚|RS|🇷🇸|686ms|
-  - 丹麦|DK|🇩🇰|566ms|
-  - 塞尔维亚|RS|🇷🇸|694ms|
-  - 美国|US|🇺🇸|173ms|
-  - 德国|DE|🇩🇪|528ms|
-  - 韩国|KR|🇰🇷|716ms|
-  - 德国|DE|🇩🇪|577ms|-[1]
-  - 德国|DE|🇩🇪|722ms|
-  - 美国|US|🇺🇸|231ms|
-  - 瑞典|SE|🇸🇪|737ms|
-  - 瑞士|CH|🇨🇭|740ms|
-  - 瑞士|CH|🇨🇭|442ms|
-  - 芬兰|FI|🇫🇮|765ms|
-  - 西班牙|ES|🇪🇸|509ms|-[1]
-  - 美国|US|🇺🇸|458ms|
-  - 挪威|NO|🇳🇴|773ms|
-  - 芬兰|FI|🇫🇮|621ms|
-  - 荷兰|NL|🇳🇱|549ms|
-  - 瑞典|SE|🇸🇪|595ms|
-  - 克罗地亚|HR|🇭🇷|786ms|
-  - 瑞士|CH|🇨🇭|440ms|
-  - 克罗地亚|HR|🇭🇷|803ms|
-  - 克罗地亚|HR|🇭🇷|808ms|
-  - 美国|US|🇺🇸|833ms|
-  - 德国|DE|🇩🇪|833ms|
-  - 瑞士|CH|🇨🇭|843ms|
-  - 美国|US|🇺🇸|844ms|
-  - 克罗地亚|HR|🇭🇷|744ms|
-  - 未知|UNKNOWN|🏳️|323ms|
-  - 法国|FR|🇫🇷|695ms|
-  - 瑞典|SE|🇸🇪|570ms|
-  - 芬兰|FI|🇫🇮|693ms|
-  - 德国|DE|🇩🇪|397ms|
-  - 德国|DE|🇩🇪|412ms|
-  - 塞尔维亚|RS|🇷🇸|694ms|-[1]
-  - 荷兰|NL|🇳🇱|574ms|
-  - 芬兰|FI|🇫🇮|602ms|
-  - 芬兰|FI|🇫🇮|466ms|-[1]
-  - 奥地利|AT|🇦🇹|478ms|
-  - 意大利|IT|🇮🇹|583ms|
-  - 瑞士|CH|🇨🇭|588ms|
-  - 荷兰|NL|🇳🇱|520ms|-[1]
-  - 荷兰|NL|🇳🇱|512ms|-[1]
-  - 波兰|PL|🇵🇱|639ms|
-  - 德国|DE|🇩🇪|580ms|
-  - 德国|DE|🇩🇪|587ms|
-  - 瑞士|CH|🇨🇭|572ms|
-  - 韩国|KR|🇰🇷|558ms|
-  - 挪威|NO|🇳🇴|619ms|
-  - 波兰|PL|🇵🇱|660ms|
-  - 荷兰|NL|🇳🇱|640ms|
-  - 美国|US|🇺🇸|800ms|
-  - 韩国|KR|🇰🇷|768ms|
-  - 美国|US|🇺🇸|796ms|
-  - 土耳其|TR|🇹🇷|768ms|
-  - 波兰|PL|🇵🇱|862ms|
-  - 罗马尼亚|RO|🇷🇴|805ms|
-  - 美国|US|🇺🇸|817ms|
+  - 意大利|IT|🇮🇹|539ms|
+  - 荷兰|NL|🇳🇱|547ms|
+  - 美国|US|🇺🇸|549ms|
+  - 新加坡|SG|🇸🇬|572ms|
+  - 德国|DE|🇩🇪|574ms|
+  - 美国|US|🇺🇸|227ms|
+  - 美国|US|🇺🇸|586ms|
+  - 德国|DE|🇩🇪|615ms|
+  - 芬兰|FI|🇫🇮|616ms|
+  - 芬兰|FI|🇫🇮|617ms|
+  - 美国|US|🇺🇸|467ms|
+  - 美国|US|🇺🇸|335ms|
+  - 瑞典|SE|🇸🇪|631ms|
+  - 西班牙|ES|🇪🇸|539ms|
+  - 瑞典|SE|🇸🇪|649ms|
+  - 日本|JP|🇯🇵|498ms|
+  - 英国|GB|🇬🇧|658ms|
+  - 芬兰|FI|🇫🇮|664ms|
+  - 德国|DE|🇩🇪|665ms|
+  - 德国|DE|🇩🇪|665ms|-[1]
+  - 美国|US|🇺🇸|141ms|
+  - 未知|UNKNOWN|🏳️|676ms|
+  - 德国|DE|🇩🇪|465ms|
+  - 美国|US|🇺🇸|153ms|-[2]
+  - 德国|DE|🇩🇪|683ms|
+  - 未知|UNKNOWN|🏳️|685ms|
+  - 瑞士|CH|🇨🇭|688ms|
+  - 美国|US|🇺🇸|163ms|-[1]
+  - 德国|DE|🇩🇪|691ms|
+  - 德国|DE|🇩🇪|692ms|
+  - 塞尔维亚|RS|🇷🇸|693ms|
+  - 美国|US|🇺🇸|144ms|
+  - 德国|DE|🇩🇪|539ms|
+  - 瑞士|CH|🇨🇭|699ms|
+  - 德国|DE|🇩🇪|700ms|
+  - 塞尔维亚|RS|🇷🇸|699ms|
+  - 德国|DE|🇩🇪|700ms|-[1]
+  - 美国|US|🇺🇸|599ms|
+  - 塞尔维亚|RS|🇷🇸|706ms|
+  - 美国|US|🇺🇸|159ms|-[1]
+  - 塞尔维亚|RS|🇷🇸|707ms|
+  - 未知|UNKNOWN|🏳️|628ms|
+  - 荷兰|NL|🇳🇱|720ms|
+  - 荷兰|NL|🇳🇱|723ms|
+  - 荷兰|NL|🇳🇱|724ms|
+  - 德国|DE|🇩🇪|732ms|
+  - 荷兰|NL|🇳🇱|739ms|
+  - 荷兰|NL|🇳🇱|739ms|-[1]
+  - 荷兰|NL|🇳🇱|472ms|
+  - 巴西|BR|🇧🇷|748ms|
+  - 芬兰|FI|🇫🇮|749ms|
+  - 美国|US|🇺🇸|306ms|
+  - 荷兰|NL|🇳🇱|752ms|
+  - 芬兰|FI|🇫🇮|754ms|
+  - 美国|US|🇺🇸|308ms|
+  - 未知|UNKNOWN|🏳️|762ms|
+  - 未知|UNKNOWN|🏳️|763ms|
+  - 未知|UNKNOWN|🏳️|765ms|
+  - 荷兰|NL|🇳🇱|768ms|
+  - 荷兰|NL|🇳🇱|770ms|
+  - 新加坡|SG|🇸🇬|771ms|
+  - 美国|US|🇺🇸|245ms|
+  - 德国|DE|🇩🇪|534ms|
+  - 德国|DE|🇩🇪|788ms|
+  - 印度尼西亚|ID|🇮🇩|793ms|
+  - 波兰|PL|🇵🇱|805ms|
+  - 未知|UNKNOWN|🏳️|809ms|
+  - 法国|FR|🇫🇷|810ms|
+  - 德国|DE|🇩🇪|818ms|
+  - 法国|FR|🇫🇷|844ms|
+  - 日本|JP|🇯🇵|560ms|
+  - 德国|DE|🇩🇪|865ms|
+  - 美国|US|🇺🇸|866ms|
+  - 荷兰|NL|🇳🇱|475ms|
+  - 荷兰|NL|🇳🇱|570ms|
+  - 挪威|NO|🇳🇴|725ms|
+  - 意大利|IT|🇮🇹|849ms|
+  - 德国|DE|🇩🇪|467ms|-[1]
+  - 未知|UNKNOWN|🏳️|845ms|
+  - 新加坡|SG|🇸🇬|738ms|
+  - 未知|UNKNOWN|🏳️|780ms|
+  - 瑞士|CH|🇨🇭|538ms|
+  - 英国|GB|🇬🇧|582ms|
+  - 香港|HK|🇭🇰|600ms|
+  - 德国|DE|🇩🇪|571ms|
+  - 荷兰|NL|🇳🇱|757ms|
+  - 巴林|BH|🇧🇭|786ms|
+  - 美国|US|🇺🇸|818ms|
+  - 芬兰|FI|🇫🇮|677ms|
+  - 塔吉克斯坦|TJ|🇹🇯|718ms|
+  - 德国|DE|🇩🇪|740ms|
+  - 法国|FR|🇫🇷|801ms|
+  - 德国|DE|🇩🇪|704ms|
+  - 新加坡|SG|🇸🇬|765ms|
+  - 法国|FR|🇫🇷|780ms|
+  - 荷兰|NL|🇳🇱|736ms|
+  - 瑞士|CH|🇨🇭|687ms|
+  - 德国|DE|🇩🇪|844ms|
+  - 未知|UNKNOWN|🏳️|863ms|
   strategy: consistent-hashing
   timeout: 5000
   type: load-balance
@@ -2893,70 +2245,53 @@ proxy-groups:
   lazy: true
   name: 美国AI节点
   proxies:
-  - 美国|US|🇺🇸|115ms|
-  - 美国|US|🇺🇸|115ms|-[1]
-  - 美国|US|🇺🇸|120ms|
-  - 美国|US|🇺🇸|120ms|-[1]
-  - 美国|US|🇺🇸|120ms|-[2]
-  - 美国|US|🇺🇸|125ms|
-  - 美国|US|🇺🇸|126ms|
-  - 美国|US|🇺🇸|126ms|-[1]
-  - 美国|US|🇺🇸|132ms|
-  - 美国|US|🇺🇸|133ms|
-  - 美国|US|🇺🇸|139ms|
-  - 美国|US|🇺🇸|141ms|
-  - 美国|US|🇺🇸|142ms|
-  - 美国|US|🇺🇸|142ms|-[1]
-  - 美国|US|🇺🇸|144ms|
-  - 美国|US|🇺🇸|150ms|
-  - 美国|US|🇺🇸|150ms|-[1]
-  - 美国|US|🇺🇸|178ms|
-  - 美国|US|🇺🇸|186ms|
-  - 美国|US|🇺🇸|191ms|
-  - 美国|US|🇺🇸|190ms|
-  - 美国|US|🇺🇸|193ms|
-  - 美国|US|🇺🇸|210ms|
-  - 美国|US|🇺🇸|211ms|
-  - 美国|US|🇺🇸|219ms|
-  - 美国|US|🇺🇸|229ms|
+  - 美国|US|🇺🇸|73ms|
+  - 美国|US|🇺🇸|86ms|
+  - 美国|US|🇺🇸|100ms|
+  - 美国|US|🇺🇸|103ms|
   - 美国|US|🇺🇸|104ms|
-  - 美国|US|🇺🇸|141ms|-[1]
-  - 美国|US|🇺🇸|126ms|-[2]
-  - 美国|US|🇺🇸|152ms|
+  - 美国|US|🇺🇸|115ms|
+  - 美国|US|🇺🇸|138ms|
   - 美国|US|🇺🇸|153ms|
-  - 美国|US|🇺🇸|312ms|
-  - 美国|US|🇺🇸|318ms|
-  - 美国|US|🇺🇸|192ms|
+  - 美国|US|🇺🇸|156ms|
+  - 美国|US|🇺🇸|157ms|
+  - 美国|US|🇺🇸|156ms|-[1]
+  - 美国|US|🇺🇸|163ms|
+  - 美国|US|🇺🇸|168ms|
+  - 美国|US|🇺🇸|209ms|
+  - 美国|US|🇺🇸|209ms|-[1]
+  - 美国|US|🇺🇸|219ms|
+  - 美国|US|🇺🇸|159ms|
+  - 美国|US|🇺🇸|249ms|
+  - 美国|US|🇺🇸|153ms|-[1]
+  - 美国|US|🇺🇸|270ms|
+  - 美国|US|🇺🇸|289ms|
+  - 美国|US|🇺🇸|137ms|
+  - 美国|US|🇺🇸|340ms|
+  - 美国|US|🇺🇸|208ms|
   - 美国|US|🇺🇸|348ms|
-  - 美国|US|🇺🇸|378ms|
-  - 美国|US|🇺🇸|169ms|
-  - 美国|US|🇺🇸|171ms|
-  - 美国|US|🇺🇸|420ms|
-  - 美国|US|🇺🇸|141ms|-[2]
-  - 美国|US|🇺🇸|252ms|
-  - 美国|US|🇺🇸|181ms|
-  - 美国|US|🇺🇸|503ms|
-  - 美国|US|🇺🇸|130ms|
-  - 美国|US|🇺🇸|143ms|
-  - 美国|US|🇺🇸|111ms|
-  - 美国|US|🇺🇸|440ms|
-  - 美国|US|🇺🇸|119ms|
-  - 美国|US|🇺🇸|479ms|
-  - 美国|US|🇺🇸|222ms|
-  - 美国|US|🇺🇸|200ms|
-  - 美国|US|🇺🇸|115ms|-[2]
-  - 美国|US|🇺🇸|142ms|-[2]
-  - 美国|US|🇺🇸|145ms|
-  - 美国|US|🇺🇸|242ms|
-  - 美国|US|🇺🇸|129ms|
-  - 美国|US|🇺🇸|173ms|
-  - 美国|US|🇺🇸|231ms|
-  - 美国|US|🇺🇸|458ms|
-  - 美国|US|🇺🇸|833ms|
-  - 美国|US|🇺🇸|844ms|
-  - 美国|US|🇺🇸|800ms|
-  - 美国|US|🇺🇸|796ms|
-  - 美国|US|🇺🇸|817ms|
+  - 美国|US|🇺🇸|354ms|
+  - 美国|US|🇺🇸|367ms|
+  - 美国|US|🇺🇸|411ms|
+  - 美国|US|🇺🇸|274ms|
+  - 美国|US|🇺🇸|114ms|
+  - 美国|US|🇺🇸|521ms|
+  - 美国|US|🇺🇸|549ms|
+  - 美国|US|🇺🇸|227ms|
+  - 美国|US|🇺🇸|586ms|
+  - 美国|US|🇺🇸|467ms|
+  - 美国|US|🇺🇸|335ms|
+  - 美国|US|🇺🇸|141ms|
+  - 美国|US|🇺🇸|153ms|-[2]
+  - 美国|US|🇺🇸|163ms|-[1]
+  - 美国|US|🇺🇸|144ms|
+  - 美国|US|🇺🇸|599ms|
+  - 美国|US|🇺🇸|159ms|-[1]
+  - 美国|US|🇺🇸|306ms|
+  - 美国|US|🇺🇸|308ms|
+  - 美国|US|🇺🇸|245ms|
+  - 美国|US|🇺🇸|866ms|
+  - 美国|US|🇺🇸|818ms|
   - 代理模式
   - DIRECT
   timeout: 5000
