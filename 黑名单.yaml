@@ -1294,6 +1294,7 @@ blacklist:
 - hysteria2:104.168.10.176:35205:dongtaiwang.com
 - hysteria2:104.233.178.178:443:fanvpn.net
 - hysteria2:104.233.178.179:443:fanvpn.net
+- hysteria2:107.149.185.105:8443:YAzkouyV0NDkUEt0sZL0qQ
 - hysteria2:107.149.232.92:443:fanvpn.net
 - hysteria2:107.167.18.108:443:2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d
 - hysteria2:107.167.18.123:1743:16955d72-1794-11f0-a035-f23c95b6f51d
@@ -1682,6 +1683,7 @@ blacklist:
 - hysteria2:155.94.134.183:11592:ca78f919e6
 - hysteria2:155.94.171.19:443:StXwWzEuL1S7iumLVQQ+9Yqyk92OlUAn
 - hysteria2:156.229.165.91:55000:37a4f1e6-c0d8-44c1-9a09-f25a8290da82
+- hysteria2:156.231.116.252:10646:vn6ur865fuguzrhm
 - hysteria2:156.246.93.237:443:36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6
 - hysteria2:156.59.254.122:443:UTMHi2CdZDhmWKEeBcdL9r3q
 - hysteria2:156.59.62.115:443:N1_cT1DWTo8QV5q0GckpOynd
@@ -1718,6 +1720,7 @@ blacklist:
 - hysteria2:168.113.254.183:443:3098af7f-dd3e-0001-b8e5-05a194206ac0
 - hysteria2:168.113.254.247:443:00717a40-f058-0001-bd8b-946b3d578273
 - hysteria2:168.113.254.247:443:b006650f-8771-0001-b7fa-e18fc6e80ef1
+- hysteria2:168.138.161.153:16435:dca14e9f-0501-4b65-b740-b801c09fd80c
 - hysteria2:171.22.138.3:8451:fb721937-6284-4892-9cbd-c3ba2cb66b4a
 - hysteria2:171.22.183.158:42848:04920673-035c-410d-94e4-5b1469d3fb6f
 - 'hysteria2:171a4d7a-a1f0-499c-9fc5-3915c8b1f47b@ufcaxsoooxez3p6h.5273ef7a.e.yuetong.online:19310:'
@@ -2144,6 +2147,7 @@ blacklist:
 - 'hysteria2:2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d@a91af2af-tmm5c0-twnp5a-ahsb.hk3.hyhuawei.com:443:'
 - hysteria2:3.106.35.101:36712:linlin-2026
 - hysteria2:3.120.145.15:41018:5s7qa8f78hznlw8g
+- hysteria2:3.16.50.88:443:H7mP2xY9kJ4nQ8wR5tF6vB3z
 - hysteria2:3.34.131.153:443:7e68e32f-8015-4f37-9082-70e8b0b58043
 - hysteria2:3.34.186.157:443:7e68e32f-8015-4f37-9082-70e8b0b58043
 - hysteria2:3.34.200.45:443:7e68e32f-8015-4f37-9082-70e8b0b58043
@@ -2257,6 +2261,7 @@ blacklist:
 - hysteria2:38.175.202.26:443:wvA0PtDIuFbSqooIC2goKzFr
 - hysteria2:38.207.136.9:443:FuxeHy2_2026Pass
 - hysteria2:38.47.105.5:8443:vps_hy2_password_2026
+- hysteria2:38.75.194.235:34433:ZdckBHkteo9SFxcbcz7dVPw1
 - hysteria2:38.76.150.108:36712:AIcYjw5Oc9Rrrr9SGDUBbBIC
 - hysteria2:38861941-tmm5c0-tvb36r-1qwom.nw4.hyhuawei.com:443:8d0ec7cc-eefa-11ee-9b59-f23c91cfbbc9
 - hysteria2:390d213c-tmm5c0-ts3rye-mrtr.sg7.hyhuawei.com:443:28a8a4d0-3e02-11eb-a8bf-f23c91cfbbc9
@@ -2423,6 +2428,7 @@ blacklist:
 - hysteria2:48.102.142.245:443:96c05d38-f509-4968-8970-4a11918983ec
 - hysteria2:48.102.143.105:443:a297506d-7144-40dd-95a8-8f36294ca7ba
 - hysteria2:48.102.143.105:443:bf4a73fb-a07f-4e76-9d60-254347aebea1
+- hysteria2:48.102.166.185:443:aa1277571258a76e3274aa6bb30e38aa
 - hysteria2:48.102.202.77:443:96c05d38-f509-4968-8970-4a11918983ec
 - hysteria2:48.102.214.167:4444:a35c508f-4d5d-4531-842e-6e9d43c762c0
 - hysteria2:48.102.214.173:4444:8ea3b839-a364-4402-992d-aa6b5d3d2166
@@ -2594,6 +2600,7 @@ blacklist:
 - hysteria2:66.154.102.29:443:Hy2
 - hysteria2:66.154.102.29:8444:Hy2%4066.154.102.29%23Secure
 - hysteria2:66.154.102.29:8444:Hy2@66.154.102.29#Secure
+- hysteria2:66.42.62.253:443:lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
 - hysteria2:66.90.116.144:443:ff7af332-575f-4078-b4cc-0c6945a90fa6
 - hysteria2:66.94.121.46:443:gf1
 - hysteria2:66.94.121.46:443:gf1%3Agfhysteria2024
@@ -4616,6 +4623,7 @@ blacklist:
 - ss:107.181.155.27:2089:T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
 - ss:107.181.155.27:2089:gE-xKyJBjelgHz2-vjexshOhTuxG-0h7
 - ss:107.189.7.176:46294:bgQWg+zTiyoVMe9U6U72Ii6gffD7FPqjALnluOyB/k8=:EDqtwvLBF0CVoNjZrr+Nwomm4Os4jtH3ugFmPxTfEuU=
+- ss:108.129.118.103:443:0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - ss:108.129.137.23:443:0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - ss:108.129.240.236:443:0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - ss:108.129.251.8:443:amazonskr05
@@ -4920,6 +4928,7 @@ blacklist:
 - ss:13.40.26.209:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:13.40.30.86:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:13.40.48.169:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- ss:13.40.54.229:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:13.40.67.61:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:13.40.69.237:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:13.40.9.158:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
@@ -5527,6 +5536,7 @@ blacklist:
 - ss:149.22.87.204:443:shadowsocks
 - ss:149.22.87.240:443:shadowsocks
 - ss:149.22.87.241:443:shadowsocks
+- ss:149.22.91.238:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - ss:149.22.95.183:443:shadowsocks
 - ss:149.22.95.183:443:shadowsocks7
 - ss:149.28.255.6:816:GyZ5Xo0ht41vYmW3H4
@@ -5577,6 +5587,7 @@ blacklist:
 - ss:15.223.182.197:443:amazonskr05
 - ss:15.224.208.106:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
 - ss:15.224.211.68:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+- ss:15.224.211.68:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=7
 - ss:15.224.211.77:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
 - ss:15.224.220.131:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
 - ss:15.224.222.136:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
@@ -5650,6 +5661,7 @@ blacklist:
 - ss:151.242.251.153:8080:o5osZg269v5zHpYjr1xY9s
 - ss:151.244.111.50:57456:360e21d21977dc11
 - ss:151.244.111.50:57456:a58fa62b4944ddbf
+- ss:151.247.44.9:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - ss:151.248.126.38:110:nKjoYgr8vCMvyT3AZToPW2XkftY165Bw
 - ss:152.53.1.57:8388:AdawffFMHymlasRb0VOP3HFf7sTG5sJx
 - ss:152.53.106.143:2342:2bueDRvM0TvY7ttZCGy9AB
@@ -5755,6 +5767,8 @@ blacklist:
 - ss:158.173.20.208:443:shadowsocks
 - ss:158.173.20.208:443:shadowsocks7
 - ss:158.173.24.73:443:shadowsocks
+- ss:158.173.247.130:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- ss:158.173.247.66:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - ss:158.178.144.201:45819:ucQ0o3YYeedEb6oFUnlOPKrE/wqxTNJkUlQX0LExMO4=
 - ss:158.178.146.109:45819:a8ii2yncuhwoLpYzpTs14Ctz33WtPwqsVKGqwoRGLBA=
 - ss:158.178.157.15:45819:Lqb/eLDa4LnfF6j965FkZEXTWkH65B083ivjy0xFpiI=
@@ -5791,6 +5805,7 @@ blacklist:
 - ss:16.60.112.184:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:16.60.30.137:443:amazonskr05
 - ss:16.60.30.171:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- ss:16.61.220.148:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:16.61.237.83:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:160.16.123.124:10087:10086
 - ss:160.16.123.124:10087:100867
@@ -5820,9 +5835,11 @@ blacklist:
 - ss:162.19.59.162:443:asdKkaskJKfnsa
 - ss:162.19.59.163:443:asdKkaskJKfnsa
 - ss:162.19.59.165:443:asdKkaskJKfnsa
+- ss:162.211.120.107:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - ss:162.243.245.151:31100:DkA7OxSabRttPJzO9Ccf7L
 - ss:162.247.153.124:8388:YTA1N
 - ss:162.248.162.249:2443:mNQciatPYywzM_MZ03TxOA
+- ss:162.251.60.45:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - ss:162.251.61.221:800:G!yBwPWH3Vao
 - ss:162.251.61.221:802:G!yBwPWH3Vao
 - ss:162.251.61.221:803:G!yBwPWH3Vao
@@ -5832,6 +5849,7 @@ blacklist:
 - ss:162.251.61.221:808:G!yBwPWH3Vao
 - ss:162.251.61.221:809:G!yBwPWH3Vao
 - ss:162.251.61.221:812:G!yBwPWH3Vao
+- ss:162.251.61.239:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - ss:162.251.61.47:800:G!yBwPWH3Vao
 - ss:162.251.61.47:805:G!yBwPWH3Vao
 - ss:162.251.61.47:806:G!yBwPWH3Vao
@@ -6127,6 +6145,7 @@ blacklist:
 - ss:168.63.68.5:443:ntxb1jHgYlCB6Cm2
 - ss:169.150.202.174:990:f8f7aCzcPKbsF8p3
 - ss:169.197.140.247:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- ss:169.197.141.139:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - ss:169.197.141.14:7001:RexnBgU7EV5ADxG
 - ss:169.197.141.14:9101:e4FCWrgpkji3QY
 - ss:169.197.141.187:5001:Y6R9pAtvxxzmGC
@@ -6507,6 +6526,7 @@ blacklist:
 - ss:18.135.15.16:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:18.135.27.52:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:18.135.5.220:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- ss:18.135.5.239:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:18.139.0.110:8313:ljqdalu13..
 - ss:18.139.0.110:8316:ljqdalu13..
 - ss:18.139.0.110:8319:ljqdalu13..
@@ -6592,6 +6612,7 @@ blacklist:
 - ss:18.198.4.216:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - ss:18.199.141.112:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - ss:18.199.144.87:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- ss:18.199.160.93:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - ss:18.199.171.99:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - ss:18.199.87.125:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - ss:18.202.222.229:443:0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
@@ -6685,6 +6706,7 @@ blacklist:
 - ss:185.155.96.155:8444:k7u13ffdY_bKDfA23k7JNeASMgLWJvjz
 - ss:185.155.96.155:8444:sXxGpVSgvJ2Xt19_4-Zhqj2UM3r456dq
 - ss:185.156.109.75:2066:BmtKblZmd-eauC1m6qHP5A
+- ss:185.156.110.20:1080:RS3tvgyuIg1Lqzq2D7YbvpsBP7aHBVxg
 - ss:185.156.110.92:443:gXOXk2FJwsz9P6nXIICuDNOqF9gWX1dn
 - ss:185.156.174.106:1080:Vr06rU_v1vFPYeXq9zbsAA
 - ss:185.156.47.97:9443:eveaaTOb8ji8yntw2Z9yWUG0d6Ir8Ld8m3ymH8THdC5egiTH1mXCiBc0Skr7FibH
@@ -6881,6 +6903,8 @@ blacklist:
 - ss:185.93.173.218:990:f8f7aCzcPKbsF8p3
 - ss:185.93.173.246:20008:EOJ9IX4SX0LKWY2A
 - ss:185.93.173.60:990:ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+- ss:185.93.68.214:2053:E5W+0sixBIscvIY9np/bpw==
+- ss:185.93.68.214:2053:E5W+0sixBIscvIY9np/bpw==:cCJCY4W6+uKrFAY9ov92Ww==
 - ss:185.94.29.242:5228:NQRCh-qm11GH9MaRWX9NdmSdWaGRhFeS
 - ss:185.94.29.250:5228:NQRCh-qm11GH9MaRWX9NdmSdWaGRhFeS
 - ss:185.99.3.108:37588:kD9vkjnE6dsUzwQfvKkPkQAd
@@ -7237,9 +7261,11 @@ blacklist:
 - ss:197.140.29.76:990:ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
 - ss:198.100.154.175:8080:3h3hb2gptqz6suyt
 - ss:198.100.154.175:8080:9dtksxhydjbjkg0w
+- ss:198.100.154.175:8080:kuvt51awukmg4i5b
 - ss:198.147.22.87:33998:NHwQTPLCfaTMSqTnU3mjcSxe
 - ss:198.181.56.163:238:bwhskrskr05
 - ss:198.244.149.86:26115:fa76d6f09c203a59
+- ss:198.244.167.206:8388:zRZNBszYyWo5
 - ss:198.244.201.129:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - ss:198.244.201.129:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=7
 - ss:198.244.202.215:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -7288,6 +7314,7 @@ blacklist:
 - ss:2.59.163.106:2222:qscavF5UviIL-8V-E4raBA
 - ss:2.59.58.32:1883:QF6wGXmPQ8VkiafXxmIR70yvQG7TD43W+FTrM3oFogE=:kUGV+ktCkRQQrrECd9egvrRBsm60oZL7SIDDBjXUcMw=
 - ss:2.7.1.2:5:123456
+- ss:2.7.9.2:6:123456
 - ss:20.101.46.229:443:y7KeRTzmH0vXT2kp
 - ss:20.106.241.226:5008:5008
 - ss:20.106.241.226:9806:9806
@@ -7430,6 +7457,7 @@ blacklist:
 - ss:206.1.102.113:39080:IWNhDRI2kh8OrvqVsm1el8NVvQd6beD7y14ZOlspQl8=:5ZHpKFeM3TVHdUFkfRzEKkLLTKWmXkfKhC61GRFC17k=
 - ss:206.1.102.18:34315:4kvZP4tB/2+lEz5nwbxbm6LTA91i+7GYKfRguljJsIU=:YdUcxD0soko3QdPJ5i/MQDxyUCYfm4+p4VA+bTysb2s=
 - ss:206.1.102.18:34315:5kvZP4tB/2+lEz5nwbxbm6LTA91i+7GYKfRguljJsIU=:9aZFFUh2Oln/M71jO2wEQJExF9MJtsdkHg/lUb39ugM=
+- ss:206.1.103.111:37453:P1SsoUJc3BZyjXXGNkd+xW/qAu9pNil2ULiuBoo8noo=:89cA3i03z3XDJwxxiepM8QEbqTd+0dBVe7/Xxa/RzPc=
 - ss:206.1.103.120:24374:hEzBZw+S3SFV5kRjyKhvnfu7NASZXlfkzCosaqj+ios=:CIGAOWB9WI6ThC+rRufkyyEld6B5Z0AUICHiXPXfYHg=
 - ss:206.1.103.120:43994:9AJwpBu/u8O/cUgi2mJvrd3ocNsFXtwl8ZGU/LCZVW8=
 - ss:206.1.103.120:43994:9AJwpBu/u8O/cUgi2mJvrd3ocNsFXtwl8ZGU/LCZVW8=:9DtF4XEyckXGkIUaorxzia9o7Zh4N1ExA0N1XQGflRM=
@@ -7961,7 +7989,9 @@ blacklist:
 - ss:3.112.172.152:443:amazonskr05
 - ss:3.112.193.151:443:amazonskr05
 - ss:3.112.36.195:443:amazonskr05
+- ss:3.121.208.141:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - ss:3.121.208.76:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- ss:3.121.212.214:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - ss:3.121.222.249:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - ss:3.122.241.248:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - ss:3.122.53.41:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
@@ -8088,6 +8118,7 @@ blacklist:
 - ss:3.79.184.50:1001:GNlAWjoNLV-yoNrI8hesRQ
 - ss:3.79.231.35:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - ss:3.79.47.19:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- ss:3.8.101.50:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:3.8.114.142:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:3.8.116.72:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:3.8.119.10:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
@@ -8155,6 +8186,7 @@ blacklist:
 - ss:31.76.30.79:10808:TmXSpcRBbhvHDg66bo2w89bToxQsbMoa
 - ss:31.77.10.59:58965:DPpk3OhbcFpFOpTnKnlGsi5kWH7BJTDv
 - ss:31.77.148.89:56752:rHmUhnjv7b+V8o3YWAMaIDBSBlgSNjv3zHYMu6ALFU8=
+- ss:31.77.75.78.sslip.io:8388:Twv+IASvMUJl7Or3sWhn1ztVXPrNyUp7UOW9YG0kTDo=:6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8=
 - ss:34.208.170.155:443:amazonskr05
 - ss:34.214.202.52:443:amazonskr05
 - ss:34.217.73.31:443:amazonskr05
@@ -8201,6 +8233,7 @@ blacklist:
 - ss:35.159.41.143:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - ss:35.176.112.173:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:35.176.248.236:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- ss:35.176.6.118:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:35.177.114.252:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:35.177.155.68:443:W74XFALLLuw6m5IA
 - ss:35.177.221.187:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
@@ -8215,7 +8248,9 @@ blacklist:
 - ss:35.178.6.34:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:35.178.82.244:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:35.179.107.15:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- ss:35.179.132.224:443:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - ss:35.180.110.148:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+- ss:35.180.110.14:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
 - ss:35.180.136.35:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
 - ss:35.180.158.253:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
 - ss:35.180.210.22:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
@@ -8334,6 +8369,7 @@ blacklist:
 - ss:38.107.226.132:8080:KixLvKzwjekG00rm
 - ss:38.107.226.132:8090:PCnnH6SQSnfoS27
 - ss:38.107.226.140:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- ss:38.107.226.140:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=7
 - ss:38.107.226.146:1230:H5S0hvcxRi#YLmgU
 - ss:38.107.226.146:2375:faBAoD54k87UJG7
 - ss:38.107.226.146:2376:faBAoD54k87UJG7
@@ -8486,6 +8522,7 @@ blacklist:
 - ss:38.114.114.69:8882:kDWvXYZoTBcGkC4
 - ss:38.114.114.69:9101:e4FCWrgpkji3QY
 - ss:38.114.114.69:9102:e4FCWrgpkji3QY
+- ss:38.114.120.191:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - ss:38.114.120.221:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - ss:38.114.120.221:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=7
 - ss:38.114.121.249:5498:lGqs95QkFHo2NV
@@ -8533,8 +8570,11 @@ blacklist:
 - ss:38.121.43.97:8080:KixLvKzwjekG00rm
 - ss:38.121.43.97:8091:PCnnH6SQSnfoS27
 - ss:38.121.43.97:8881:kDWvXYZoTBcGkC4
+- ss:38.128.66.211:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - ss:38.128.66.32:19999:ZRpeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - ss:38.128.66.32:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- ss:38.128.66.47:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- ss:38.135.24.131:443:hbGrpfvNrJsUmKmPbR3iY2
 - ss:38.14.254.139:8100:u7VfX8mD2zK4R9sW1w8YQA==
 - ss:38.14.254.139:8100:u7VfX8mD2zK4R9sW1w8YQA==:4DqqB3HH0OW+/uuBcsXJDA==
 - ss:38.143.66.146:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -8648,6 +8688,7 @@ blacklist:
 - ss:38.64.138.145:8090:PCnnH6SQSnfoS27
 - ss:38.64.138.145:8091:PCnnH6SQSnfoS27
 - ss:38.64.138.145:9101:e4FCWrgpkji3QY
+- ss:38.64.138.25:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - ss:38.64.138.53:1035:)1N1E6v0SU_rGTpg
 - ss:38.68.134.135:809:G!yBwPWH3Vao
 - ss:38.68.134.191:2375:faBAoD54k87UJG7
@@ -8998,6 +9039,7 @@ blacklist:
 - ss:38.91.107.225:805:G!yBwPWH3Vao
 - ss:38.91.107.225:809:G!yBwPWH3Vao
 - ss:38.91.107.225:812:G!yBwPWH3Vao
+- ss:38.91.107.244:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - ss:38.91.107.245:1230:H5S0hvcxRi#YLmgU
 - ss:38.91.107.37:4444:pKEW8JPByTVTLtM
 - ss:38.91.107.37:5003:g5MeD6Ft3CWlJId
@@ -9082,6 +9124,7 @@ blacklist:
 - ss:43.114.145.254:443:d4M6fAj9Q07uK4HePntATUAs1KBceMzq8hGPy1AFxFA=
 - ss:43.114.183.117:443:d4M6fAj9Q07uK4HePntATUAs1KBceMzq8hGPy1AFxFA=
 - ss:43.155.223.71:8388:UsIv5aKJabiqnYtY8IfWd6FfgjzrJlfZ
+- ss:43.160.157.206:18888:4b6bc6ca5a8dc860
 - ss:43.160.213.146:8388:ClzJLvRzIxivCXbf5X5jnSU0pLg5ffCEUL2AZoeLg94=
 - ss:43.160.213.146:8388:ClzJLvRzIxivCXbf5X5jnSU0pLg5ffCEUL2AZoeLg94=7
 - ss:43.161.217.165:80:MySecretPass123
@@ -9684,6 +9727,7 @@ blacklist:
 - ss:51.102.206.254:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - ss:51.105.36.101:13928:2gxDsKmZRuz4wRCKyXJdJl
 - ss:51.112.118.115:443:mps3FwmDjLrWaOVg
+- ss:51.112.5.55:443:W74XFALLLuw6m5IA
 - ss:51.124.217.177:62048:TRoGQKepg1AsWO2kTnfPnb
 - ss:51.141.73.244:29814:nEyOTWmtPG5tdgZqMQEq4R
 - ss:51.142.185.195:48359:xAvwGvaVh14or6wDUzHCwr
@@ -9741,6 +9785,7 @@ blacklist:
 - ss:51.38.123.51:8388:kBQA4ihPCmDzgdEd2RCu6A
 - ss:51.38.127.93:8080:03y5gbnyl4o1hc2n
 - ss:51.38.127.93:8080:2bys77ppnat6w2yg
+- ss:51.38.127.93:8080:dkpkfp5rb3xah7bp
 - ss:51.38.131.73:8443:PJirKQcyqbAiqebq4AHetGUkZuQvmT6ffwuyPFZu0ng=
 - ss:51.38.141.210:8388:dCmwaTQxKk6QAMzFnQdHkRhxHF1duniBX4OV9xIzLEE=
 - ss:51.38.141.210:8389:dCmwaTQxKk6QAMzFnQdHkRhxHF1duniBX4OV9xIzLEE=
@@ -9750,6 +9795,7 @@ blacklist:
 - ss:51.44.12.202:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
 - ss:51.44.164.78:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
 - ss:51.44.165.46:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+- ss:51.44.165.46:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=7
 - ss:51.44.165.5:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
 - ss:51.44.166.110:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
 - ss:51.44.168.156:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
@@ -9836,6 +9882,7 @@ blacklist:
 - ss:52.208.127.116:443:0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - ss:52.208.196.247:443:0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - ss:52.211.185.47:443:0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- ss:52.215.77.131:443:0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - ss:52.221.209.72:2096:bf5129f1-31f5-4edf-a07a-27ec31b26c1d
 - ss:52.221.222.224:8443:7e68e32f-8015-4f37-9082-70e8b0b58043
 - ss:52.221.223.188:2096:bf5129f1-31f5-4edf-a07a-27ec31b26c1d
@@ -9847,6 +9894,7 @@ blacklist:
 - ss:52.247.254.15:16792:nHBhAa3B5BsgoG6T3VZHVdGLIItbzKyEQU9AbJaaCMI=
 - ss:52.28.195.77:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - ss:52.30.25.48:443:0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- ss:52.31.73.124:443:0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - ss:52.47.136.80:443:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
 - ss:52.49.212.197:443:0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - ss:52.51.176.50:443:amazonskr05
@@ -10148,6 +10196,7 @@ blacklist:
 - ss:63.177.252.242:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - ss:63.180.174.194:443:amazonskr05
 - ss:63.180.235.16:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- ss:63.180.239.224:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - ss:63.180.248.105:1001:ipFdy_x5zsmJ0GqxOqPGKw
 - ss:63.180.254.10:443:amazonskr05
 - ss:63.180.254.91:443:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
@@ -10174,6 +10223,7 @@ blacklist:
 - ss:64.177.90.30:8388:BWyPPTusFKhGgzKh
 - ss:64.188.77.159:8390:EyGy11BMfeP-6UHjsgajWw
 - ss:64.188.98.2:8444:YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8=
+- ss:64.188.98.2:8444:YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8=:ZvE6yOKUS+F+zMe5989Mnx84et61Y37233tXqMqtSmc=
 - ss:64.20.33.86:15100:Desw9iilCyeRRgmw5Do1OpF/gbEcN66L
 - ss:64.20.53.126:17911:97b425d61ee0dbe58449e3614dae3e89
 - ss:64.227.132.137:80:NYK8DkZqmDLUQzaSbb2K3N
@@ -10735,6 +10785,7 @@ blacklist:
 - ss:81.12.35.246:8443:SOg9NNrasz6s7bbtrDE7Fw==:I79Ue0EiAMrReeJF63SIIQ==
 - ss:81.12.35.246:8443:SOg9NNrasz6s7bbtrDE7Fw==:iVNr4jrtlOQ790pRwaKn0A==
 - ss:81.12.80.10:8080:gXqk6/19VX5/wJYYbnV20Q==:fDNE24eHVzmcLdLXNBFdYA==
+- ss:81.12.80.14:8448:S3BdZjXhunHnmBjmJbzjMQ==
 - ss:81.12.80.15:8080:gXqk6/19VX5/wJYYbnV20Q==:K7GK+Epcy2jRRMi3BPXTOQ==
 - ss:81.12.80.5:8080:IsDcGLee0Vlvf3gbDpO+Fw==:26AirHiwxqLrkWrAsqyupQ==
 - ss:81.12.80.9:8080:96Ssgk3VCv8KHlzU3qySlw==:K7GK+Epcy2jRRMi3BPXTOQ==
@@ -11206,6 +11257,7 @@ blacklist:
 - ss:87.236.166.88:56134:uvKNudV-N8AUCrykPiyznA
 - ss:87.239.252.186:43154:XQWFem7TiT9tB2NAui7qMMovnsDtcFaFunrNcVvFBBDuS8TvDyrQtS1nxcP2auKgrPEJSEvTdV2ADcShg7CYz3tdcnUYM9PN
 - ss:87.239.255.109:40282:Pvvaw486867D2w4yctL2ULTQ
+- ss:88.198.75.112:35184:YrKhjSv++blv3D9kBTmrWORJfPbr3h0Y5a9StHgRIpA=
 - ss:88.198.75.112:35184:YrKhjSv++blv3D9kBTmrWORJfPbr3h0Y5a9StHgRIpA=:17l4Z2Qi1a7Fr0FcBwQ7Hk0Ti5+LCCrrlM1gFUY8Bbo=
 - ss:88.216.254.18:1080:V7WLaYdujkwnj6xxXq-2BSxGWEcSJtTA
 - ss:88.218.18.85:1008:gg4ze2bpu0wsy6s6
@@ -11530,6 +11582,7 @@ blacklist:
 - ss:[2a01:7e01::2000:28ff:fe46:c2c]:8443:https://t.me/Khan_aghavpn-https://t.me/Khan_aghavpn-https://t.me/Khan_aghavpn
 - ss:[2a01:7e01::2000:59ff:fe6c:cc67]:2080:xALPnQ4lrtg4dyGGhgP9eReyi9BsT18UjGQckcg1RkM=
 - ss:[2a01:7e01::2000:f5ff:fe16:4a57]:443:RLiwXstwjwcTSNd04418zT9CMlnL1UypT7/NGkaw3Rk=
+- ss:[2a01:7e01::2000:fdff:fee2:332d]:8443:boj52l1lkjwgvr0vsjsi0wydsiwjoip
 - ss:[2a0e:4007:7:82::1000]:27310:vYLMa9Au7wjadvHd7xeB6A==
 - ss:[2a12:5940:1527::2]:80:SaV68PD8ace6lAZkvukLqX3G6xBJ/PwMCalr+h3uxSo=
 - ss:[2a12:5940:1527::2]:80:T0fI0EdmSXqpdrFdsuW643yGO4MwlUBgQLfjhdRYWd4=
@@ -12396,6 +12449,7 @@ blacklist:
 - ss:leviko-gb7675.shopingggg.ir:8080:3trhawxytex6gj93
 - ss:leviko-gb7769.shopingggg.ir:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - ss:leviko-gb8384.shopingggg.ir:443:shadowsocks
+- ss:leviko-hr8386.shopingggg.ir:19999:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=7
 - ss:leviko-ie1576.shopingggg.ir:443:0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - ss:leviko-ie6839.shopingggg.ir:443:TWbPYvqLo64B4EPJ
 - ss:leviko-ie6840.shopingggg.ir:443:VBzys1cahfGVlOwR
@@ -12422,6 +12476,7 @@ blacklist:
 - ss:leviko-nl2957.shopingggg.ir:443:oZIoA69Q8yhcQV8ka3Pa3A
 - ss:leviko-nl4754.shopingggg.ir:8080:oZIoA69Q8yhcQV8ka3Pa3A
 - ss:leviko-nl5053.shopingggg.ir:8080:k1dBOmOB4oqi7Ump37a1bQ
+- ss:leviko-nl5100.shopingggg.ir:8080:oZIoA69Q8yhcQV8ka3Pa3A
 - ss:leviko-nl6763.shopingggg.ir:443:shadowsocks
 - ss:leviko-nl6763.shopingggg.ir:443:shadowsocks7
 - ss:leviko-nl8242.shopingggg.ir:443:shadowsocks
@@ -13246,6 +13301,7 @@ blacklist:
 - trojan:10-bpb-worker-panel.pages.dev:443:bpb-trojan
 - trojan:10-bpb-worker-panel.pages.dev:8443:bpb-trojan
 - trojan:10.32--2026.12.06.time:1032:1
+- trojan:10.32--2026.12.17.time:88:1
 - trojan:101.99.76.88:2053:f426d3c9-fb43-43c0-868b-898dfa451a74
 - trojan:103.103.245.125:50418:a70b39d1-62ea-4d9e-b681-9c5408352234
 - trojan:103.11.76.183:443:f426d3c9-fb43-43c0-868b-898dfa451a74
@@ -13759,6 +13815,7 @@ blacklist:
 - trojan:104.21.103.254:443:humanity
 - trojan:104.21.112.1:443:psycho
 - trojan:104.21.12.87:443:0b65bb06-6b28-487a-8e3c-820dda51e977
+- trojan:104.21.13.111:443:SvCfTrojanbcdd0a945ddc
 - trojan:104.21.13.204:443:humanity
 - trojan:104.21.14.54:443:e4cbe8b8-37db-4aaa-8469-b84f34c51ebc
 - trojan:104.21.18.41:443:MiTiVPN
@@ -15712,6 +15769,7 @@ blacklist:
 - trojan:185.7.240.195:2096:slch2024
 - trojan:185.78.166.145:443:56fcb060-788f-11ed-91e1-1239d0255272
 - trojan:185.82.218.224:443:humanity
+- trojan:185.86.145.143:443:4Nbq9qthcWnecVf-cxLsEbjt7vQ7Qy
 - trojan:185.86.145.174:24764:96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY
 - trojan:185.86.145.223:8449:96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY
 - trojan:185.86.145.251:10456:96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY
@@ -16699,6 +16757,7 @@ blacklist:
 - trojan:31.76.0.15:443:humanity
 - trojan:31.76.10.180:36508:cMCQxnflDO
 - trojan:31.76.102.130:41445:sBMuYgEz3jve2XtEBh8JPh9trNE-c9bH
+- trojan:31.76.102.62:443:cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5
 - trojan:31.76.116.145:7443:fm3VrEQy_hmuKkZxVLn2vGraDxYW5RLH
 - trojan:31.77.126.2:443:Puj01Rc8UcA9IzcFcYOs8KMOhCz6aX2Q
 - trojan:31.77.126.2:443:humanity
@@ -17139,6 +17198,7 @@ blacklist:
 - trojan:46.203.233.127:8446:Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF
 - trojan:46.203.233.127:8447:1DL8uAkZpEB01DbVWN-J-cHgJR8Ju3Gc
 - trojan:46.203.233.127:8447:2L4oa_o-j21N7m_-5Pvf7nyBXFb9ilYM
+- trojan:46.203.233.127:8447:G0qdIpSMbEuknfkNxW7VujZ229kvyuRs
 - trojan:46.225.121.230:8443:8r%253C%255B9%2527l6hAO%25238ZQi
 - trojan:46.225.121.230:8443:8r%3C%5B9%27l6hAO%238ZQi
 - trojan:46.225.176.136:443:humanity
@@ -17903,6 +17963,7 @@ blacklist:
 - trojan:95.40.110.184:50887:6ec301428255a78a1d826988d86cc87e
 - trojan:95.40.43.135:50887:6ec301428255a78a1d826988d86cc87e
 - trojan:95.47.138.133:443:DdshthlezG
+- trojan:95.85.229.250:2084:VSU1aV7HX4HaNVMFYv7YW4kxeWhYamwG
 - trojan:95.85.229.250:2084:W_N8LyVCnbrJN7FBo2J4zV6S23XVV9qa
 - trojan:95.85.241.0:2084:MZ8HtXxWUuaEfk3ZykNGKAgYxFgdLpCK
 - trojan:95.85.32.57:443:humanity
@@ -18015,6 +18076,7 @@ blacklist:
 - trojan:b2n.ir:443:mitivpn
 - trojan:badboy.msi-tech.ir:4443:7ytif5h49rfhnhme
 - trojan:base1.enclave-cloud.com:6666:yTVc_YSGbDKnwrCBNyR7QKhhbNaQUAmH
+- trojan:base2.enclave-cloud.com:8001:cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5
 - trojan:basics.efcloud.cc:42001:2f95d996-e911-4b1b-82b1-1d86bf2c517d
 - trojan:basics.efcloud.cc:44001:2f95d996-e911-4b1b-82b1-1d86bf2c517d
 - trojan:basics.efcloud.cc:50000:2f95d996-e911-4b1b-82b1-1d86bf2c517d
@@ -18407,6 +18469,7 @@ blacklist:
 - trojan:flexible-gannet.rooster465.autos:443:NQ26071394
 - trojan:flopr.isvcloud2.ir:36022:NeA9Y8cXve
 - trojan:floral-grass-aa1e.dianawpewpek1.workers.dev:443:uFepQ5r4JSusbY
+- trojan:flowers.cxhub.su:443:j5-V4e3ZA2zRsNJkVqkPgGjcdS7V_E1o
 - trojan:fond-chipmunk.rooster465.autos:443:FH72359861
 - trojan:fond-mammoth.rooster465.autos:443:UX82473651
 - trojan:fr-1.stunnel.cc:8441:tunnel-astrovpnvpn_official
@@ -18455,6 +18518,7 @@ blacklist:
 - trojan:growing-oyster.rooster465.autos:443:XG59623478
 - trojan:growing-tuna.rooster465.autos:443:IL37892054
 - trojan:gta.xelviro.ir:2087:QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ
+- trojan:gtm-6wr2p27i310-ng.gocmydns.com:760:29db38f0-e302-3768-8867-0b9bf00c77e4cmynw
 - trojan:gu232.izzzzzi.com:20052:e56e752c86a640cd
 - trojan:guolicheng.cc:443:c46cdd67-aac9-4a8c-9ddb-8ba66ece9286
 - trojan:gzdx.jcnode.top:16614:f441a2b0-31ef-490d-bd91-9b1cd960f4ce
@@ -18825,6 +18889,7 @@ blacklist:
 - trojan:nb1hk.hikigo.com:443:57beeeb0-03fc-4fc9-94da-7604488a7134
 - trojan:nd.cishosts.org:8443:6afxcfJDf8zYXY_ay7ZJLwtTKUr2WxQX
 - trojan:nd.cishosts.org:8443:Lem25eQ-1FMYM-vX2WWg6dc_cR8MZEgT
+- trojan:nd.cishosts.org:8443:R36yzWmArTBE_RTPgC1rhCvtStjbTMxu
 - trojan:nearby-egret.rooster465.autos:443:ND91608427
 - trojan:netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev:443:170066c89ef8335b
 - trojan:newyork.gosgenarchive.com:448:MvfzEN6efw1UKHnn8kT0DH6hQ2qDvNcS
@@ -18859,6 +18924,7 @@ blacklist:
 - trojan:noted-cougar.rooster465.autos:443:UX82473651
 - trojan:noviy-batallion.birtix-vids.net:11488:Lem25eQ-1FMYM-vX2WWg6dc_cR8MZEgT
 - trojan:nownl.cishosts.org:8443:0v41fgEvvR4pCDBpV2-yhBHYh7BdMHKA
+- trojan:nownl.cishosts.org:8443:RXuGVSEaF8M8kCV8PULaQn5aQzW_-Gdw
 - trojan:nu2rb.supertoolify.com:443:57beeeb0-03fc-4fc9-94da-7604488a7134
 - trojan:nu3rb.supertoolify.com:443:57beeeb0-03fc-4fc9-94da-7604488a7134
 - trojan:nuremberg.gosgenarchive.com:448:MvfzEN6efw1UKHnn8kT0DH6hQ2qDvNcS
@@ -19868,7 +19934,9 @@ blacklist:
 - vless:005188006073.sec1org.com:443:7582e721-8c32-4fb1-8669-b3fae590f3eb
 - vless:00a70eg.il1.h1clayd.click:443:adc1bb9f-9685-49f9-9d21-9607268a2bf9
 - vless:01--ir.napsternetx.ir:1014:071851c4-622c-482f-be26-53fd19ec3477
+- vless:01--ir.napsternetx.ir:1014:0a7b0365-cf6e-4f19-8938-ec7cf8d1330c
 - vless:01-far.nimhub.ir:777:c55cfa40-55f7-4715-aab3-764219b88517
+- vless:01-grnet.napsternetx.ir:1007:e9e5e3e4-13e3-48a4-81ca-712d8d6420a3
 - vless:01-ir.nimhubnet.ir:1001:82fefb57-ad17-4e26-8725-2fb55d3b8569
 - vless:01-ir.nimhubnet.ir:1001:c11c9a87-ef2c-4329-adbc-3bcd8d3b4b05
 - vless:01-ir.nimhubnet.ir:1001:c55cfa40-55f7-4715-aab3-764219b88517
@@ -19883,6 +19951,7 @@ blacklist:
 - vless:026.electrocellco-cf-026.workers.dev:443:064059ce-23b9-45d3-953d-57d4c5092874
 - vless:035d51ae4fafe1cd.web.vipercloud.ir:20434:045f0848-84f1-4d06-a5fe-76a2ce5cba26
 - vless:03e488t.es12.h1clayd.shop:443:c5470a56-1b9b-451c-b075-02c82ee4aa6c
+- vless:04--gr.napsternetx.ir:999:a8d41546-37ba-4be7-b466-a6b4075650ca
 - vless:04067dg.es4.h1clayd.click:443:0147d4ec-1a04-49f5-b4d2-b8ef2f58eb6e
 - vless:04535dt.us8.h1clayd.click:443:cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - vless:04535dt.us9.h1clayd.click:443:cda0862a-0f87-4be9-8ed8-1d0c9e382839
@@ -20983,6 +21052,7 @@ blacklist:
 - vless:104.18.20.212:8080:ab5a19cf-cadc-4648-a5e9-b510aca8f732
 - vless:104.18.20.69:443:495c7195-85b8-498a-bf20-2ea9ce9175b5
 - vless:104.18.20.69:443:53bbdad4-2f4e-45db-8df4-fa491a6a7227
+- vless:104.18.20.69:8080:990bf436-f1b9-4e7f-857d-14378acc4ae5
 - vless:104.18.20.94:2095:86c50e3a-5b87-49dd-bd20-03c7f2735e40
 - vless:104.18.20.94:2095:d342d11e-d424-4583-b36e-524ab1f0afa4
 - vless:104.18.200.220:443:c688395a-b36b-4071-974b-bc91ac2ad2c4
@@ -21373,6 +21443,7 @@ blacklist:
 - vless:104.19.22.220:443:8fa3f00f-f499-4705-9aa7-2ec6f91c6fa2
 - vless:104.19.222.169:2082:ef23616d-8a9d-4b22-b2f5-9bda864de179
 - vless:104.19.222.91:2096:2ff9ef4a-8b42-40e2-b7c3-2d7711665bcc
+- vless:104.19.222.91:2096:b1092c37-4b88-4659-a8a1-9fe996f0f304
 - vless:104.19.226.84:443:d342d11e-d224-4463-b982-532309285094
 - vless:104.19.229.143:443:50414e45-4c5f-5a45-5553-716219117c09
 - vless:104.19.229.21:2053:dccfaf5b-634c-4b04-b5cc-fe78cc201dcf
@@ -21877,6 +21948,7 @@ blacklist:
 - vless:104.234.239.61:2096:12345678-1234-1234-1234-123456789123
 - vless:104.234.239.92:443:50414e45-4c5f-5a45-5553-eb719e39bd09
 - vless:104.234.239.92:80:50414e45-4c5f-5a45-5553-eb719e39bd09
+- vless:104.234.240.209:16668:98177cb8-e43c-481a-9070-4a723e986166
 - vless:104.234.50.115:2053:6202b230-417c-4d8e-b624-0f71afa9c75d
 - vless:104.237.250.124:8443:82c93c4c-f349-4e72-b893-10c9c3894f53
 - vless:104.237.250.124:8443:988a1b1b-c80b-47dc-8838-b621dd0a8bf0
@@ -22273,6 +22345,8 @@ blacklist:
 - vless:107.181.112.141:2053:fc1aae3b-e361-416c-aebf-cebdcceedae9
 - vless:107.181.112.141:2083:fc1aae3b-e361-416c-aebf-cebdcceedae9
 - vless:107.181.112.160:44182:c35b9b9c-cba2-43d2-8d6f-318f5f344d40
+- vless:107.181.112.62:443:nitro_skybot
+- vless:107.181.112.62:9595:nitro_skybot
 - vless:107.181.139.144:443:db80088c-32a1-4cb8-a907-0f3cb7844152
 - vless:107.181.151.128:443:73cb2a0d-e2a9-4e61-a343-f2845e8c272e
 - vless:107.181.151.128:443:75113671-63e3-452d-87d3-261a37e8b472
@@ -22304,6 +22378,7 @@ blacklist:
 - vless:107.181.155.208:8443:7249a946-068c-43f8-8ada-29b1868df1d8
 - vless:107.181.155.210:44030:247396b2-12d9-4744-8203-9cd761a1117a
 - vless:107.181.155.96:8080:df06da11-8209-462c-866e-ed02ef5958fb
+- vless:107.181.155.99:8443:3e45751e-f658-4de4-a2da-66a2f0f18cee
 - vless:107.182.184.141:443:418d5a2b-00bf-49af-8599-9697b5b637c0
 - vless:107.189.16.132:443:86baf393-1d50-44f2-ad6e-0bf0089fd334
 - vless:107.189.17.141:443:92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
@@ -22870,6 +22945,9 @@ blacklist:
 - vless:13.135.62.2:22223:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:13.135.62.2:22224:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:13.135.84.84:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
+- vless:13.135.85.11:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
+- vless:13.135.85.11:22223:e4514801-0d5a-42ba-869f-39bd605aef9e
+- vless:13.135.85.11:22224:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:13.135.99.248:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:13.135.99.248:22223:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:13.140.156.31:8443:bf14dc50-e9f2-49fd-8642-620446edeafb
@@ -23030,6 +23108,7 @@ blacklist:
 - vless:13.143.198.139:25239:5616efe6-28e9-445c-be5b-51c7e78d7d17
 - vless:13.143.198.139:443:5616efe6-28e9-445c-be5b-51c7e78d7d17
 - vless:13.143.198.140:443:a38e3651-a36c-445d-87e1-336a7855edb4
+- vless:13.143.217.5:443:d426873c-fe90-455b-ac01-b60ab08d6648
 - vless:13.143.232.104:8443:2b0e5676-fb62-4bf0-9607-6e7818421e8e
 - vless:13.143.232.161:443:cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - vless:13.143.232.205:443:2208b003-78b1-453c-b5ca-ce847ff0efd6
@@ -23253,6 +23332,7 @@ blacklist:
 - vless:13.39.41.107:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:13.39.41.107:22223:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:13.39.41.107:22224:e4514801-0d5a-42ba-869f-39bd605aef9e
+- vless:13.39.44.139:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:13.39.93.100:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:13.39.93.100:22223:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:13.39.93.100:22224:e4514801-0d5a-42ba-869f-39bd605aef9e
@@ -23671,6 +23751,8 @@ blacklist:
 - vless:136.234.36.211:443:9da11ae0-8637-4d48-9e65-5bf3971490f4
 - vless:136.234.36.211:443:f1a5d970-d25c-4710-bae8-60eb1d8aff6b
 - vless:136.234.44.18:443:f4b08bf1-d9bd-4755-aa88-ba922282c608
+- vless:136.234.44.21:443:3eb28e94-7137-4597-9cc1-e54481ca1f52
+- vless:136.234.44.22:443:3eb28e94-7137-4597-9cc1-e54481ca1f52
 - vless:136.234.64.5:451:86c5a7fd-0000-42bc-bd6d-085d8d3cedd4
 - vless:136.234.9.11:443:4201786b-d99b-4147-a5f0-20d47acddb81
 - vless:136.234.9.13:443:55458d10-24ab-4ea6-a522-13741b546f2a
@@ -23717,6 +23799,7 @@ blacklist:
 - vless:138.124.181.52:13868:06d44c57-8e1a-41f4-b9c4-65d35869e078
 - vless:138.124.186.134:8443:c0bdb462-5ebf-4060-a4db-caf02f62e1fa
 - vless:138.124.186.172:8443:c0bdb462-5ebf-4060-a4db-caf02f62e1fa
+- vless:138.124.210.73:443:04bceda2-98aa-4de4-bdf5-868773e552bb
 - vless:138.124.242.46:8443:3f5e89d5-591f-4ac9-b071-b05680b573c3
 - vless:138.124.244.77:8443:8787dd0a-095a-414e-804f-a7d16a1ae166
 - vless:138.124.245.102:443:727a9178-d7f0-4142-8205-b0d19959ded0
@@ -23910,6 +23993,7 @@ blacklist:
 - vless:140.225.208.140:2083:e3c3b722-1264-4cdc-a97c-b0a1bb73cd67
 - vless:140.225.208.60:2083:e3c3b722-1264-4cdc-a97c-b0a1bb73cd67
 - vless:140.225.208.61:11443:6d7efa49-4c6f-4fae-8e66-2f37749f18b1
+- vless:140.225.208.61:11443:e5783ec1-2742-4d62-925a-2be1930cc0e2
 - vless:140.225.209.131:11443:2462c208-e2e8-4071-95a7-afaae3ab9f0d
 - vless:140.225.209.131:11443:568e8786-99b5-4a26-b3af-a90e86ee0223
 - vless:140.225.209.132:2083:c89b038d-0aff-474f-aa66-c2e0936e1132
@@ -24641,6 +24725,7 @@ blacklist:
 - vless:144.31.171.37:443:873767a0-9b4a-470c-85f8-7449cd7a561c
 - vless:144.31.171.86:443:aa09ada3-ad33-4668-9c1a-6af275272567
 - vless:144.31.172.152:2083:bfcdf13a-5696-43af-be33-97c4e4e4b8e5
+- vless:144.31.172.189:2053:7f63117a-68e3-4b99-b027-b22d8dc06324
 - vless:144.31.172.202:11443:09939d60-7f6e-4582-90f0-1016a55ce908
 - vless:144.31.172.202:11443:2a258cad-b8f3-4504-a258-729bd3694ff6
 - vless:144.31.172.220:11443:dd552aba-f85d-4605-b628-fcc226afe179
@@ -24717,6 +24802,7 @@ blacklist:
 - vless:144.31.28.35:443:07104d25-afc5-4b3b-a871-c729c57de047
 - vless:144.31.3.104:11011:4d7a559b-6379-41a7-9e51-41ef759846aa
 - vless:144.31.3.89:443:58e22afd-bf74-4736-984d-63a8ca03d7f0
+- vless:144.31.34.86:45419:ee1b43f4-3c2e-4c60-9212-b1c13b1b5764
 - vless:144.31.4.136:8081:f1449968-0329-468b-b56b-1c573ac2a767
 - vless:144.31.4.162:443:c3baac4e-e52f-45ef-9969-69167298387d
 - vless:144.31.4.162:443:cdfcd841-47f1-4002-a235-362538bc6e81
@@ -24745,6 +24831,7 @@ blacklist:
 - vless:144.31.62.205:443:5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
 - vless:144.31.62.22:443:85b8b4a4-d9c6-4357-a016-3a3ee04bf984
 - vless:144.31.62.242:443:318c935d-c195-41d3-99ad-9bbcfdab3386
+- vless:144.31.63.56:8444:5e310fae-5cf6-4643-b6a2-953717cd35e8
 - vless:144.31.64.41:23517:afbd410e-1663-4f40-9d3b-df5117aa23ca
 - vless:144.31.65.68:443:564082ff-cf3c-48db-9e10-8ad2312847b4
 - vless:144.31.7.230:443:2c503dae-01ce-48f3-9cca-2bfd360d0e5a
@@ -25327,6 +25414,9 @@ blacklist:
 - vless:15.224.242.227:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:15.224.242.227:22223:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:15.224.242.227:22224:e4514801-0d5a-42ba-869f-39bd605aef9e
+- vless:15.224.25.120:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
+- vless:15.224.25.120:22223:e4514801-0d5a-42ba-869f-39bd605aef9e
+- vless:15.224.25.120:22224:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:15.224.39.183:22224:05519058-d2ac-4f28-9e4a-2b2a1386749e
 - vless:15.224.42.143:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:15.224.42.143:22223:e4514801-0d5a-42ba-869f-39bd605aef9e
@@ -25436,6 +25526,9 @@ blacklist:
 - vless:15.237.135.252:22224:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:15.237.147.141:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:15.237.147.141:22224:e4514801-0d5a-42ba-869f-39bd605aef9e
+- vless:15.237.161.217:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
+- vless:15.237.161.217:22223:e4514801-0d5a-42ba-869f-39bd605aef9e
+- vless:15.237.161.217:22224:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:15.237.161.5:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:15.237.161.5:22223:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:15.237.161.5:22224:e4514801-0d5a-42ba-869f-39bd605aef9e
@@ -25698,6 +25791,7 @@ blacklist:
 - vless:151.115.72.43:80:6b189a88-5975-4d2e-9938-3030b15d26bc
 - vless:151.123.187.113:443:47ae93c8-ad8a-461f-8404-c2f78e07c954
 - vless:151.123.187.198:443:b24ad12f-f6ce-4f0b-a264-d58a76104026
+- vless:151.145.192.109:443:04bceda2-98aa-4de4-bdf5-868773e552bb
 - vless:151.158.0.83:8443:b69cf773-da16-486e-afce-a45b94f998b3
 - vless:151.236.114.141:6443:0d4807a7-260b-4d66-a71e-5e793c46c66e
 - vless:151.236.114.215:8443:2a99b793-172c-430e-a7b5-8712df05fd5d
@@ -25735,6 +25829,7 @@ blacklist:
 - vless:151.245.163.246:443:e9e44c8f-44e1-450f-806d-f0dca6d7dc95
 - vless:151.245.92.73:443:3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec
 - vless:151.247.22.58:443:4b1be712-774c-4b65-8491-a3339e124a70
+- vless:151.247.44.7:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:151.80.107.107:2095:320b914c-bd7b-4f4c-b3df-21c7783b1d97
 - vless:151.80.147.30:443:a1750ade-801f-4e3e-a5d2-de825771205d
 - vless:151.91.39.191:443:53f03acd-fec1-6685-fc8f-03baf9550cb8
@@ -25765,6 +25860,7 @@ blacklist:
 - vless:152.234.239.150:443:37f72dc8-0cac-4cab-a820-9c911d0011f7
 - vless:152.234.239.170:9467:ff13a272-dd8f-4f4c-89e0-6bfdf25c10a7
 - vless:152.234.247.49:443:85efb161-05b3-4329-a061-4a9acf11cd0c
+- vless:152.234.249.227:443:01a27ee7-ec5c-7763-86ed-769daebeb688
 - vless:152.32.167.33:443:91ad30e9-ab06-4b4c-9fb9-1c2aa97d8b3a
 - vless:152.42.130.189:443:495c7195-85b8-498a-bf20-2ea9ce9175b5
 - vless:152.42.173.234:443:c8101015-3f59-4701-b231-9b68e4aa0313
@@ -26079,6 +26175,7 @@ blacklist:
 - vless:155.103.69.195:48711:23a9b46e-9443-4268-81c5-399929919ab0
 - vless:155.103.69.91:8443:b789f9f2-4c24-49f5-8c8d-d023b8777f3f
 - vless:155.103.71.142:443:d342d11e-d224-4463-b982-532309285094
+- vless:155.117.141.7:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:155.117.199.13:39213:f06c6039-a489-3d78-a676-ed43be6deca3
 - vless:155.117.232.61:443:4b1be712-774c-4b65-8491-a3339e124a70
 - vless:155.117.234.52:443:495c7195-85b8-498a-bf20-2ea9ce9175b5
@@ -26283,6 +26380,7 @@ blacklist:
 - vless:159.194.213.167:443:69c46bb3-f4dd-4ee8-8dc3-6c17e6586624
 - vless:159.194.229.161:8475:7a0348d6-55d3-4c23-b22f-6277fcb2264c
 - vless:159.194.229.179:443:110bbb92-bdb1-4970-8989-7b2c6e5a1762
+- vless:159.195.112.41:443:27f173b9-dccb-4f67-858a-a728bc26f1b1
 - vless:159.195.137.29:8443:2ae1bbd2-dd81-4737-bbec-6a8c1c74e8f1
 - vless:159.195.17.95:8443:2b0e5676-fb62-4bf0-9607-6e7818421e8e
 - vless:159.195.207.238:49313:855c7aaa-e7d6-463e-971e-d36032744428
@@ -26706,6 +26804,9 @@ blacklist:
 - vless:162.216.231.214:443:d6e67dbc-f432-4778-91da-94c33f7ac87a
 - vless:162.216.231.214:443:d76bc711-7456-49bc-ace1-ca262b905848
 - vless:162.217.248.241:443:5999a497-a2da-41d0-92cb-5b758082f83c
+- vless:162.217.249.113:8888:03875c90-768f-4c76-84bc-f8ca87109a78
+- vless:162.217.249.113:8888:af2cb2f7-ed13-4072-854b-ffda4c5df04f
+- vless:162.217.249.113:8888:cccd02b3-d3a4-4700-847e-3269aa1b85bd
 - vless:162.243.148.170:443:26524cce-d514-4014-a426-365fb266a14d
 - vless:162.243.8.196:443:6202b230-417c-4d8e-b624-0f71afa9c75d
 - vless:162.248.166.71:443:7df34350-ff59-41a2-a5b4-cb6d335f7c0d
@@ -26722,6 +26823,7 @@ blacklist:
 - vless:162.249.126.74:8443:931729a8-3c20-4841-89a1-f18dc9ce0a6f
 - vless:162.249.126.75:8443:931729a8-3c20-4841-89a1-f18dc9ce0a6f
 - vless:162.249.126.76:8443:931729a8-3c20-4841-89a1-f18dc9ce0a6f
+- vless:162.251.61.199:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:162.251.82.187:443:3c36eadb-747a-4166-8db0-23fec9883ea2
 - vless:162.251.82.30:8880:6202b230-417c-4d8e-b624-0f71afa9c75d
 - vless:162.252.199.207:404:d7ec8987-0976-4903-9dff-5f7d7fbad343
@@ -26842,7 +26944,9 @@ blacklist:
 - vless:165.227.239.219:443:c518738c-b5b1-41f2-ad7f-b6ca22677188
 - vless:165.231.104.218:8443:4a677799-92e2-41bf-88be-b84edfe2820a
 - vless:165.231.104.218:8443:5524a128-0265-49bb-9e9f-98d2b226b7bb
+- vless:165.231.104.220:8443:6242f4db-8206-42c5-b123-cd52e438d078
 - vless:165.231.104.220:8443:842932c4-0abc-49b0-8110-9a0f5340f6dd
+- vless:165.231.104.220:8443:ec4d4019-f8a4-4507-9f23-7abbdacfde6d
 - vless:165.231.150.12:443:fbd1bcab-3480-4344-b3da-ae42d728ef51
 - vless:165.231.157.125:8443:0173d52e-8e1b-4681-831e-11529677b72f
 - vless:165.231.157.126:8443:0173d52e-8e1b-4681-831e-11529677b72f
@@ -27176,6 +27280,7 @@ blacklist:
 - vless:169.128.68.58:8443:a0773748-428f-4f2a-be00-7317b2fe8636
 - vless:169.128.83.4:57259:a1962f23-f8f8-412d-f2ce-3361e7b72889
 - vless:169.197.140.174:8443:660e3441-9768-4b88-902b-1c3d4ceede10
+- vless:169.197.142.126:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:169.197.143.199:8443:5e981e02-09cb-4589-c232-2b9c2101bcdd
 - vless:169.40.138.65:27254:5109835e-f49b-4094-a069-3ad3ce240e9d
 - vless:169.40.32.245:443:b6df3b0a-7244-43c5-8d9a-f755fd975db6
@@ -27334,6 +27439,7 @@ blacklist:
 - vless:172.105.252.35:443:99de7aac-d2a5-48fd-92cb-d1e6c3c719a4
 - vless:172.105.93.245:44895:7a6f40aa-6c92-4cb1-93b7-d88f082c8603
 - vless:172.111.146.64:80:904f8ffa-4652-4076-8f2f-e586807840ec
+- vless:172.111.38.3:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:172.213.24.16:2083:52a5a29f-c162-411a-8a37-a3f11b0dc537
 - vless:172.213.240.54:443:385773c5-dcda-436f-a271-7226ec6da178
 - vless:172.232.130.240:443:ceb48d9b-9b64-4bc3-a951-91d9b9bb7fed
@@ -27386,6 +27492,7 @@ blacklist:
 - vless:172.235.53.103:443:38ae2bc6-577c-4e0a-b49c-81c44a0b4383
 - vless:172.235.58.21:443:b98d4c6e-6770-4a31-8256-a4750cdea0e7
 - vless:172.235.63.167:443:d95f222c-3a63-47f8-8e61-af83e1f143f5
+- vless:172.236.10.65:443:1ec353d2-6082-4219-b847-60febf61893f
 - vless:172.236.142.250:443:affb10d4-3835-4b1f-b5a3-3481489911b6
 - vless:172.236.145.200:119:e084837e-c738-4ce5-b691-cf4637356cd6
 - vless:172.236.154.50:443:6202b230-417c-4d8e-b624-0f71afa9c75d
@@ -27985,6 +28092,7 @@ blacklist:
 - vless:172.67.143.104:443:a214d671-56eb-4064-ae03-94f84c1ff1ea
 - vless:172.67.143.24:443:69818a96-0c2b-42fb-b978-27ff5faab87c
 - vless:172.67.143.56:2096:3804296d-167f-4c1b-8734-147f80473590
+- vless:172.67.144.248:8443:cca722eb-3b14-40b3-992c-c83417640b6b
 - vless:172.67.144.53:443:bc591bd5-3fc9-9f3e-b194-939100000004
 - vless:172.67.145.14:443:50414e45-4c5f-5a45-5553-7bac159e3b40
 - vless:172.67.145.21:443:ef23616d-8a9d-4b22-b2f5-9bda864de179
@@ -28433,6 +28541,7 @@ blacklist:
 - vless:176.108.245.131:9880:e460e7b2-a146-4468-87ed-52510b2caae6
 - vless:176.108.245.21:9881:e460e7b2-a146-4468-87ed-52510b2caae6
 - vless:176.108.245.237:443:87c35d3a-36f1-fade-90b7-af60506efbb8
+- vless:176.108.245.71:443:3eb28e94-7137-4597-9cc1-e54481ca1f52
 - vless:176.108.245.73:443:1b7ee703-fa08-4305-8469-ae3e30e61e44
 - vless:176.108.246.197:443:d86e6fda-e519-46ab-98eb-9ff9a9da5984
 - vless:176.108.246.222:9880:e460e7b2-a146-4468-87ed-52510b2caae6
@@ -28474,6 +28583,7 @@ blacklist:
 - vless:176.114.95.249:443:9a591702-24c7-4abf-9f14-ac59438a64e6
 - vless:176.114.95.251:443:9a591702-24c7-4abf-9f14-ac59438a64e6
 - vless:176.116.0.252:443:71b566cb-78c4-48e4-af5b-720e4f7884f2
+- vless:176.117.107.138:8080:91e5a37d-b378-4d4f-a2b1-902d8a2c4360
 - vless:176.117.107.13:8080:ee0647e1-50db-4285-8911-86ecc3d324fb
 - vless:176.117.107.142:8080:486fccb7-2412-4a90-955f-fd0e314e7047
 - vless:176.117.107.178:8080:e56fc602-ed6f-4e7c-8f3e-78f1cbd5ad15
@@ -28539,7 +28649,9 @@ blacklist:
 - vless:176.126.122.121:443:5aa35c8c-b1a6-41b3-80bf-c4b312ab7dbc
 - vless:176.126.122.121:443:690f5e94-88b1-40fa-9171-3bd248ef9c26
 - vless:176.126.122.121:443:69b27752-88f5-4e9c-ba95-6ecd722ca96d
+- vless:176.126.122.121:443:6f166336-eb94-4530-8335-48c992224f70
 - vless:176.126.122.121:443:766ecfc2-b974-461d-a943-5555aa1f8a14
+- vless:176.126.122.121:443:79044830-103f-4cfd-8520-b45a96ef488a
 - vless:176.126.122.121:443:81f0fdad-803e-49b2-b1ca-b22309feed8d
 - vless:176.126.122.121:443:8a997857-8076-4fc6-b0c2-60b0353c8f8a
 - vless:176.126.122.121:443:8eebaec6-a49b-4f4a-b8c1-abd8eb5b239b
@@ -28567,6 +28679,7 @@ blacklist:
 - vless:176.126.122.236:443:dea13af1-4b1c-47e2-84d0-b8220ca17eb5
 - vless:176.126.122.236:443:f482a45e-4875-4c18-9f96-3e47a40aef4c
 - vless:176.126.122.236:443:fcb83c96-f5e3-4694-85ae-63849ba8bb4b
+- vless:176.126.194.7:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:176.126.70.194:443:telegram%f0%9f%87%a8%f0%9f%87%b3%20%40wangcai2
 - vless:176.222.52.72:443:d4001352-dc64-48b8-b786-5860b284ad3d
 - vless:176.222.54.157:8443:6202b230-417c-4d8e-b624-0f71afa9c75d
@@ -28671,6 +28784,7 @@ blacklist:
 - vless:177.3.252.155:443:6b8c81fc-a8a8-4888-b063-163b35eb93d5
 - vless:177.3.252.240:8443:0067e012-5c5b-44e1-83b2-e718483837ce
 - vless:177.3.252.240:8443:5ea74f77-96e6-447e-9f7a-4d7e6d370d3e
+- vless:177.3.252.249:8443:8b70fa9b-1009-47d6-88ad-2d08577355f9
 - vless:177.3.252.249:8443:a6b08e74-dc24-468e-b3ff-f10c691e08f6
 - vless:177.3.252.45:443:042bec60-62d7-4148-a0da-5709ae3ee5a6
 - vless:177.3.252.83:443:92b79c22-f68b-4713-8b21-52f264cb92f5
@@ -28913,6 +29027,7 @@ blacklist:
 - vless:179.198.49.218:443:7ad63b26-bf70-4872-8fab-ebaf73a1e19d
 - vless:179.198.49.99:443:ee18d188-14cc-417e-beb1-70e4add6d023
 - vless:179.236.128.39:3043:3f9f3a38-8301-4b54-9573-d240c85df68a
+- vless:179.236.128.78:443:a3f660a6-e34a-4130-85dd-f0c4e938dae5
 - vless:179.237.109.135:443:bfd81b63-a43d-4c27-b71d-2c948cfc4ab2
 - vless:179.237.69.47:443:c9c219dc-50da-4135-8e5b-67020291f0ec
 - vless:179.237.73.24:443:043c4eff-0999-4a90-9090-5eb206709c92
@@ -28947,6 +29062,8 @@ blacklist:
 - vless:179.253.82.19:4443:a35c508f-4d5d-4531-842e-6e9d43c762c0
 - vless:179.253.85.127:443:0c1c6550-08ee-49fd-8ef8-df2776cca31f
 - vless:179.253.95.75:8443:aa8d7bf2-26e2-46bb-ac3b-33a932d26cb3
+- vless:179.253.95.78:8443:b68e2564-5fbc-46cb-92eb-0f2712d59c74
+- vless:179.253.95.78:8443:e2585510-5cb9-4626-b9a1-c6bc90f73970
 - vless:179.253.95.81:8443:02c43219-8a84-40d1-af29-2fb3264e30a5
 - vless:179.253.98.66:8443:af185070-7170-46a8-b1e9-d61a035f4691
 - vless:179.253.99.12:443:db80088c-32a1-4cb8-a907-0f3cb7844152
@@ -29136,9 +29253,13 @@ blacklist:
 - vless:18.158.87.156:22224:05519058-d2ac-4f28-9e4a-2b2a1386749e
 - vless:18.159.35.41:443:3ffb5c28-97b3-4056-c72e-ba0de6272c05
 - vless:18.159.45.125:443:7060231d-b9ba-495f-a218-bf427940cf3e
+- vless:18.168.122.180:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
+- vless:18.168.122.180:22223:e4514801-0d5a-42ba-869f-39bd605aef9e
+- vless:18.168.122.180:22224:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:18.168.158.184:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:18.168.158.184:22223:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:18.168.158.184:22224:e4514801-0d5a-42ba-869f-39bd605aef9e
+- vless:18.168.179.41:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:18.168.229.173:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:18.168.229.173:22223:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:18.168.229.173:22224:e4514801-0d5a-42ba-869f-39bd605aef9e
@@ -29163,6 +29284,9 @@ blacklist:
 - vless:18.169.49.75:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:18.169.49.75:22223:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:18.169.49.75:22224:e4514801-0d5a-42ba-869f-39bd605aef9e
+- vless:18.169.61.133:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
+- vless:18.169.61.133:22223:e4514801-0d5a-42ba-869f-39bd605aef9e
+- vless:18.169.61.133:22224:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:18.169.75.66:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:18.169.75.66:22223:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:18.169.75.66:22224:e4514801-0d5a-42ba-869f-39bd605aef9e
@@ -29293,6 +29417,7 @@ blacklist:
 - vless:185.104.250.9:443:telegram%f0%9f%87%a8%f0%9f%87%b3%20%40wangcai2
 - vless:185.104.63.62:8443:a02525d9-d37a-4415-9aaa-5df1a89a36ec
 - vless:185.105.108.176:443:689a62e4-37e7-41de-9e6a-f2a56368c9e2
+- vless:185.105.91.243:443:bf14dc50-e9f2-49fd-8642-620446edeafb
 - vless:185.106.96.231:10829:30e52776-55ac-3cb4-8d36-e2910f07e2c3
 - vless:185.106.96.231:443:30e52776-55ac-3cb4-8d36-e2910f07e2c3
 - vless:185.106.96.231:443:7402e534-54dc-34cc-ac5b-c85ac6e236fd
@@ -29547,6 +29672,7 @@ blacklist:
 - vless:185.173.144.38:443:6baf0a4b-a4e7-4b34-a762-fd0c6ec3f72f
 - vless:185.173.179.218:443:f219ffe2-bc36-495f-a83d-8f9ac4af05fd
 - vless:185.174.137.106:443:b8d8a5b0-867f-4491-b4e4-30edc04bb10e
+- vless:185.174.139.241:443:70dcf8e8-f850-47f7-a105-90e0da4648a8
 - vless:185.175.159.236:443:07016796-1308-4dc7-91f1-a16e00fdc98c
 - vless:185.175.44.85:443:f19f93df-f9e2-479f-ac01-517bc14a64aa
 - vless:185.175.58.196:443:bf14dc50-e9f2-49fd-8642-620446edeafb
@@ -29588,6 +29714,7 @@ blacklist:
 - vless:185.178.208.167:443:c2b17066-5386-0001-803b-5e652c0528f9
 - vless:185.178.208.167:443:c6d4391d-cd7c-44f8-9c11-8205c41d1b81
 - vless:185.178.208.167:443:d49f7cc7-0c15-4a49-9644-ef72e00d8e56
+- vless:185.178.208.167:443:dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
 - vless:185.178.208.167:443:fb37d713-0ed3-4146-b085-a5c879a9aafa
 - vless:185.179.152.53:2053:1fb26927-5c8e-483f-a3f0-87d6bba962fd
 - vless:185.179.152.53:2095:1fb26927-5c8e-483f-a3f0-87d6bba962fd
@@ -29643,6 +29770,7 @@ blacklist:
 - vless:185.189.195.19:443:00000000-0000-0001-0000-000000000000
 - vless:185.189.45.159:443:3ad1d277-5715-4ca1-84db-5baea72f822d
 - vless:185.189.45.195:443:dd5bed0b-ee77-481b-9f2c-250a632ddd9f
+- vless:185.189.46.95:443:01a27ee7-ec5c-7763-86ed-769daebeb688
 - vless:185.189.47.107:443:252f7811-d86f-4dc2-97e0-83d3172ef4b8
 - vless:185.19.33.160:8443:fc1aae3b-e361-416c-aebf-cebdcceedae9
 - vless:185.19.33.171:443:922ca9bc-1a63-4306-8677-977565b0a54b
@@ -29690,6 +29818,7 @@ blacklist:
 - vless:185.197.193.137:443:313b84fa-b922-500f-9b65-acb67c040cc0
 - vless:185.198.167.93:2053:6202b230-417c-4d8e-b624-0f71afa9c75d
 - vless:185.198.247.159:8443:49f08877-d59a-42d3-9833-7c0a84bbc938
+- vless:185.198.247.241:8443:03a13bad-1d9a-4645-b00f-94716722a6ab
 - vless:185.199.158.195:2083:5363e829-4be4-4df3-8648-9ed3ae5e235c
 - vless:185.199.158.195:8443:5363e829-4be4-4df3-8648-9ed3ae5e235c
 - vless:185.200.199.122:443:04920673-035c-410d-94e4-5b1469d3fb6f
@@ -30143,6 +30272,7 @@ blacklist:
 - vless:185.82.73.202:443:562c71d0-f18b-402c-b1ad-5c2bbfcd6e02
 - vless:185.83.113.125:56461:6ec07cca-735a-4065-c2d2-15119a936510
 - vless:185.86.145.106:8445:cd138479-c87a-4d4c-b6ea-4beeb6ef2b47
+- vless:185.86.145.118:443:ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
 - vless:185.86.145.142:2096:9b560e60-0e08-4ee7-af43-1cb0f02e6cef
 - vless:185.86.145.142:2096:b877b58f-5995-4b25-abec-3213a2f95512
 - vless:185.86.145.142:2096:f95ad5b8-32b0-48bc-a639-c229d8c4a684
@@ -30294,6 +30424,7 @@ blacklist:
 - vless:188.114.96.3:443:2bcfbfba-b446-4ad5-93ad-72af9e008f61
 - vless:188.114.96.3:443:396c904b-4b62-4334-b793-ee25fc0c61cc
 - vless:188.114.96.3:443:4d6d8e9b-0738-43c6-994f-ab475a7b3381
+- vless:188.114.96.3:443:4e4f1f70-5e56-4a76-bb9d-db087f4690c4
 - vless:188.114.96.3:443:5b716e51-489e-4e97-b5c8-dd10803eff93
 - vless:188.114.96.3:443:7f113923-9429-48b8-d5dd-b2906a583dfe
 - vless:188.114.96.3:443:884f9b2c-f0c5-44dd-a68e-3e39ce93bb39
@@ -30576,6 +30707,7 @@ blacklist:
 - vless:188.114.98.0:443:9921b176-e013-4b66-adc3-a6bc33c3ab7d
 - vless:188.114.98.0:443:99c5b713-dedf-4a10-8070-916ff3f49b0e
 - vless:188.114.98.0:443:9be9e1e4-d1fc-4423-b22d-cd07a4381acb
+- vless:188.114.98.0:443:a049f3d8-e46c-48ce-9dfc-f90aeb2b60a0
 - vless:188.114.98.0:443:a44962fc-2ff3-43a8-b91c-ef9e24043c86
 - vless:188.114.98.0:443:a4a951b9-901d-4db8-8a7d-6df82c4b5c23
 - vless:188.114.98.0:443:a8a6aba0-bbe4-4eaa-8bb7-98601ef162bc
@@ -30987,6 +31119,7 @@ blacklist:
 - vless:188.68.216.27:443:e5d9306d-06fd-0001-a707-11f21c9b446a
 - vless:188.68.216.33:443:08ef7604-b3a5-0001-b264-0038fa7c44fc
 - vless:188.68.216.33:443:f139c8e2-d5f6-0001-bf9e-1601f0c40a6f
+- vless:188.68.217.140:443:3eb28e94-7137-4597-9cc1-e54481ca1f52
 - vless:188.68.218.205:443:6aaa7d1d-8b35-4fd2-ae60-0129ad624935
 - vless:188.68.220.238:443:188f83ee-2c07-410e-b4fa-186cd4e85c19
 - vless:188.68.36.138:44258:aa0731e6-c20d-4ddf-a4aa-c258c5c25680
@@ -31045,6 +31178,7 @@ blacklist:
 - vless:189.74.106.121:443:a5b36e51-15a7-4c33-bc8a-accfaabd3cc6
 - vless:189.74.106.141:443:5d89e94f-9de8-43d8-83c8-ae09a2495bdd
 - vless:189.74.106.141:443:65a3bcca-4fd7-4898-8e0c-1740d0de7dd3
+- vless:189.74.106.149:443:31297c78-71a8-49ca-928a-625579499112
 - vless:189.74.106.195:443:e37c7460-0d52-4c47-bc4e-930aa4d933b4
 - vless:189.74.106.198:443:f3a60b85-7c16-49bd-b984-d84e99a1f8eb
 - vless:189.74.106.230:443:0d8332fa-e9d7-4d62-aa1d-6b32575fb337
@@ -31052,6 +31186,7 @@ blacklist:
 - vless:189.74.106.71:443:acc89593-8200-4701-817b-c4d9727ea5a7
 - vless:189.74.106.73:443:c6628db6-025d-40e8-b79d-033f4372a6b7
 - vless:189.74.106.74:443:6788563f-df4b-4363-aa71-cd50c4b03cd8
+- vless:189.74.106.86:443:d537e4b3-cd6c-4a19-96b0-9d832e9bdb48
 - vless:189.74.114.100:443:38bad45a-9611-4803-95a1-00c3c875606c
 - vless:189.74.114.102:443:351e6380-422d-4380-a3cb-0ff4e83be188
 - vless:189.74.114.103:443:de4729d8-4b52-4cac-b796-4ae1bb723631
@@ -31060,6 +31195,7 @@ blacklist:
 - vless:189.74.114.119:443:abd5755a-8b77-4ed4-afbd-f2ccbc08e6f5
 - vless:189.74.114.123:443:84c9ff14-75b9-420b-8a5c-dc25e19ec11a
 - vless:189.74.114.68:443:9c36e2b4-db6d-400f-9755-3046b981698b
+- vless:189.74.114.86:443:c415498e-cce7-4e6a-aab2-4240b071a044
 - vless:189.74.114.93:443:abd5755a-8b77-4ed4-afbd-f2ccbc08e6f5
 - vless:189.74.114.93:443:c6628db6-025d-40e8-b79d-033f4372a6b7
 - vless:189.74.115.15:443:a73862da-f60c-43cb-8ce9-741ab9c709ad
@@ -31083,6 +31219,7 @@ blacklist:
 - vless:189.74.118.4:443:43285e66-636d-46cb-bd61-99d84b8a211c
 - vless:189.74.118.4:443:5d89e94f-9de8-43d8-83c8-ae09a2495bdd
 - vless:189.74.118.4:443:de4729d8-4b52-4cac-b796-4ae1bb723631
+- vless:189.74.118.7:443:c415498e-cce7-4e6a-aab2-4240b071a044
 - vless:189.74.118.9:443:7585e2a8-42a5-45b2-b706-3189938f90d0
 - vless:189.74.97.47:2087:894fe9f0-b998-49c0-8003-a5007de921e1
 - vless:190.2.147.119:8443:9a597d68-6688-4046-bf24-a5a541e115e0
@@ -31242,6 +31379,7 @@ blacklist:
 - vless:192.145.30.27:443:telegram%f0%9f%87%a8%f0%9f%87%b3%20%40wangcai2
 - vless:192.145.31.5:443:9f73cf9a-c68f-4e6d-90f0-e66b64f52f8a
 - vless:192.153.57.136:443:d8b6dc58-0be7-499f-a297-df485454ee83
+- vless:192.155.81.14:443:d17bb709-8751-4dc9-8a19-3fce9b5025fa
 - vless:192.166.82.52:443:849e5ed7-90da-487e-a044-c9052563895c
 - vless:192.166.82.74:8443:414b2c7f-26e8-4c08-a357-a4f00043804e
 - vless:192.169.223.61:2096:12345678-1234-1234-1234-123456789123
@@ -31345,6 +31483,7 @@ blacklist:
 - vless:193.151.158.133:9000:fe08cb95-a7bd-48d3-b3e8-e083ab8cd9bc
 - vless:193.151.158.183:9000:fe08cb95-a7bd-48d3-b3e8-e083ab8cd9bc
 - vless:193.151.158.91:9000:fe08cb95-a7bd-48d3-b3e8-e083ab8cd9bc
+- vless:193.151.161.7:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:193.160.140.115:443:fd0a5c32-afc0-4d57-b95a-ca6ec8f93e87
 - vless:193.160.140.117:8443:57c87188-1056-4bd5-92f8-c7ca1fd19147
 - vless:193.160.140.118:443:680e92ac-1688-49e0-af96-7327fbc30ce8
@@ -31425,6 +31564,9 @@ blacklist:
 - vless:193.23.201.133:5432:e84e0918-68ca-4fcc-a1d1-b566fd9ac7ee
 - vless:193.23.201.65:5432:e84e0918-68ca-4fcc-a1d1-b566fd9ac7ee
 - vless:193.23.211.139:443:5b28a0c9-eda3-4c78-b07b-48cbd1670771
+- vless:193.23.215.41:443:01a27ee7-ec5c-7763-86ed-769daebeb688
+- vless:193.23.215.52:443:01a27ee7-ec5c-7763-86ed-769daebeb688
+- vless:193.23.215.75:443:01a27ee7-ec5c-7763-86ed-769daebeb688
 - vless:193.23.218.107:443:6f433cf6-4221-48b2-ad29-01121952ef8a
 - vless:193.23.222.99:55152:827466ba-0910-4c48-b156-2f37fdbda362
 - vless:193.232.178.149:8443:bba95b1f-f48c-454b-897b-a6c6bc307df1
@@ -31697,6 +31839,7 @@ blacklist:
 - vless:194.58.68.192:443:24491fcb-f180-4e9f-b091-36cfb2d918ce
 - vless:194.59.183.2:8443:e0216964-ffa1-4d39-82c4-0e40879a470d
 - vless:194.59.245.250:40443:e4371581-c418-4770-b09a-d630f18290a6
+- vless:194.59.40.85:13443:b4259b39-4b46-41d9-8182-f6f2af79f048
 - vless:194.59.5.158:2096:1a25f8ad-cad2-4e93-b5bf-34e42bcac02a
 - vless:194.59.9.25:443:ffd57de6-db06-475c-9a4b-11d27432ff25
 - vless:194.60.228.97:443:667016ca-f02e-4b5f-bfc3-3d8ed81e9bec
@@ -31715,6 +31858,7 @@ blacklist:
 - vless:194.76.18.168:2096:1a25f8ad-cad2-4e93-b5bf-34e42bcac02a
 - vless:194.76.18.25:443:e65a5cbc-5663-4f7d-ad7d-800e86ba487d
 - vless:194.77.220.104:8080:6bceb548-d9b6-461f-8e37-a5a7fbcdc2c8
+- vless:194.77.69.109:443:3eb28e94-7137-4597-9cc1-e54481ca1f52
 - vless:194.77.71.152:443:8f67e374-53d9-43bb-85c9-a459a959cd1b
 - vless:194.85.249.173:433:e81a36d5-b3c3-48e0-bf08-d8938a247391
 - vless:194.85.249.173:433:oii1ny4xmjkumjuumjailcjhawqioiiwiiwiywxwbii6iiisimzwijoiiiwiag9zdci6iju3ljeyos4yns4ymcisimlkijoimdnmy2m2mtgtyjkzzc02nzk2ltzhzwqtogezogm5nzvkntgxiiwibmv0ijoid3milcjwyxroijoibglua3z3cyisinbvcnqioii0ndmilcjwcyi6iuktkdmwqg9uzwnsawnrdnbua2v5cyisinnjesi6imf1dg8ilcjzbmkioii1ny4xmjkumjuumjailcj0bhmioij0bhmilcj0exblijoiiiwidii6ijiifq==vless://e81a36d5-b3c3-48e0-bf08-d8938a247391
@@ -32089,10 +32233,12 @@ blacklist:
 - vless:196.240.4.23:443:0a6d793d-c0a7-4085-ab1e-7a8273c6516e
 - vless:196.240.4.23:443:96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
 - vless:196.240.4.28:443:6b79c862-21da-4a27-aba4-40a08d4a5464
+- vless:196.240.4.31:443:08a64dd6-44ed-4b95-ab1f-bce3618b7730
 - vless:196.240.5.19:443:2f5905da-c72a-437e-833b-39d21d0b153a
 - vless:196.240.5.22:443:7d01ce6f-a998-4f16-b76f-ca42461d44f3
 - vless:196.240.5.25:443:96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
 - vless:196.240.5.28:443:e9756df6-c789-416d-b264-6d94035b9e17
+- vless:196.240.5.32:443:96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
 - vless:196.240.6.120:443:20be5387-ac14-45ea-a9d5-9ceb89eb64da
 - vless:196.240.6.121:443:13982bad-0fae-4878-aafc-b185c8422abc
 - vless:196.240.6.121:443:20be5387-ac14-45ea-a9d5-9ceb89eb64da
@@ -32732,6 +32878,7 @@ blacklist:
 - vless:2.27.21.205:8443:f1e25731-9a46-4945-a39d-ded9089a2bdd
 - vless:2.27.210.119:443:abca037b-bee5-41cc-a888-0668e4c66176
 - vless:2.27.23.223:8443:e50e6851-a29a-45a1-811d-1e9230c1512a
+- vless:2.27.24.150:443:f582f6b4-d2a3-4305-b801-dba453a37c15
 - vless:2.27.244.54:443:0bd8c571-79e9-413a-8d82-e59ee8654834
 - vless:2.27.244.55:443:7f6adf9d-42f1-4fec-ab22-fb7f66bf3adc
 - vless:2.27.248.195:443:07104d25-afc5-4b3b-a871-c729c57de047
@@ -33109,8 +33256,10 @@ blacklist:
 - vless:206.1.101.85:42654:5a82be1c-ed6a-4f98-a767-05df0f7be3e7
 - vless:206.1.101.85:42654:893845c5-8e4a-48d5-8a85-622f5b7ea950
 - vless:206.1.101.85:42654:ab9e2cf5-b5f5-45d1-bddf-8ea9b6fcc48f
+- vless:206.1.103.190:8080:faa08775-2a08-4631-8de5-a3f510275c4d
 - vless:206.1.103.225:8682:8c1cc251-563b-4458-bee1-b49d221a325e
 - vless:206.1.103.253:2087:55ed484a-734b-4b76-b7ae-c7d95683bad3
+- vless:206.1.103.35:8080:faa08775-2a08-4631-8de5-a3f510275c4d
 - vless:206.1.103.36:14836:9832abfa-9006-498c-a34c-b6de4f2556f8
 - vless:206.1.103.65:6008:162ff214-21c8-4963-a80a-6200cbad787e
 - vless:206.1.103.69:17253:97f99b44-a62d-4f72-8ba6-9c6c0761be6b
@@ -33167,6 +33316,7 @@ blacklist:
 - vless:207.154.236.4:20087:df0e67fc-a6e5-41d8-95fd-97dfb96d2802
 - vless:207.174.133.172:10000:d26598cf-2cdf-4219-80d0-94646dff160d
 - vless:207.175.190.56:443:51e493d4-b275-45e0-a714-e014f40b3c32
+- vless:207.210.125.25:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:207.241.172.98:12345:2b7fc41c-6873-4d47-a7ec-6f2ed71cbd99
 - vless:207.244.243.12:443:a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
 - vless:207.246.104.91:32932:dc7b1d7a-23ae-436b-996d-23cbfbe8ab8d
@@ -33386,6 +33536,7 @@ blacklist:
 - vless:212.80.10.215:8443:5050a84d-8bac-406d-adfc-b599542df1cc
 - vless:212.80.216.85:443:8fcbb453-717d-4b29-8645-7e195c8daa26
 - vless:212.80.221.206:3939:df194ac5-ecd9-4847-a6bf-6bf29a5fcf1f
+- vless:212.80.9.143:2087:3c100886-f0c3-49da-9b0d-626201511d35
 - vless:212.81.59.35:443:495c7195-85b8-498a-bf20-2ea9ce9175b5
 - vless:212.87.190.1:443:6dfa261e-6527-47f1-b6c9-8db65d316a5d
 - vless:212.87.190.232:443:cda0862a-0f87-4be9-8ed8-1d0c9e382839
@@ -33746,6 +33897,7 @@ blacklist:
 - vless:213.178.141.247:443:379b1f28-8109-43bc-9317-8f1f24cdc85b
 - vless:213.178.141.33:443:d0f0a880-0df1-48c9-bdf1-5669fb9483ce
 - vless:213.178.155.234:8443:3e1798b2-8b39-49e8-9f5f-f3235a16bd66
+- vless:213.179.69.128:19128:98177cb8-e43c-481a-9070-4a723e986166
 - vless:213.182.201.104:3090:3770fa16-e793-4aa1-94f6-7e07c5d67c5d
 - vless:213.182.201.11:3090:dbc8a7a7-4c99-4aff-a50a-9940f992ef88
 - vless:213.182.201.12:3090:05771fff-bce9-4e37-a2d5-0cc98ded8723
@@ -33818,6 +33970,7 @@ blacklist:
 - vless:216.144.233.50:23103:1b777abb-e104-408e-b2a0-db3a38f433e4
 - vless:216.152.147.212:443:39826f32-f5ca-42a5-ab33-188f7d199478
 - vless:216.152.155.189:443:dbf3f074-3b18-43f3-b82a-debd8c879c69
+- vless:216.152.155.194:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:216.167.117.143:40410:0ef50eb6-5115-4809-8092-ae42e254aa83
 - vless:216.167.119.178:40410:0ef50eb6-5115-4809-8092-ae42e254aa83
 - vless:216.167.119.75:40410:0ef50eb6-5115-4809-8092-ae42e254aa83
@@ -33865,6 +34018,7 @@ blacklist:
 - vless:216.24.57.1:443:17540a16-a0dd-5694-7e1e-14e281ccc032
 - vless:216.24.57.1:443:2470c1c2-c301-4605-bcc9-b1035b290610
 - vless:216.24.57.1:443:3374d2ed-0dc3-404d-adfd-414b55b3dc9b
+- vless:216.24.57.1:443:47c5636b-1819-4517-9814-484b7a01352d
 - vless:216.24.57.1:443:4fc0c5be-5bd1-414f-a74c-d4b601fdcdbe
 - vless:216.24.57.1:443:6c93bf74-1812-470d-9bfb-ef5781298aa4
 - vless:216.24.57.1:443:974c2588-c1cd-43ac-8823-ce3d879b09fd
@@ -33986,6 +34140,7 @@ blacklist:
 - vless:217.216.217.70:2060:4718b360-7f15-42d3-9b82-ebc20c427c93
 - vless:217.216.217.70:2060:85656e50-ee8d-4266-8b48-b99833c090dd
 - vless:217.216.218.138:443:eaa34d9f-662d-4378-8210-3508b5eee727
+- vless:217.216.242.7:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:217.216.82.85:800:22eeca48-9371-4994-b6d0-094179225d69
 - vless:217.217.227.132:443:5bbbbf2c-9031-4511-8222-b6cecd5a5291
 - vless:217.217.227.95:443:5289399d-8266-49d4-91be-bd524db40bd2
@@ -34082,6 +34237,7 @@ blacklist:
 - vless:21bd48g.us14.h1clayd.click:443:2208b003-78b1-453c-b5ca-ce847ff0efd6
 - vless:21fe89t.de19.h1clayd.click:443:c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
 - vless:21fe89t.de35.h1clayd.shop:443:c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+- vless:220.130.75.180:443:98177cb8-e43c-481a-9070-4a723e986166
 - vless:221.133.21.135:8444:2144e802-a64f-4261-af53-41309fee1d99
 - vless:222.167.237.177:443:f4a16e97-d212-4693-aca6-156e7ae21d28
 - vless:222.167.237.236:443:6a5c4777-1341-47ac-acc2-edd4473df18d
@@ -34100,6 +34256,8 @@ blacklist:
 - vless:23.144.124.76:443:4e4f1f70-5e56-4a76-bb9d-db087f4690c4
 - vless:23.144.132.46:443:a1bd17a7-cd13-46e5-a0cc-2f1f5109f664
 - vless:23.144.68.90:8443:4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- vless:23.149.60.220:2053:98177cb8-e43c-481a-9070-4a723e986166
+- vless:23.154.136.150:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:23.155.44.105:443:128ce9ab-63bc-48dc-92ca-1b5426a9eb46
 - vless:23.156.153.40:443:99c5b713-dedf-4a10-8070-916ff3f49b0e
 - vless:23.157.40.64:8443:bebc1346-3436-4dc1-95be-a0f51daa0841
@@ -34603,6 +34761,7 @@ blacklist:
 - vless:31.43.179.8:8443:69433f97-4767-4993-a27d-21b3e7001974
 - vless:31.43.191.39:443:c28ee61d-0d43-4e69-8e6a-6397ed0ffc03
 - vless:31.43.191.99:443:c28ee61d-0d43-4e69-8e6a-6397ed0ffc03
+- vless:31.56.12.95:20443:e0173f6f-04ad-4c86-b00f-8f73191beac7
 - vless:31.56.146.93:8443:d7b8d855-352f-44fd-a20f-7e8ff06d0f66
 - vless:31.56.177.95:8445:17acda85-dada-41dd-8add-ad0ad179fc91
 - vless:31.56.179.171:10443:4e73a85c-21fb-4caf-97aa-af9f835d439c
@@ -34679,6 +34838,7 @@ blacklist:
 - vless:31.57.190.89:443:d342d11e-d224-4463-b982-532309285094
 - vless:31.57.190.89:443:e6df2095-a73c-4043-8693-8d5a03686870
 - vless:31.57.200.182:443:ceb0ae99-d8ac-4d93-9fb3-8aeb7770515e
+- vless:31.57.201.8:443:036bacfb-e9af-484e-a1c1-67c7f69192f6
 - vless:31.57.201.8:443:11eea2d2-198b-4f8c-a9d2-370c65db59bb
 - vless:31.57.201.8:443:730ffc6c-2025-4172-8d3c-6e9b10df3039
 - vless:31.57.201.8:443:b4979794-cbc2-471c-9db9-c11c5215e05c
@@ -34739,11 +34899,23 @@ blacklist:
 - vless:31.59.156.16:443:ba9ac05e-422e-421e-a46b-a4c111a29946
 - vless:31.59.156.57:443:c0742f77-5495-43bf-b007-88d368774d7c
 - vless:31.59.158.83:443:08969ce6-b815-44d1-9633-f39bd753b5f2
+- vless:31.59.159.21:443:bd433ebf-41a3-44e1-98d7-4d5006b93def
+- vless:31.59.159.22:443:232b03ee-d460-44be-95c9-75cae57d527b
+- vless:31.59.159.24:443:f9817ce9-0df4-4440-b58f-62349e0a2b6c
+- vless:31.59.159.25:443:99da6992-4484-415b-b46f-6fd93b802bb6
+- vless:31.59.159.27:443:bd433ebf-41a3-44e1-98d7-4d5006b93def
+- vless:31.59.159.28:443:232b03ee-d460-44be-95c9-75cae57d527b
+- vless:31.59.159.28:443:bd433ebf-41a3-44e1-98d7-4d5006b93def
+- vless:31.59.159.29:443:bd433ebf-41a3-44e1-98d7-4d5006b93def
+- vless:31.59.159.30:443:bd433ebf-41a3-44e1-98d7-4d5006b93def
+- vless:31.59.159.31:443:bd433ebf-41a3-44e1-98d7-4d5006b93def
+- vless:31.59.159.32:443:bd433ebf-41a3-44e1-98d7-4d5006b93def
 - vless:31.59.169.173:443:400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
 - vless:31.59.179.110:443:4a02614f-c461-4675-9017-bb5a757c8edd
 - vless:31.59.179.211:443:1609f791-7e5f-4903-8bf6-0b59859ccf3b
 - vless:31.59.179.90:443:4a02614f-c461-4675-9017-bb5a757c8edd
 - vless:31.59.180.155:443:ee18d188-14cc-417e-beb1-70e4add6d023
+- vless:31.59.184.177:18177:98177cb8-e43c-481a-9070-4a723e986166
 - vless:31.59.190.52:443:f24c5157-1d27-4b3b-84fe-3e3c099347d5
 - vless:31.59.197.10:443:5dc3e613-2c3d-4ddd-884c-1fe738719327
 - vless:31.59.197.38:443:ce60038e-92df-41ab-8a8b-91ae2bd16c04
@@ -34852,6 +35024,7 @@ blacklist:
 - vless:31.76.60.110:443:d6b59299-2f48-4e9b-9130-b9e9cb5d0a51
 - vless:31.76.62.158:443:caedb3a1-6395-40b9-a9a8-4b9694eb224a
 - vless:31.76.64.248:443:0a322246-8c1a-47cd-9865-cccebbb2e5c1
+- vless:31.76.65.56:443:269f7558-705e-4d8c-9d3a-7e868fe46af2
 - vless:31.76.68.160:443:a0fa7e19-70ec-41e0-b0cc-bcc984d4201a
 - vless:31.76.68.245:443:f9cb2991-ad4a-4a54-aeb3-55d56ac02a8e
 - vless:31.76.69.180:443:26f16409-ff65-48bc-8405-7525eed0f596
@@ -34988,6 +35161,7 @@ blacklist:
 - vless:34.18.212.19:443:b6f775c2-70fd-4247-8d12-82cac46fdd50
 - vless:34.19.224.156:443:2ea95ec3-6b09-470e-952a-ebb171b0d666
 - vless:34.194.177.180:8880:e2e2b2f8-d83a-4918-8a5e-194e4b2aaf15
+- vless:34.21.170.19:443:98177cb8-e43c-481a-9070-4a723e986166
 - vless:34.222.228.125:80:6daa0b95-9210-4f29-be40-8c6db00bc5bb
 - vless:34.39.80.57:50818:408c814e-f70a-4d16-b3b3-8182bb70211d
 - vless:34.42.36.75:443:3893f05b-9b24-4bb1-a1dc-ba55509b0a01
@@ -34997,6 +35171,7 @@ blacklist:
 - vless:34.80.248.240:443:31a40f42-4ad6-4a32-a760-71102b459584
 - vless:34.84.179.36:443:51a43b75-c84b-46eb-885e-c24e7819cd0b
 - vless:34.87.113.18:443:50cbda48-00ce-4688-8b3d-0177ab8f177c
+- vless:34.87.99.241:443:98177cb8-e43c-481a-9070-4a723e986166
 - vless:34.92.16.7:443:90153538-ef08-4942-b8e1-41e7c523e659
 - vless:34.92.19.135:443:75d38591-267e-4d89-98bc-164f25b50880
 - vless:34.93.76.68:443:c0742f77-5495-43bf-b007-88d368774d7c
@@ -35186,6 +35361,7 @@ blacklist:
 - vless:35.183.8.221:80:6daa0b95-9210-4f29-be40-8c6db00bc5bb
 - vless:35.185.179.62:443:5567cac6-2a32-4318-83cd-7df3a9eebbd7
 - vless:35.198.179.51:443:9e7e1e9f-3f31-40b1-ba3d-8c6a150c2c94
+- vless:35.198.229.234:443:98177cb8-e43c-481a-9070-4a723e986166
 - vless:35.201.181.122:443:22a0b0bd-1cd0-43fa-a7c3-73b24eae44e2
 - vless:35.201.237.248:443:a4e9d95f-1b2a-4495-aea7-23b35b750643
 - vless:35.206.207.63:443:58543a42-b17d-4cc8-8b54-b5465ebaae89
@@ -35344,6 +35520,7 @@ blacklist:
 - vless:38.107.234.57:8443:2424febb-43cb-488d-bdd1-401e923c8e48
 - vless:38.107.236.166:8443:48572af1-d091-457b-a86e-4a457e99927f
 - vless:38.114.103.107:8443:affb10d4-3835-4b1f-b5a3-3481489911b6
+- vless:38.114.120.181:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:38.121.43.102:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:38.121.43.108:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:38.125.120.177:443:58c71bfc-ec29-4b4a-b255-b32d9bc4b125
@@ -35478,6 +35655,7 @@ blacklist:
 - vless:38.54.59.209:2087:cd842ef8-9577-47f3-83ca-627147ed291b
 - vless:38.54.59.70:443:495c7195-85b8-498a-bf20-2ea9ce9175b5
 - vless:38.54.59.70:443:d7801e5a-254d-4dff-a7dd-ef5eb0b30374
+- vless:38.54.93.50:19350:98177cb8-e43c-481a-9070-4a723e986166
 - vless:38.55.158.126:443:cc9cf2b7-f1b8-4c0e-828d-bc27b70d2238
 - vless:38.55.193.106:8443:2377a148-5e9b-431f-93f4-a1bbaa3dabe9
 - vless:38.58.108.84:443:99c5b713-dedf-4a10-8070-916ff3f49b0e
@@ -35735,6 +35913,7 @@ blacklist:
 - vless:45.120.178.93:8880:df0680ca-e43c-498d-ed86-8e196eedd012
 - vless:45.120.178.9:8880:df0680ca-e43c-498d-ed86-8e196eedd012
 - vless:45.128.131.10:443:bd38d2fe-b680-4441-b33c-0f2d3baa6fb7
+- vless:45.128.131.10:443:d537e4b3-cd6c-4a19-96b0-9d832e9bdb48
 - vless:45.128.131.10:443:dc45b818-f610-40d2-8705-b719e37e0913
 - vless:45.128.131.4:443:26e11ce1-40df-46c4-b3a7-959c27ea829c
 - vless:45.128.131.4:443:a73862da-f60c-43cb-8ce9-741ab9c709ad
@@ -35836,6 +36015,7 @@ blacklist:
 - vless:45.131.65.153:443:e5827b6d-aa77-4ab8-a670-24193cfd1ec5
 - vless:45.131.65.242:443:e5827b6d-aa77-4ab8-a670-24193cfd1ec5
 - vless:45.131.65.250:443:3a308c69-233d-4f01-95cb-e9a3e394ee5f
+- vless:45.131.65.250:443:d03a2ecc-bf18-4bab-9158-a6a1c62c35ca
 - vless:45.131.7.123:443:1d16c6e0-1bbe-435b-b661-90043fee999c
 - vless:45.131.7.33:2053:08cb0591-5193-4a0c-9105-ceb09fba67fe
 - vless:45.131.7.7:8443:7967bf59-57e3-4cde-9898-527b0fe60022
@@ -35865,6 +36045,8 @@ blacklist:
 - vless:45.132.179.81:443:04bceda2-98aa-4de4-bdf5-868773e552bb
 - vless:45.132.179.90:443:ef5a57c7-84d5-4f86-b99c-875a16da485f
 - vless:45.132.179.93:80:30b99882-86ca-46a2-8aad-6f1b97407d22
+- vless:45.132.180.124:443:8625c9ef-c3a2-4721-84a1-196a96304e39
+- vless:45.132.180.94:443:8625c9ef-c3a2-4721-84a1-196a96304e39
 - vless:45.132.75.213:2053:f46182d1-e13b-47d3-97e2-fa5426a93e7c
 - vless:45.133.149.213:443:618f55cd-951d-411e-aa0f-ef8adc64930b
 - vless:45.133.149.214:443:cda0862a-0f87-4be9-8ed8-1d0c9e382839
@@ -36032,6 +36214,7 @@ blacklist:
 - vless:45.144.53.119:443:955d8dc7-5e3b-40ac-b2bb-bd8aa20fc7e6
 - vless:45.144.53.166:443:a41550c8-daee-4f2c-b5a8-e66b314c99b1
 - vless:45.144.53.18:443:955d8dc7-5e3b-40ac-b2bb-bd8aa20fc7e6
+- vless:45.144.53.235:443:3a308c69-233d-4f01-95cb-e9a3e394ee5f
 - vless:45.145.12.148:443:b869a8d0-0733-4346-8d1c-c1230a78651c
 - vless:45.145.15.34:443:3eb28e94-7137-4597-9cc1-e54481ca1f52
 - vless:45.145.40.106:20443:ce1587a8-83ef-4d54-b5d8-ccf406fba147
@@ -36723,6 +36906,7 @@ blacklist:
 - vless:46.243.183.2:443:6c713691-3ca2-4446-ad25-113d1bed6b03
 - vless:46.243.205.192:443:fd90e601-a56c-42b8-aab7-aa02d26fcb04
 - vless:46.243.205.32:443:ae587558-e8d0-45da-bcd4-608b077955ea
+- vless:46.243.232.100:2096:ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
 - vless:46.243.232.149:443:b432a23a-acff-425c-bf69-70480cd6ed09
 - vless:46.243.232.178:8443:37af0181-5598-4aad-a040-d926bcb65757
 - vless:46.243.232.214:443:b432a23a-acff-425c-bf69-70480cd6ed09
@@ -36876,6 +37060,7 @@ blacklist:
 - vless:46.8.78.61:8880:da1952ad-9a68-4cef-a4aa-0268f7a1ac41
 - vless:46.8.78.77:2083:1ff0dd9f-71e4-4333-a334-1e4197c051ba
 - vless:4626b8t.nl19.h1clayd.shop:443:2208b003-78b1-453c-b5ca-ce847ff0efd6
+- vless:467753211adhhd26433.panlora.ir:3390:1cb82b51-4949-4f59-93b7-d51052454c9a
 - vless:47.128.145.122:2087:bf5129f1-31f5-4edf-a07a-27ec31b26c1d
 - vless:47.128.154.6:443:7e68e32f-8015-4f37-9082-70e8b0b58043
 - vless:47.128.227.243:443:7e68e32f-8015-4f37-9082-70e8b0b58043
@@ -36995,8 +37180,10 @@ blacklist:
 - vless:48.102.216.95:8446:2fb565a6-5f13-4342-a4b9-8fbeb72cdb0c
 - vless:48.102.217.33:443:12c39efa-b6d8-4467-bfd5-22dca077225e
 - vless:48.102.218.135:9444:b1dfb2f9-8b6c-40a5-bb45-1520e6b1cd2e
+- vless:48.102.219.181:443:12ab0c2c-40f1-4079-9cff-f104ba157a4a
 - vless:48.102.219.181:443:5d615e8d-8f7c-4a84-930e-6fc83d50f815
 - vless:48.102.219.181:443:a8f26491-1297-40b8-bbec-8d2213fca049
+- vless:48.102.219.181:443:d41c7039-c279-42f4-9d7f-f267a6bb8a76
 - vless:48.102.221.227:2087:5616efe6-28e9-445c-be5b-51c7e78d7d17
 - vless:48.102.221.236:443:6ac6d17d-040c-4fab-940e-8f5d72c3fed6
 - vless:48.102.222.96:443:bbfdd954-00e4-4dbb-92ae-26c34041be29
@@ -37011,6 +37198,7 @@ blacklist:
 - vless:48.102.246.82:443:5400fe56-7210-4f60-8b1d-c2d8301e6c63
 - vless:48.102.246.85:443:5ea929c2-7fd3-4cfd-ac72-ba42a2d44ed7
 - vless:48.102.251.246:443:2bba3b63-eb4c-470b-aa58-ae9d4a1430c8
+- vless:48.102.254.243:443:01a27ee7-ec5c-7763-86ed-769daebeb688
 - vless:48.102.32.57:8443:a297506d-7144-40dd-95a8-8f36294ca7ba
 - vless:48.102.48.94:443:8c0676ea-ac9f-4de5-9c6f-b0de31e38704
 - vless:48.102.54.78:2083:3d359294-b80a-4ba6-bfc0-91642d6aad74
@@ -37080,6 +37268,7 @@ blacklist:
 - vless:4ba60e69c4fd291e.web.vipercloud.ir:40287:9517e5e2-c4e9-425d-9355-0a8a9cfbf330
 - vless:4ba8a08bae9457ad.tunvi.w-ert.org:40287:51854f86-b1f6-409c-9018-b164fbd8c6f6
 - vless:4c980ft.fi15.h1clayd.click:443:f15a2e25-6859-4bcc-b4c4-a14bb8ae0fbb
+- vless:4c9b2.marovellia.xyz:443:3cd04d68-6070-4bf9-b8a2-841055d818f2
 - vless:4cbbbbt.nl28.hopnode.icu:443:66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
 - vless:4f008dg.pl9.nodegate.club:443:3f726ef3-1385-4715-9ca8-f3513c687240
 - vless:5.1.40.51:2083:9500bd08-1f96-44ec-b03b-bc6861b6dcb0
@@ -37697,6 +37886,7 @@ blacklist:
 - vless:501.150333.xyz:21003:972be0be-1831-4b5e-b26b-3b6e139a1cd0
 - vless:501.150333.xyz:21004:972be0be-1831-4b5e-b26b-3b6e139a1cd0
 - vless:506535af5fafe29a.tunvi.w-ert.org:47291:03c4ee1a-5e51-4f59-84bc-0d6804c69880
+- vless:51.146.240.141:443:98177cb8-e43c-481a-9070-4a723e986166
 - vless:51.15.16.68:2053:2e7c6265-6933-4a91-bd43-b4fd2e9566c8
 - vless:51.15.16.68:2053:7d0fd363-16d2-43ce-9d6d-ed2c15d2cb7c
 - vless:51.158.206.103:23576:48ff2b70-e180-582f-8866-d9a2edeed5f5
@@ -37822,6 +38012,7 @@ blacklist:
 - vless:51.24.99.202:22222:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:51.24.99.202:22223:e4514801-0d5a-42ba-869f-39bd605aef9e
 - vless:51.24.99.202:22224:e4514801-0d5a-42ba-869f-39bd605aef9e
+- vless:51.241.140.182:15244:98177cb8-e43c-481a-9070-4a723e986166
 - vless:51.250.0.147:443:c4d9855b-7eac-44ab-a8a5-d811f371df1b
 - vless:51.250.10.136:444:c495cf08-e046-4311-aa4b-82cc16576992
 - vless:51.250.10.136:446:c495cf08-e046-4311-aa4b-82cc16576992
@@ -38507,6 +38698,8 @@ blacklist:
 - vless:62.84.99.42:443:6b63bd24-09b7-4b7d-81e0-d994a67f17a9
 - vless:62.93.166.155:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:62.93.166.168:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- vless:62.93.166.168:52014?security=reality&encryption=none&pbk=jukck2cihz92em3r49fewq8hxfldonpxywnrsmdg22s&headertype=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#channel%20%3a%20%40proxy_kafee%20ss://ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0@79.127.184.104:19999:652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- vless:6236cc9d22d2366a.2i6.ir:8101:f407b094-6763-4401-ad01-84d930ec0946
 - vless:62764fg.nl19.h1clayd.shop:443:2208b003-78b1-453c-b5ca-ce847ff0efd6
 - vless:627a24g.es12.h1clayd.shop:443:fef3e5a0-739f-4b86-88e7-409d556d0fe2
 - vless:62981et.us11.h1clayd.click:443:632cd343-1e8f-4bf6-a9a2-20ada1f6970f
@@ -38687,6 +38880,7 @@ blacklist:
 - vless:64.188.94.181:443:30dd2eea-fe78-4660-a04f-096a7dac41e3
 - vless:64.188.97.65:443:6260affa-b5c5-4bf5-9968-a172032ffd5d
 - vless:64.188.98.130:443:1f2836d7-e9ef-47d7-a9c4-1037077ae8d7
+- vless:64.204.147.124:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:64.204.49.143:443:4204c3de-2973-465f-b5ed-f055a81e27ae
 - vless:64.204.49.68:443:7b102311-43fd-4e8f-877e-8090623c101d
 - vless:64.225.121.21:8443:9e6de9ae-8c01-403b-a4eb-0ce846d3734c
@@ -38925,6 +39119,7 @@ blacklist:
 - vless:67.159.17.252:443:955d8dc7-5e3b-40ac-b2bb-bd8aa20fc7e6
 - vless:67.159.18.8:8443:b58564f3-bcc4-4af9-8a47-7ad8039cba93
 - vless:67.159.44.197:443:dc45b818-f610-40d2-8705-b719e37e0913
+- vless:67.159.44.198:443:d537e4b3-cd6c-4a19-96b0-9d832e9bdb48
 - vless:67.159.46.130:2053:51bbb0b2-dde1-426d-a0ba-9613a94a2bee
 - vless:67.159.46.130:443:51bbb0b2-dde1-426d-a0ba-9613a94a2bee
 - vless:67.159.46.131:443:51bbb0b2-dde1-426d-a0ba-9613a94a2bee
@@ -39031,6 +39226,7 @@ blacklist:
 - vless:67.216.218.54:443:2e16571a-9285-4d9a-af71-1d0ec69cf0e1
 - vless:67.220.73.204:16016:814bd064-544d-4255-a070-5705c03f6da9
 - vless:67.220.73.204:18662:814bd064-544d-4255-a070-5705c03f6da9
+- vless:67.220.95.205:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:67.230.163.132:11835:76ca86e8-6370-45cc-9ad3-04f3bd223b0a
 - vless:68.168.218.151:8443:fb31651b-55eb-4f3c-951d-d14e0375dc7a
 - vless:68.183.136.184:443:40992c2a-513e-4837-9594-23411fd42afd
@@ -39263,6 +39459,7 @@ blacklist:
 - vless:72.61.179.194:8443:5d7b401c-78fa-4254-872e-6d42bf7e75ec
 - vless:7207f6db36d82e3c.web.vipercloud.ir:40287:9517e5e2-c4e9-425d-9355-0a8a9cfbf330
 - vless:721a6718.nosok-top.com:443:28e15f7b-2ea7-4bbd-b9b5-55e2a8bac11f
+- vless:72c566x.pl9.pellwick.top:443:072f00f9-da84-5b57-8377-587037d37ab7
 - vless:738b1cg.us3.h1clayd.click:443:0147d4ec-1a04-49f5-b4d2-b8ef2f58eb6e
 - vless:74.0.42.217:443:059ae29f-4d6e-4f78-952d-cc85251722bc
 - vless:74.0.42.217:443:b96b8ea9-6883-4da9-bf7f-bf58218eb151
@@ -39336,6 +39533,7 @@ blacklist:
 - vless:77.239.104.229:443:495c7195-85b8-498a-bf20-2ea9ce9175b5
 - vless:77.239.104.82:443:7b102311-43fd-4e8f-877e-8090623c101d
 - vless:77.239.105.16:8443:1a25f8ad-cad2-4e93-b5bf-34e42bcac02a
+- vless:77.239.109.24:443:3eb28e94-7137-4597-9cc1-e54481ca1f52
 - vless:77.239.109.24:443:f4b08bf1-d9bd-4755-aa88-ba922282c608
 - vless:77.239.112.180:443:f724a901-b2a5-40f5-a160-8b42db9908e8
 - vless:77.239.122.130:443:30dd2eea-fe78-4660-a04f-096a7dac41e3
@@ -39527,6 +39725,7 @@ blacklist:
 - vless:78ec29x.fi16.h1clayd.click:443:2ccb06b6-9eac-44eb-ade7-c1e5afb8e7df
 - vless:78ec29x.fi2.h1clayd.click:443:537d8ade-134d-4ec2-905c-0187e7e1e22e
 - vless:79.108.225.112:8443:c3369c07-f0d2-4a2c-97ab-0d3d47803912
+- vless:79.110.54.6:8443:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:79.110.62.11:11443:037182a3-e8d2-4360-b24e-8fab3d71b444
 - vless:79.110.62.11:11443:b2101128-c97f-4eed-8b8e-ba878f842316
 - vless:79.110.62.40:11443:037182a3-e8d2-4360-b24e-8fab3d71b444
@@ -39561,6 +39760,7 @@ blacklist:
 - vless:79.137.199.52:21:763e2ddd-c830-4f4f-801c-f6f2c3418d4f
 - vless:79.137.199.52:21:e7b1256f-aba7-460e-8246-8d6a5156972a
 - vless:79.137.199.52:21:f346f223-ebf6-4da3-955e-425de7e9c372
+- vless:79.137.202.180:443:57113fe3-949f-4f32-89b5-497ff2f9339e
 - vless:79.137.206.59:443:8c696590-a7ad-4101-ba85-8e44087495aa
 - vless:79.137.206.59:8443:8c696590-a7ad-4101-ba85-8e44087495aa
 - vless:79.137.207.198:8444:e83932a8-5cfe-4747-8e5b-43d6d3e96e82
@@ -39661,6 +39861,7 @@ blacklist:
 - vless:79.182.72.116:443:66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
 - vless:79.182.72.146:443:45e66283-51ea-4184-8104-bef27b73b989
 - vless:79.182.72.1:443:63752397-93b6-4508-960e-d02af372e220
+- vless:79.182.72.72:443:cd4d6821-8096-4f63-b853-9e587d72dadc
 - vless:79.98.37.106:443:846cedee-2a52-0001-a0b9-11850ead6a8b
 - vless:7a56bft.fi9.h1clayd.click:443:49e733c3-1fac-48ce-8d5a-82b94428370d
 - vless:7a56bft.fi9.h1clayd.click:443:fef3e5a0-739f-4b86-88e7-409d556d0fe2
@@ -39909,6 +40110,7 @@ blacklist:
 - vless:81.90.25.216:443:cf4bb54a-7b88-4edf-962b-8068c7ecfffa
 - vless:81.90.28.126:443:92295a0d-b610-4075-85e9-bfab09ec6f3a
 - vless:81.90.29.121:8445:a5da7ea2-d145-4b69-a377-406565828f18
+- vless:81.90.29.121:8445:b20ddec0-8de1-4cb5-bad3-dc923a7ec6eb
 - vless:81.91.179.17:8880:ca2e23cb-2d9a-4812-d713-506f91d3735f
 - vless:81.94.148.232:2053:2c634977-584e-4e1f-b501-1b70c77a6743
 - vless:81.94.148.232:8443:2c634977-584e-4e1f-b501-1b70c77a6743
@@ -40045,6 +40247,7 @@ blacklist:
 - vless:82.202.178.145:443:928a3079-7c20-40cc-9c92-e878ba959dcd
 - vless:82.202.179.108:443:081fa8c0-724c-4b0a-aa76-6380ec91b387
 - vless:82.202.179.113:443:081fa8c0-724c-4b0a-aa76-6380ec91b387
+- vless:82.202.180.130:443:ada7e824-5efe-46f9-bbe9-0568f7798800
 - vless:82.202.180.133:443:ada7e824-5efe-46f9-bbe9-0568f7798800
 - vless:82.202.182.12:5269:0d4807a7-260b-4d66-a71e-5e793c46c66e
 - vless:82.202.182.32:5269:0d4807a7-260b-4d66-a71e-5e793c46c66e
@@ -40062,6 +40265,7 @@ blacklist:
 - vless:82.22.36.16:2053:b5bf9485-f066-448d-afb6-ad4a003573cd
 - vless:82.22.41.62:443:06285b43-b428-4512-9e49-715154406d4a
 - vless:82.22.77.130:3392:d91783af-69e5-4293-9e68-8aad10f29080
+- vless:82.23.146.98:443:98177cb8-e43c-481a-9070-4a723e986166
 - vless:82.24.142.137:2053:f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
 - vless:82.24.142.137:2087:f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
 - vless:82.24.142.137:4443:f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
@@ -40073,6 +40277,7 @@ blacklist:
 - vless:82.24.145.187:443:6f5d3854-6509-4f10-8518-5df553058f2c
 - vless:82.24.145.21:443:6ea4aaa2-644d-46b1-bafe-d28c08cf3f98
 - vless:82.24.145.222:443:c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
+- vless:82.24.145.31:443:66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
 - vless:82.24.145.31:443:adeaaf7a-bb8c-48d6-b1cc-0645a3a619b6
 - vless:82.24.145.46:443:c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
 - vless:82.24.145.6:443:24467efb-63b5-4b2c-88d7-33b322b72250
@@ -40162,6 +40367,7 @@ blacklist:
 - vless:83.166.251.25:43000:a2200b5e-bed4-4d5f-8b05-1daf12f4322d
 - vless:83.166.254.97:11443:bfce4086-02f9-4006-b579-472210753a63
 - vless:83.168.111.58:443:dabb9a19-03ab-4cdf-8963-d3c45eb0f80d
+- vless:83.168.122.242:443:3328f319-dc53-4d89-99b7-fa3168382aad
 - vless:83.168.122.242:443:c652df52-2136-4826-beed-3906dd419a46
 - vless:83.168.122.72:443:cd1ac04c-3dea-450b-b57b-2aa00f357353
 - vless:83.168.69.15:56229:30572b57-f5ab-4eb8-82d4-a24d399b99f6
@@ -40354,6 +40560,7 @@ blacklist:
 - vless:84.32.209.103:443:3f25b15b-1777-4c08-9ade-60336ac92a82
 - vless:84.32.209.118:443:a30903dc-1bf0-4be5-8b1b-603a3a56211c
 - vless:84.32.209.132:443:9f9c913b-0b78-4d14-a4db-560794cbc90f
+- vless:84.32.209.47:443:01a27ee7-ec5c-7763-86ed-769daebeb688
 - vless:84.32.209.54:443:f69e272f-e0e5-4e9d-b180-5be63930cde9
 - vless:84.32.215.132:443:aeb891b8-defc-4148-5355-b078eefc9a58
 - vless:84.32.215.96:443:2232d904-8e6a-4202-8240-6efd8aec02e9
@@ -40364,6 +40571,7 @@ blacklist:
 - vless:84.32.23.119:443:fa081e9f-7574-4e18-8928-31aa5ac923c7
 - vless:84.32.23.59:443:efe8ea6b-246f-4ee4-a41e-4abd603009d6
 - vless:84.32.248.124:443:a30903dc-1bf0-4be5-8b1b-603a3a56211c
+- vless:84.32.49.203:443:01a27ee7-ec5c-7763-86ed-769daebeb688
 - vless:84.32.51.135:443:a30903dc-1bf0-4be5-8b1b-603a3a56211c
 - vless:84.32.51.233:443:fa081e9f-7574-4e18-8928-31aa5ac923c7
 - vless:84.32.51.241:443:ff1b0b50-70dc-4bae-866e-55cff86f4d6d
@@ -40546,6 +40754,7 @@ blacklist:
 - vless:85.234.84.227:443:12755d63-ea77-4c60-ad26-0d83ae7a2fed
 - vless:85.234.86.152:6443:391a32c6-084c-4d61-8e8d-472678021dac
 - vless:85.234.86.20:6443:391a32c6-084c-4d61-8e8d-472678021dac
+- vless:85.234.91.98:443:12755d63-ea77-4c60-ad26-0d83ae7a2fed
 - vless:85.237.207.141:443:4d945644-69ab-47e0-98b3-d43a6313135d
 - vless:85.237.207.221:443:b59bcb5b-5150-4c6b-9227-681886197014
 - vless:85.31.148.250:446:cdf4bc13-31e6-4bff-962c-05fe9151c593
@@ -40574,6 +40783,7 @@ blacklist:
 - vless:85.92.111.38:4100:0c4f46c2-afb7-4a80-8f6e-10258d80333e
 - vless:85.92.156.133:443:67864856-8730-40cc-9e1a-a0df697d912b
 - vless:85.92.157.67:6443:67864856-8730-40cc-9e1a-a0df697d912b
+- vless:85.93.12.0:20443:bc0daeea-0ca5-4b28-91c7-361efb0c6de9
 - vless:85d9e9g.pl17.h1clayd.shop:443:e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - vless:85d9e9g.pl17.hopnode.icu:443:e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - vless:86.104.74.155:8880:df0680ca-e43c-498d-ed86-8e196eedd012
@@ -40624,6 +40834,7 @@ blacklist:
 - vless:87.120.106.21:443:f4435f63-74a5-4408-9b4b-8f945a90b784
 - vless:87.120.106.21:443:fcb83c96-f5e3-4694-85ae-63849ba8bb4b
 - vless:87.120.106.235:443:62463532-94ce-4036-8263-5b0340a4bbf3
+- vless:87.120.106.235:443:79044830-103f-4cfd-8520-b45a96ef488a
 - vless:87.120.106.235:443:b7468085-a8cf-4ec2-86f2-5f4921748c2f
 - vless:87.120.106.235:443:c09aedd3-4113-47a8-8acd-f041620edfbe
 - vless:87.120.106.235:443:ce0785c7-7340-4f30-9855-1fcf04ba1900
@@ -40733,6 +40944,7 @@ blacklist:
 - vless:87.242.127.176:4510:c3db7657-88ce-42a6-b998-1e0364b277ac
 - vless:87.242.127.232:443:52115f7e-6f01-4e96-b594-833989dcf633
 - vless:87.242.127.237:12443:769f34f0-1500-488f-b414-03bc90666502
+- vless:87.242.127.51:12496:06731db7-b1ad-4a23-98a2-a02c2a8b89af
 - vless:87.242.127.51:12496:a59b0fe9-0a8f-4582-89a1-acf4a5044dd7
 - vless:87.242.87.165:443:fa8c52f8-d800-4ddd-bdc3-4f8a24b073c6
 - vless:87.242.87.165:8443:fa8c52f8-d800-4ddd-bdc3-4f8a24b073c6
@@ -40775,6 +40987,7 @@ blacklist:
 - vless:87.58.203.4:8443:91c1a221-05b2-4dd5-b5ab-d9793f8a7a6b
 - vless:87.76.154.28:57231:c34a41b6-598f-46ac-bea3-8b39a906f922
 - vless:87.82.59.60:837:d8b42cd5-b149-4356-9e61-444444444444
+- vless:87.82.61.106:52014:652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - vless:87191.sdwan.digitaldashcloud.com:50175:32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
 - vless:875f9760-be1a-4dfe-8c2b-3f080b5ab158.node1.runet.network:20065:2446e2e2-1ce3-4502-9050-1dd32bacc68c
 - vless:878a3bx.pl17.h1clayd.shop:443:e3a5bf36-5607-4fc7-bd56-a11d335e204b
@@ -40799,9 +41012,11 @@ blacklist:
 - vless:88.216.127.115:443:955d8dc7-5e3b-40ac-b2bb-bd8aa20fc7e6
 - vless:88.216.127.165:443:95d0e214-eab0-4701-93ed-fea4f1b56062
 - vless:88.216.127.89:443:72bbc413-5e5a-4ccc-900e-6be220b0de03
+- vless:88.216.127.93:443:01a27ee7-ec5c-7763-86ed-769daebeb688
 - vless:88.216.129.114:443:1434e9d6-6407-421e-90c9-49e68e81bcea
 - vless:88.216.129.114:443:58b3a7e0-e709-4241-a55a-837616735601
 - vless:88.216.129.114:443:8256a060-f82a-45b6-88e9-311f2c722521
+- vless:88.216.130.178:443:01a27ee7-ec5c-7763-86ed-769daebeb688
 - vless:88.216.130.34:443:0bd8c571-79e9-413a-8d82-e59ee8654834
 - vless:88.216.130.35:443:8b557c27-da14-4947-92d5-bbb75283c1b4
 - vless:88.216.130.52:443:6bdb99f8-ff57-48de-bc83-f81339e95337
@@ -41192,6 +41407,7 @@ blacklist:
 - vless:90.98.22.233:443:c3a8fe3a-5203-44dd-b301-28815e71dcf6
 - vless:90.98.22.33:443:c3a8fe3a-5203-44dd-b301-28815e71dcf6
 - vless:90.98.22.83:443:c3a8fe3a-5203-44dd-b301-28815e71dcf6
+- vless:90.98.32.6:443:1597dfa1-3a1e-4c01-be39-4aada0cefb64
 - vless:903.rtgpu.com:443:c6438331-a79b-4471-fd5e-42c2eeac29fa
 - vless:9030b9g.pl10.h1clayd.shop:443:d92038b6-b470-4267-9c69-2c649bf3f4a4
 - vless:90819ce5a2221d4e.1f6.ir:8193:1b0052b8-a7ee-4f63-91fe-c35d4cf1f188
@@ -41444,6 +41660,7 @@ blacklist:
 - vless:91.213.186.45:38521:71327a90-b9c4-4385-b850-4d3c5832d9cc
 - vless:91.213.186.45:46986:71327a90-b9c4-4385-b850-4d3c5832d9cc
 - vless:91.214.190.127:443:8197b9b9-8945-460f-99c9-325ef8a8a7c3
+- vless:91.214.78.155:443:834f621a-8033-4529-b1be-7eae628b256c
 - vless:91.215.153.162:443:affb10d4-3835-4b1f-b5a3-3481489911b6
 - vless:91.215.40.106:443:010be6fa-ab5f-404a-9edf-ab2db1f09f0c
 - vless:91.215.42.63:443:d96d3d65-91e8-4b9a-bed6-ad36b019c4e9
@@ -41522,6 +41739,7 @@ blacklist:
 - vless:91.84.98.53:11443:037182a3-e8d2-4360-b24e-8fab3d71b444
 - vless:91.84.98.75:8443:5b90d097-a09a-4c71-9264-502caa9b9e8a
 - vless:91.92.137.165:443:1d46250c-f015-439d-a7fd-c4d9e2a4c63d
+- vless:91.92.155.128:443:04bceda2-98aa-4de4-bdf5-868773e552bb
 - vless:91.92.49.64:12391:466f1e48-4591-4827-85f6-2e3f3719ebaa
 - vless:91.92.49.71:12391:466f1e48-4591-4827-85f6-2e3f3719ebaa
 - vless:91.98.101.120:2087:6d6f90f6-4ca6-0005-83ae-629850d4a7cd
@@ -41659,6 +41877,7 @@ blacklist:
 - vless:92.223.124.62:443:c5738c94-aa61-4699-b60b-fdc2855febe5
 - vless:92.223.84.254:443:740b2630-b42d-425c-bacd-37e7e30d78f1
 - vless:92.242.165.11:2083:75b517db-1f97-4bda-a479-863d988c31a0
+- vless:92.242.165.196:7823:6c8cc366-d241-4996-b5ca-f2f014f188a3
 - vless:92.242.165.207:7823:6d9e8d45-d33f-49c4-9205-c89ee4144cd8
 - vless:92.242.165.51:7823:527a3bee-2035-48a4-8c90-fc85995e40a8
 - vless:92.242.165.83:7823:c0e3fd35-24cb-45c7-9526-868ec9916108
@@ -41755,6 +41974,7 @@ blacklist:
 - vless:93.152.207.129:443:a3b65e6f-da5e-408b-ad9a-e3f648e6ccec
 - vless:93.152.211.119:443:6d987d5d-90d4-4bea-97fe-6b0610e40ff4
 - vless:93.152.211.119:8443:6d987d5d-90d4-4bea-97fe-6b0610e40ff4
+- vless:93.152.211.149:443:035751c7-260e-5884-aba8-9f50273e0830
 - vless:93.152.213.66:443:42a64b9a-ab79-4094-8656-30366a7c2ea3
 - vless:93.152.214.248:443:4b1be712-774c-4b65-8491-a3339e124a70
 - vless:93.152.215.172:443:6db6b948-655f-4f68-a9e7-865050e05b31
@@ -42225,6 +42445,7 @@ blacklist:
 - vless:94.46.172.23:443:8197b9b9-8945-460f-99c9-325ef8a8a7c3
 - vless:94.72.100.12:443:b004e898-f6cf-54a5-d281-f063d741ad53
 - vless:94.72.141.85:2053:2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- vless:94.74.111.192:443:1235431b-b6b8-4add-bff4-a6d71bcc4d71
 - vless:95.111.212.241:443:924fe46b-b6e0-479e-ae7f-a3661680e706
 - vless:95.128.157.245:443:d17d2930-9102-42b3-96fe-d5255094dc25
 - vless:95.128.71.79:10444:8cef7621-c6f0-486e-b51d-59c30c5b0b25
@@ -42344,6 +42565,8 @@ blacklist:
 - vless:95.182.80.144:8443:2db97b2a-8ce7-484c-99b2-51d96e563937
 - vless:95.182.80.235:2053:c863ae9c-f199-4955-8635-08ccaf3fd97d
 - vless:95.182.80.47:443:8fcbb453-717d-4b29-8645-7e195c8daa26
+- vless:95.182.84.178:433:fdfcb919-2bf2-4681-a119-68971004d31f
+- vless:95.182.84.178:8443:bfda861c-6a30-4f42-ba6c-0dc4867b7a78
 - vless:95.182.85.130:442:d7a6e04d-0790-4243-8154-2b96a0376dbc
 - vless:95.182.87.180:443:3a01987c-3c82-410f-aee8-73a839456dfe
 - vless:95.182.88.221:443:8fcbb453-717d-4b29-8645-7e195c8daa26
@@ -42716,6 +42939,7 @@ blacklist:
 - vless:a213.coctus.ir:8443:b8651c21-0d17-4630-8aae-866eb5f58f9e
 - vless:a25242a8.baiduapk.cn:443:f85fb287-993c-483e-aff8-88121ee60c6c
 - vless:a2c.ir:443:bc591bd5-3fc9-9f3e-b194-939100000004
+- vless:a3.cexora.ir:2087:3604ce6e-20de-4351-f001-6da3d3323db8
 - vless:a3.cexora.ir:2087:7430ed2f-463f-46cf-6611-65193f3f7e29
 - vless:a4.femqera.ir:2087:93b4f000-a0d9-4195-30f1-810dd7ffea07
 - vless:a566d1g.de18.h1clayd.click:443:4618cebd-e1e9-45c3-be98-d9d6e3ee8bef
@@ -42738,6 +42962,7 @@ blacklist:
 - vless:a7dc6bg.pl2.safetunn.shop:443:fa68695f-0b9a-444b-9c7a-654cdc44203d
 - vless:a7dc6bg.pl7.nodegate.club:443:fa68695f-0b9a-444b-9c7a-654cdc44203d
 - vless:a7e81e5868ff0049.5z6.ir:8133:16a9dec0-1712-4484-80f9-579a121bdf22
+- vless:a8.tivqen.ir:2087:32c4c938-d745-4621-2746-ca2fdd51b364
 - vless:a8083et.de21.nodegate.club:443:fa68695f-0b9a-444b-9c7a-654cdc44203d
 - vless:a80b5386.fi2.h1clayd.click:443:2ccb06b6-9eac-44eb-ade7-c1e5afb8e7df
 - vless:a813d5t.ch5.h1clayd.click:443:963f72cf-8465-46f5-996c-df45500b57a3
@@ -42928,6 +43153,7 @@ blacklist:
 - vless:aisplay.ais.co.th:80:c8c991f5-78b3-4224-918c-3b973fc1b42a
 - vless:aisplay.ais.co.th:80:fdc365c0-74bf-4b7e-960c-21f5975127be
 - vless:aizdhftthtthttg.jiedddym.com:443:dee59b19-a32f-4d35-b1ee-3708e7d06efc
+- vless:aizen-app-production.up.railway.app:443:a6ec1f2a-7c88-4723-88b1-0e452e883887
 - vless:aizen-panel-production.up.railway.app:443:c35e60e2-cb99-462d-84d0-9ef99f3808b4
 - vless:ajcfyf9g.danqela.ir:5053:66fd9d08-6279-42bd-904d-3227ad527a0c
 - vless:ako.pagate.top:443:e6d8d743-a9bc-48c9-be99-8f3cc94d16e1
@@ -42975,6 +43201,7 @@ blacklist:
 - vless:am7q7z.1sjux.xv0hf.g.wizardxray.ir:443:188adb7b-3041-491f-b90b-2d8b6016f3de
 - vless:amber.filnex.baby:443:0b6a7fe0-206b-4071-9f96-cd397d1ec01a
 - vless:amber.filnex.baby:443:820fa845-a1eb-4a83-b613-e6714cea8a1a
+- vless:amcw.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:amir.itur.store:48213:47a508c1-2a1f-4af9-8462-b30ec9d188e6
 - vless:amirvpn.amirhm00100.workers.dev:80:0ca855d9-7c03-40eb-929b-919f934abdc3
 - vless:aml6.mechanicir.ir:38479:ab9a739f-2dab-4f5f-a207-693c99dec6be
@@ -42984,6 +43211,8 @@ blacklist:
 - vless:ams.zovip2.ir:443:eabd38de-8ccd-455b-8643-e714ac86f81e
 - vless:ams2.shtil.io:444:254f28cb-d0c1-41e9-a06b-f2155213ff04
 - vless:amstpals.horanet.ir:20189:b94bec91-a3a5-4bf7-8bba-96d800339193
+- vless:amvb.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
+- vless:amww.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:amz.gsmfixs.com:16893:80256d6f-7cd3-4a3a-8df6-2981e52551dc
 - vless:ancient-haze-d203.vpnetwork3567.workers.dev:443:963a4918-a630-29da-a873-093cdf8ad784
 - vless:and-share.ir:443:54f6511e-5ea2-46b8-8475-7adc729ece51
@@ -43434,13 +43663,17 @@ blacklist:
 - vless:beta.altheora.ir:33568:858cb260-c4ba-4c61-b855-72db4a6e590e
 - vless:beta.altheora.ir:33568:9229f226-d519-4f84-90c4-39148f455d28
 - vless:beta.altheora.ir:33568:f5e7246e-cadf-41d7-b34e-3729e45daa3e
+- vless:beta.altheora.ir:42188:074c8736-7411-4f39-9fec-8af3f52e7b4e
 - vless:beta.altheora.ir:42188:16202ed0-c1e1-4663-84d2-901963e3f96d
 - vless:beta.altheora.ir:42188:1be486f2-a842-46bf-ba2d-80a566858fe6
 - vless:beta.altheora.ir:42188:255dbc5b-339c-4b8c-aa59-ffb65af344bd
 - vless:beta.altheora.ir:42188:28662923-5113-45bb-88f3-a8fb2cbcb277
+- vless:beta.altheora.ir:42188:2e573239-9b3e-42ce-bdea-56d35cfbd86b
 - vless:beta.altheora.ir:42188:589cd0c8-9a44-4f86-ad0b-2c0da799fbb8
 - vless:beta.altheora.ir:42188:6a5c8033-2d73-4ecb-b848-f61760bc283f
 - vless:beta.altheora.ir:42188:9a3fd9aa-f257-4531-85be-54369aa10f41
+- vless:beta.altheora.ir:42188:b3afce16-2382-4372-bfee-1256355a6404
+- vless:beta.altheora.ir:42188:bc0965a7-f3a2-41e7-a93e-6e8de5853d0c
 - vless:beta.altheora.ir:42188:f0183299-4f0f-4c21-958b-90bff30cbf42
 - vless:beta.altheora.ir:7554:2efe2063-3b5c-4d38-a9cb-4ecf3f7e0dfc
 - vless:beta.altheora.ir:7554:5c549198-1890-4401-b569-1730af2f2991
@@ -43500,6 +43733,7 @@ blacklist:
 - vless:blubank.ir:443:443f76d7-b21d-4d32-a429-7a78866246a6
 - vless:blueivy.qzz.io:443:da943f80-91e6-46df-b7ba-c6ecf28e0171
 - vless:bm.boulvarmoein.shop:2095:bm.boulvarmoein.shop
+- vless:bmnuotdrq5.sivnaro.ir:220:b12d579f-2334-46ed-9145-c8087c61069f
 - vless:bmw.sdohnite.org:52006:db68bdb8-4f2f-32c8-8ac3-bc82d3c1b13f
 - vless:bn.krypton.info.tr:1500:5d6d933d-948e-40dc-896b-a56f63a6ec9d
 - vless:bn.krypton.info.tr:1500:91fecfe5-2b9e-4f65-96a3-ba5fc816be51
@@ -43585,6 +43819,7 @@ blacklist:
 - vless:brookside.moltex.click:443:0b6a7fe0-206b-4071-9f96-cd397d1ec01a
 - vless:bropas.netbazshop.ir:8080:a6c4de33-b99f-4ea0-8762-67eedd3917cc
 - vless:brru.catneuro.su:443:75a8cc15-fa52-4067-949f-42a89859b54f
+- vless:brzz.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:bt.wufpel.ir:443:c3f7925d-bd87-4bab-9f99-39c8f1927d63
 - vless:bt.wufpel.ir:443:cf3b9920-2314-4571-b77e-6d142f78878c
 - vless:bt.wufpel.ir:8443:c3f7925d-bd87-4bab-9f99-39c8f1927d63
@@ -43668,6 +43903,7 @@ blacklist:
 - vless:cb6.connectbaash.info:4406:0fc95877-cdc3-458f-8b00-d554c99ecbfb
 - vless:cb8b18x.es15.h1clayd.shop:443:63aa95e5-3b36-4e53-a86f-7df59652e994
 - vless:cb8e2747011271bb.tunvi.w-ert.org:40287:d3c75543-ea38-4886-9a11-7721b453be3a
+- vless:cbc76343297e2be3.4c6.ir:8151:f407b094-6763-4401-ad01-84d930ec0946
 - vless:cc.818567.xyz:2053:0458f752-92b9-4862-abb0-d274a539b791
 - vless:cc.88-02.kdns.fr:443:33275620-4a54-4c21-b7e2-4297f07ee92d
 - vless:ccc.010304.xyz:443:d342d11e-d224-4463-b982-532309285094
@@ -43748,6 +43984,7 @@ blacklist:
 - vless:cdn.oldertown.ru:443:29777784-b5ad-4e2a-be7b-335f033ab97c
 - vless:cdn.plumstatic.com:443:c9c0a897-3a9a-461d-9185-50654ed88180
 - vless:cdn.shop.mygharehshop.ir:41230:e7e0da99-901a-4b1e-9f5c-17d5d0923edd
+- vless:cdn.shop.mygharehshop.ir:6110:94aee461-1980-42c2-bfa9-c54147380ca9
 - vless:cdn.snyalby.ru:17014:25567295-9b9b-4aed-aa0b-ce9c562c74ef
 - vless:cdn.speedur.org:443:054f4679-2dfe-4718-af5c-bcaf267f9eee
 - vless:cdn.tzpro.xyz:80:f2083aa4-f27d-43da-81cf-8bab31730400
@@ -44026,9 +44263,11 @@ blacklist:
 - vless:chuixuevl6.blowingsnowclouds.cc:443:32931daa-15d3-48e6-b5ca-fa51ea3af879
 - vless:chuixuevl9.blowingsnowclouds.cc:443:32931daa-15d3-48e6-b5ca-fa51ea3af879
 - vless:chunk.grg.digital:443:7796bb7f-cf58-4ca4-8495-f306454dd38e
+- vless:ci.cloudof1.ir:2053:2aad78e0-bb27-49cd-a116-3e5ea45f70df
 - vless:ci.cloudof1.ir:2053:67ccfdee-bdc2-43a0-bdf4-c22008a1f9d8
 - vless:ci.cloudof1.ir:2053:6a1706a3-8e0d-40cc-ace9-377428207b71
 - vless:ci.cloudof1.ir:2053:74fa9614-75e9-469c-9cce-337928c1404a
+- vless:ci.cloudof1.ir:2053:870b0f3f-fb1b-400c-98e9-49a5ea0e9188
 - vless:ci.cloudof1.ir:2053:b82718a6-15fd-4681-933f-da847f12209e
 - vless:ci.cloudof1.ir:2053:c0d557df-2b54-41bc-b12a-df05d8884d28
 - vless:ci.cloudof1.ir:2053:c3ef4673-a71e-4da1-9506-267ea7c59e8d
@@ -44293,6 +44532,8 @@ blacklist:
 - vless:dash3.movakelian.cyou:443:c3f6d6db-3485-49ab-86ec-49fc9bd4bb5a
 - vless:dashboard.wingerdt.com:11147:3a24f714-5585-4103-9291-6ae21f11c10d
 - vless:dashboard2.uferbuslub.com:443:683f302b-ab0f-4778-a85d-51b49ae669a1
+- vless:dashboard57.hotservice.icu:443:8625c9ef-c3a2-4721-84a1-196a96304e39
+- vless:dashboard57.hotservice.icu:443:c442e9d0-aff6-491d-ab85-9ed154461b81
 - vless:dashmaku.jafarghasemivip.ir:8080:07cf8708-a9a1-4910-9ef9-75635e73c98f
 - vless:dashmaku.jafarghasemivip.ir:8080:9d5e874a-6a09-4fef-9c5b-9595c2f89de3
 - vless:data.cloudvibe.ir:8443:4dc57933-5067-41fd-b318-a877ca9d6221
@@ -44394,6 +44635,7 @@ blacklist:
 - vless:de-fra-2.opentun.net:443:faf1e445-794c-4c2d-8838-ccd886c99e8b
 - vless:de-fra-2.opentun.net:8443:1b62ebfb-0329-42c5-b26c-358c9efa8a14
 - vless:de-full.privateip.net:443:291d75ef-fdb6-481f-9303-543696f7bc45
+- vless:de-lin.xavqel.ir:21113:6e0c08ba-b77c-4200-9f59-bcefecba7003
 - vless:de-new.datanode-internal.net:443:5209dc4c-3e94-4f86-9275-96e0dc89ab3e
 - vless:de-pro.mobistora.ir:443:4cebda86-2af3-4757-a83f-b31136856884
 - vless:de-pro.mobistora.ir:443:7e2364cd-1570-43b5-8f07-e6865428e511
@@ -44565,6 +44807,7 @@ blacklist:
 - vless:delicate-tree-9749.vpnetwork3567.workers.dev:443:963a4918-a630-29da-a873-093cdf8ad784
 - vless:delilah.ns.cloudflare.com:2096:3f0f36f5-f091-45c5-88c9-4bcc545b922c
 - vless:delilah.ns.cloudflare.com:443:53f0bca8-f170-4ef7-8031-c7d441189dbf
+- vless:dell.agatecore.ru:443:2e24be61-26d7-45e2-8dea-b2598ba71e59
 - vless:dem.verabridge.ir:8080:b16032ca-7abc-4dce-b76f-2bcd4824f06d
 - vless:demonvpn.shop:2053:716e8dc0-859b-4a2e-b8cb-e180b7b302d0
 - vless:demonvpn.shop:443:716e8dc0-859b-4a2e-b8cb-e180b7b302d0
@@ -44837,6 +45080,7 @@ blacklist:
 - vless:dubai-cdn-keno.keno.su:443:dc413f44-7dce-4cc4-b2c7-878ef70ce464
 - vless:dubai-cdn-reverse-prsxv.keno.su:443:a9d963bc-81a1-42b5-b62d-104af19a0f5c
 - vless:dubai.napsternetx.ir:1008:071851c4-622c-482f-be26-53fd19ec3477
+- vless:dubai.napsternetx.ir:1008:a8d41546-37ba-4be7-b466-a6b4075650ca
 - vless:dud4e.fars-remen.ir:33410:188135e4-fc53-41ab-b0be-ed2bcc87b23a
 - vless:duke.abrdns.com:8443:b11716c2-6d11-4752-b2bf-ac240b0136e4
 - vless:duoduo.caniggia.ir:8585:1bd128fb-8074-492f-ba3f-96157694e3ac
@@ -44962,6 +45206,7 @@ blacklist:
 - vless:elegram-id-conf0088@img.tworiverssoftware.com:4750:t
 - vless:elegram-id-conf0088@img.tworiverssoftware.com:4751:t
 - vless:elegram-id-conf0088@img.tworiverssoftware.com:4754:t
+- vless:elie.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:elliot.ns.cloudflare.com:443:c35050ce-01ab-45a9-91b8-54cec637d0a8
 - vless:elm220.copperkiln.top:443:ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
 - vless:emad.emadlovers.ir:8122:185eac32-1813-4111-a9e5-63105a867981
@@ -44995,6 +45240,8 @@ blacklist:
 - vless:enter.toyotacamry2026.ir:42130:768be640-4bb3-44fb-bbd8-3061af6d6e8c
 - vless:enter.toyotacamry2026.ir:42130:a27f03fd-ba36-4560-9632-199966f70996
 - vless:enter.toyotacamry2026.ir:42130:a2a9f7cd-f8d6-424e-96ad-01329a8b2ce6
+- vless:entry17.hagrid-connected.com:443:5ae2784f-faf8-2136-aadb-fce8f0a94f2a
+- vless:entry17.hagrid-connected.com:443:5ae2784f-faf8-2139-aadb-fce8f0a94f2a
 - vless:envato.com:8880:baaa882d-ac50-4bba-bd8d-5486f7d34005
 - vless:epam.com:443:8895be79-9817-4011-b81a-14a35a3d328e
 - vless:epam.com:443:af51de90-852d-4eb6-a0c3-9ecca170385e
@@ -45122,6 +45369,7 @@ blacklist:
 - vless:f776ae32.al4.hopnode.icu:443:e777327e-b885-4aba-9a4f-e0d0fc0986fb
 - vless:f8.w-2.de5.net:443:2150219e-b4fa-461e-8d78-ff1db3f05184
 - vless:f82689bf43f1bd57.web.vipercloud.ir:55616:434135c5-5ab7-4300-a73d-ee099d6f72c6
+- vless:f96eb7fd66d4.salzivo.ir:5531:05295050-c3de-46a0-a563-96314ac6f5e8
 - vless:f96eb7fd66d4.salzivo.ir:5543:dc5c454f-723e-4889-95b1-6788f37901de
 - vless:f96eb7fd66d4.salzivo.ir:5549:d1217f76-a47c-4012-9323-6b3e7b995d88
 - vless:f96eb7fd66d4.salzivo.ir:5549:d88f2b04-cc35-4012-b06c-36fa8510ee05
@@ -45137,6 +45385,7 @@ blacklist:
 - vless:fanlandiiii.zarqivo.ir:37559:10f5f723-843c-abcd-9a86-fd6da1618c33
 - vless:fans.liverpool.qzz.io:2053:2b8738de-1af5-4267-b101-c05707769ed4
 - vless:fans.liverpool.qzz.io:2083:2b8738de-1af5-4267-b101-c05707769ed4
+- vless:far-cd.napsternetx.ir:1009:35adff30-745f-465c-99f0-2c78047e7a68
 - vless:farancenew.mamadhpbot.ir:8080:732ec777-bf4a-4fee-835a-25d6a8b58563
 - vless:farangiligi.89028.0914.567.901ttit.savfasf.ir:41432:c27cc167-9c8b-4ce1-a060-a31ff6b070c9
 - vless:faranse.duravex.net:8443:2860e569-4c06-4950-af3e-3b72d892cdf2
@@ -45157,6 +45406,7 @@ blacklist:
 - vless:fast.peace.lemoex.blog:80:489ed7c4-103d-46a9-9a3e-370e0af56976
 - vless:fast.spirako.com:11443:081cd1d2-4a06-440b-b68a-1472a6aa69f1
 - vless:fast.www-fifaweb.com:443:a2082db2-7e9e-1da9-0a3f-216bdc8dbfac
+- vless:fast1.mobile-shahab.ir:2091:29fe80d6-93ea-4bf4-aa0b-ecb9711e3abc
 - vless:fast136.visi.rip:52843:c0aa0cee-e855-4bcc-9afc-46241cb17990
 - vless:fast235.slopllex.app:443:6b62c1dc-542b-4a47-9953-ec3012a60adc
 - vless:fastgoodshop.persiansubpannel.ir:2082:e17b1c07-de04-4734-a6ec-5a6ea45dc39c
@@ -45258,6 +45508,7 @@ blacklist:
 - vless:fi.alderfield.apruxdomain.xyz:8443:96c05d38-f509-4968-8970-4a11918983ec
 - vless:fi.connectv.net:443:8b70357d-b654-4a29-85de-e5fef1afefbd
 - vless:fi.dostavim.food:443:7d87e6fa-c645-49a3-a8e4-41898e7daf89
+- vless:fi.helpower.ir:52907:d4a78191-5856-4895-8a17-43847d38cb0e
 - vless:fi.krendalo.com:12443:081cd1d2-4a06-440b-b68a-1472a6aa69f1
 - vless:fi.meepo1.com:443:afc794fa-5db9-4744-a658-34674133dd62
 - vless:fi.peregrine-sub.net:443:42a64b9a-ab79-4094-8656-30366a7c2ea3
@@ -45289,6 +45540,7 @@ blacklist:
 - vless:fi3.yndx-game.com:443:cb04595a-ca2d-4414-a137-70c8d001c87a
 - vless:fi4.h1cloud.net:25749:e460e79d-5dd9-451d-8d1a-a84c8b70c9a7
 - vless:fibo.netbazshop.ir:2083:9ad62db1-0fa8-4ff8-aa5e-aabd8dbbdc3a
+- vless:fibo.netbazshop.ir:2083:c4262aa3-5fc7-474c-a312-086bfb72987b
 - vless:fieldnotes.invisiblepath.beauty:443:6b45f166-225a-4b96-8d6b-a33fcabfb54f
 - vless:fierce-data.seotoolsforyou.co.uk:80:c313c27c-97ff-45ed-ab5c-64641af5debc
 - vless:fififi.rosgosfactory.site:8443:4a935df7-d1d3-4097-8d14-7f52ecd9877c
@@ -45331,6 +45583,7 @@ blacklist:
 - vless:finishiaaa.arielortega.ir:5030:1bd128fb-8074-492f-ba3f-96157694e3ac
 - vless:finite-node.rtxconfigz.com:443:25f3beef-a4b6-40bc-aa74-17a0f89f683c
 - vless:finka2.afihideos.ru:443:6b435511-6abb-46e3-85fd-709bcc5882ee
+- vless:finland.bridge.selfsteal.com:443:14e62494-d2a3-49a0-b074-e36388932f9b
 - vless:finland.claudpath.com:8443:2141d7d6-f123-5cc3-afa5-8f3baf938099
 - vless:finland.claudpath.com:8443:3c60082a-1b2a-576b-b241-577e3913aaa6
 - vless:finland.starlink6.us:46940:331855d9-b6fb-468c-bf93-a5712d1fdfa0
@@ -45345,6 +45598,7 @@ blacklist:
 - vless:finporkzov.com:443:8361e3fc-479d-466f-9583-4971c2cf2d03
 - vless:fitindoor.net:2053:2c634977-584e-4e1f-b501-1b70c77a6743
 - vless:fitindoor.net:2053:95a608b6-bff1-4e10-bb61-0a39f221bb7d
+- vless:fj0pb6480s.carthor.ir:200:782455ac-da44-498b-b36c-1281d00ef343
 - vless:fj0pb6480s.carthor.ir:250:f0401d93-1daf-41a5-8ca0-c28513033416
 - vless:fj0pb6480s.carthor.ir:350:dd84eebe-22f2-4468-8541-7d8eae9388a1
 - vless:fk31lndm4w8uj0yp1drwltdtdko6y-cu.pages.dev:443:826f524a-cea1-4e44-9b49-3381d13b7593
@@ -45452,6 +45706,7 @@ blacklist:
 - vless:fr.connfull.org:9443:19f51967-ca91-4fab-a37b-51c424de801d
 - vless:fr.fxhunter.ir:4433:a82b1829-003d-452f-8606-e17ab28c3330
 - vless:fr.golangwikito.cfd:443:f8d52ece-fad4-478d-875d-df6eed3befa7
+- vless:fr.helpower.ir:52905:d4a78191-5856-4895-8a17-43847d38cb0e
 - vless:fr.novexone.ir:8010:e7e1e726-b30f-477a-a308-3138e62a8d21
 - vless:fr.pasmazy1.ir:2499:4e3ac448-714d-47ee-a9ca-7fb4e0271de3
 - vless:fr.pasmazy1.ir:2499:5bbfae5d-8ed3-43b3-8f3e-a8ffc67c877f
@@ -45677,6 +45932,7 @@ blacklist:
 - vless:game-survival.surverssss.pro:8443:efa9d618-443e-4d9a-9c67-c4b3d9d73995
 - vless:game.betust.net:443:fb37d713-0ed3-4146-b085-a5c879a9aafa
 - vless:game.celvixo.ir:2087:00dcc4a1-65c3-4ffa-d386-1a014e2bc19e
+- vless:game.celvixo.ir:2087:0170c14c-4225-46c2-26ae-62ae25fac6a0
 - vless:game.celvixo.ir:2087:0210d54d-80a9-404b-3720-055081a0155f
 - vless:game.celvixo.ir:2087:061e48e7-d6b9-4731-879e-bb21b95b30a9
 - vless:game.celvixo.ir:2087:0931e682-88d2-4eaf-de9e-b9b9768fd178
@@ -45690,6 +45946,7 @@ blacklist:
 - vless:game.celvixo.ir:2087:15133678-cc69-4242-aa89-e4cd10fb3ee3
 - vless:game.celvixo.ir:2087:15f0ced0-80b4-4107-b78e-176ea5915fb9
 - vless:game.celvixo.ir:2087:19cbed41-dc21-4a44-9071-b648cbb773e0
+- vless:game.celvixo.ir:2087:19d8fa1d-4821-46d1-0653-7adf04c85ab5
 - vless:game.celvixo.ir:2087:1db1bd6e-dfd5-49ce-d8ac-d120d5c72278
 - vless:game.celvixo.ir:2087:1dfbb8dd-83f1-451a-bb0a-a8a30adf6e28
 - vless:game.celvixo.ir:2087:20d26087-b3db-4c49-0452-1c521bf5854b
@@ -45729,6 +45986,7 @@ blacklist:
 - vless:game.celvixo.ir:2087:59b96061-3eeb-4427-0e74-b928ffd30a85
 - vless:game.celvixo.ir:2087:5cdb2395-14f5-4889-1520-b5297627f540
 - vless:game.celvixo.ir:2087:63668de2-ba53-4d95-94b4-0f26ca1e32c2
+- vless:game.celvixo.ir:2087:640f3c46-1267-42a7-db6d-d4ef118d613a
 - vless:game.celvixo.ir:2087:661eb5ac-474a-4231-61c8-4f354b860581
 - vless:game.celvixo.ir:2087:670d2c48-bf8d-4250-7034-4885a2588f4a
 - vless:game.celvixo.ir:2087:671e3a0a-1300-4915-578a-83fb96fb50ea
@@ -45771,6 +46029,7 @@ blacklist:
 - vless:game.celvixo.ir:2087:a4e4e2e0-05f8-4999-4c28-abfbeba4c69b
 - vless:game.celvixo.ir:2087:a56e179d-7958-4551-7a99-20f042905cd1
 - vless:game.celvixo.ir:2087:a5885f66-cfcb-49c1-17e7-44448050f31b
+- vless:game.celvixo.ir:2087:a9826d52-0477-4daf-1941-89fbbb63b50f
 - vless:game.celvixo.ir:2087:ace98f33-65d9-40c7-ff76-caa0bcaa483f
 - vless:game.celvixo.ir:2087:adba38a6-c7fe-49b6-8308-c9ed5926e7d9
 - vless:game.celvixo.ir:2087:b194ad45-d1f0-4adf-6ec6-b0810456ae63
@@ -46000,6 +46259,7 @@ blacklist:
 - vless:goold.zovip2.ir:443:c0a06843-8a72-4eca-b124-a589da434c98
 - vless:goold.zovip2.ir:443:d8dcb071-57db-4ed6-92af-bb4183a14168
 - vless:goold.zovip2.ir:443:eabd38de-8ccd-455b-8643-e714ac86f81e
+- vless:gormesabzi.jafarghasemiturkk.ir:8080:30015d0e-c436-427f-81a7-cf00eb383586
 - vless:got2.matinnetworkz.com:8093:c3e9408a-31a2-49f4-b817-1376d63be8a2
 - vless:gozarfreebot.niniweblog.org:8443:5a469b32-5bd1-465c-b481-4cba9e2436ef
 - vless:gpt.prem-ai.shop:443:c19ecc7f-8312-4d9d-90c9-1a997d82d3c5
@@ -46034,6 +46294,7 @@ blacklist:
 - vless:gr1.originmesh.online:443:35da102e-536b-4103-9632-58c7c4c6303b
 - vless:gr1.vpnjantit.com:8443:a688bbe2-e455-11f1-a2d1-0f56c102b673
 - vless:gr148.bamajobin.ir:2053:70f28a55-1e6c-4082-aef4-2dc2cfa78fca
+- vless:gr2.devmixa.ir:18139:b9ec45d9-0e0e-41e7-9807-937eebe982fd
 - vless:gr2.me-service.ir:5830:1f67a958-e65c-4837-8cc9-50f46985cc60
 - vless:gr3ui.plasdomain.ir:443:943b1d92-eae3-4cf2-b609-1e256d6d2ead
 - vless:gr4.levikogjgfdd.ir:3031:1b73f053-2709-4698-bbec-cb20e8a5f288
@@ -46270,14 +46531,17 @@ blacklist:
 - vless:hl.xueshan168.cc:443:9b7dc1a8-1977-4174-a82d-39ce4081b8eb
 - vless:hl.xueshanlink.ca:443:e3839a91-5fce-4148-a194-7a742c555c5e
 - vless:hland.kshsheu.hland.ejhej.95g.ir:27283:bdf276d5-424b-4690-89a9-29fb93e033b9
+- vless:hlvv.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:hntk1dl9.fekr-nakonam.ir:8443:69530f2b-9241-0001-98b1-9b6a6e99836d
 - vless:hoert1rert.localip.ir:2087:a5db5ab5-8d28-49c0-ad55-0ad4724e4c0d
 - vless:hoert1rert.localip.ir:2087:a5db5ab5-8d28-49c0-ad55-0ad4724e5c0d
 - vless:hofg66gh.global.ssl.fastly.net:443:b8f53809-479c-4b69-a245-37be13a317cd
 - vless:holand.nexavps.ir:443:2470c1c2-c301-4605-bcc9-b1035b290610
+- vless:holand.nexavps.ir:443:47c5636b-1819-4517-9814-484b7a01352d
 - vless:holand.nexavps.ir:443:9c654da5-6cbf-4bbb-ae53-2a17b3452570
 - vless:holand.nexavps.ir:443:d4101f46-df60-4bcf-9e19-112639033fca
 - vless:holandpanel.parsclad.ir:8080:a1673e77-6401-493d-a94b-32265f1c2bd5
+- vless:holhol.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:hollandlanzerotte.xyz:443:50a87e21-f0e2-4b53-a787-91adfe748f63
 - vless:hollowcon-6ogo.onrender.com:443:cccdb266-e17a-4411-9017-6935bd2a5fbf
 - vless:hollowcon-c5lo.onrender.com:443:f93cffab-a048-4d60-85d7-e9dbfe0e2df8
@@ -46313,6 +46577,7 @@ blacklist:
 - vless:hostelers-vocatives.freevideochats.org:443:5ea00b3d-3281-4278-8119-42ac19c37756
 - vless:hostelers-vocatives.freevideochats.org:443:69b27752-88f5-4e9c-ba95-6ecd722ca96d
 - vless:hostelers-vocatives.freevideochats.org:443:77081ba2-ddd4-44af-98f6-69ea4c73a544
+- vless:hostelers-vocatives.freevideochats.org:443:79044830-103f-4cfd-8520-b45a96ef488a
 - vless:hostelers-vocatives.freevideochats.org:443:823b3158-842a-4b69-b938-7320396b04b1
 - vless:hostelers-vocatives.freevideochats.org:443:aede9283-6e2e-44b2-9aea-565434aab6d0
 - vless:hostelers-vocatives.freevideochats.org:443:b6518e4f-06ed-427e-a0b6-07fef349f625
@@ -46350,6 +46615,7 @@ blacklist:
 - vless:hys41.wba-pn.ru:443:8e8e4592-6088-4d00-b061-ef5456d0eb9c
 - vless:hyst.purplrose.ir:8443:5e042049-f74d-4ccc-a3ac-db27bca2ce99
 - vless:hyz.napsternetx.ir:1017:071851c4-622c-482f-be26-53fd19ec3477
+- vless:hyz.napsternetx.ir:1017:a8d41546-37ba-4be7-b466-a6b4075650ca
 - vless:hz.extraservices.ir:25837:bf6feeab-e24d-444a-80c8-418aceabbe9f
 - vless:hz2.extraservices.ir:25042:3a3faa0a-d4fd-4f8e-9f63-64c5d5f40d87
 - vless:hzkjm.klyck.online:443:de32225b-374c-4a6a-830e-7c4e367fcfb5
@@ -46394,8 +46660,12 @@ blacklist:
 - vless:img.tworiverssoftware.com:2086:tele--gram-id-conf0088
 - vless:img.tworiverssoftware.com:3321:telegram-id-conf0088
 - vless:img.tworiverssoftware.com:3324:telegram-id-conf0088
+- vless:img.tworiverssoftware.com:4750:t@elegram-id-conf0088
 - vless:img.tworiverssoftware.com:4750:telegram-id-conf0088
+- vless:img.tworiverssoftware.com:4751:t@elegram-id-conf0088
 - vless:img.tworiverssoftware.com:4751:telegram-id-conf0088
+- vless:img.tworiverssoftware.com:4753:t@elegram-id-conf0088
+- vless:img.tworiverssoftware.com:4754:t@elegram-id-conf0088
 - vless:img.tworiverssoftware.com:4754:telegram-id-conf0088
 - vless:img.tworiverssoftware.com:8443:telegram-id-conf0088
 - vless:img.yust.eu.org:443:4c1b83e4-5ade-46a8-966d-1eeb7a8dcc65
@@ -46476,6 +46746,7 @@ blacklist:
 - vless:ipfaast1.kingmna.com:443:c3a8fe3a-5203-44dd-b301-28815e71dcf6
 - vless:ipfaast2.kingmna.com:443:3921ead0-84a9-4ea6-8e1c-e15510bd67e5
 - vless:ipfaast2.kingmna.com:443:c3a8fe3a-5203-44dd-b301-28815e71dcf6
+- vless:ipfaast3.kingmna.com:443:3921ead0-84a9-4ea6-8e1c-e15510bd67e5
 - vless:ipfaast3.kingmna.com:443:c3a8fe3a-5203-44dd-b301-28815e71dcf6
 - vless:ipfaast5.kingmna.com:443:3921ead0-84a9-4ea6-8e1c-e15510bd67e5
 - vless:ipfast.kingmna.com:443:0017cf2d-5aab-4ac2-9442-ba75d74eb0f2
@@ -46583,6 +46854,7 @@ blacklist:
 - vless:ir1.katooniha.my.id:2083:95f6b172-789f-4ea5-be94-7e7d13f0b037
 - vless:ir1.mobileemdad.top:443:99a7651f-3c4c-42fd-9492-ee6c9b2fab09
 - vless:ir1.mobileemdad.top:443:d4620566-8c68-477c-a97a-887fdf2502e1
+- vless:ir10.mobileemdad.top:443:802dcc27-564f-427e-834c-991bbd160b0c
 - vless:ir2.cryptojakiro.com:443:8a1a991a-f206-447a-adaf-37a57c133418
 - vless:ir2.durwinvip61.ir:35842:f6857670-e002-4027-b2e5-629e87d16dbe
 - vless:ir2.irankatooni.ir:2095:2e758f28-7bfe-4719-ab09-45002c84084f
@@ -46659,18 +46931,22 @@ blacklist:
 - vless:irimobvn.g44mozgh.ir:2019:ae6033bf-dc42-48fc-8913-ed011a5fb78b
 - vless:irimobvn.g44mozgh.ir:2088:ae6033bf-dc42-48fc-8913-ed011a5fb78b
 - vless:irimobvn.g44mozgh.ir:2089:ae6033bf-dc42-48fc-8913-ed011a5fb78b
+- vless:irita.netbazshop.ir:2083:c4262aa3-5fc7-474c-a312-086bfb72987b
 - vless:irl.milkabebar.ir:46122:c95e2504-749f-43e2-a4e6-58d9bed2b1ba
 - vless:irlanm.g44mozgh.ir:2016:60ec0bb0-6ec1-4062-9246-66a6f8270c7e
 - vless:irnamh.g44mozgh.ir:2035:65c91ab7-a503-4b73-9f8e-e1c0b6377dc2
+- vless:irnther.netbazshop.ir:2083:c4262aa3-5fc7-474c-a312-086bfb72987b
 - vless:iroo7.netbazshop.ir:2083:c37c337b-e675-4c8c-a24d-a627ba65d37e
 - vless:irraspi.darklink.ir:2063:f5c799a0-46d0-4c2f-8e1e-acccb1a87019
 - vless:irressmi.cdn44azadhi.ir:2073:ae6033bf-dc42-48fc-8913-ed011a5fb78b
+- vless:irsil111.wannexo.ir:11123:8383ab47-7751-4da4-8575-ce3fb1a6d794
 - vless:irt.oremote.org:16103:a7e4e5db-c120-4953-9926-c9e5ed7729b0
 - vless:irus.mobileemdad.top:443:486c73fe-7471-4f7f-a5f0-54e2c3f24b4b
 - vless:irus.mobileemdad.top:443:9cacc4fa-e4e5-4b5c-b18b-06f2a1bf106a
 - vless:irus.mobileemdad.top:443:d4620566-8c68-477c-a97a-887fdf2502e1
 - vless:irusahfz.pudnox.ir:17229:320b4aaa-5c2d-4222-885f-c6603af5351e
 - vless:irusahfz.pudnox.ir:17229:d131b694-e9ce-4de5-b4eb-ecd24d5eac54
+- vless:isiai-1-1-----1------1----1-1--2-3-2------2------2.kafsh-topakin.ir:443:1df60b27-cf63-4f5b-b948-c48889dfb7e8
 - vless:istan.zavqeron.ir:8444:d2edc028-3452-46b5-8098-c22690cd4549
 - vless:it-one.quiet-rogue.site:443:71cada65-d23e-418c-88e4-a06188d14689
 - vless:it.fifapes.monster:29148:eab915bc-d2df-73d1-47d0-6eb240497055
@@ -46865,6 +47141,7 @@ blacklist:
 - vless:kimiadollarkimia-production.up.railway.app:443:416b7c4e-bc33-4a4c-a1e1-e0ab5b2f5f4c
 - vless:kingcheng.cc.cd:443:5ff6362e-5235-49c5-879d-5dba57dc7910
 - vless:kinonl.torg.task-hit.ru:443:621bcb9e-7df5-427b-a9d4-6e87223c8bca
+- vless:kioz.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:kipl.ratzofinder.ir:2082:890c12b5-c3dd-48d4-accc-0dce2db1b637
 - vless:kir2katoziyan.crackerbinam.org:54659:bd293adb-dff9-4160-bd4b-7b212cd59b1c
 - vless:kir2kos.captain-na.com:31701:c719556f-f509-41c2-927f-bb92dbdffac6
@@ -46884,6 +47161,7 @@ blacklist:
 - vless:ko.xorfuno.ir:2096:07c6f5e3-2898-4971-a9e7-23ce990efd44
 - vless:kobe.ns.cloudflare.com:443:e819cfb1-3c30-48b0-957d-e479bace661b
 - vless:koe.montago-shop.ir:80:054f4679-2dfe-4718-af5c-bcaf267f9eee
+- vless:koe.montago-shop.ir:80:277636ff-3b5a-4619-be81-6ac8b8fa9753
 - vless:koe.montago-shop.ir:80:4b371c5c-60c3-40cb-b7d0-b9701932ca8c
 - vless:koe.montago-shop.ir:80:802dcc27-564f-427e-834c-991bbd160b0c
 - vless:koe.montago-shop.ir:80:a63c268c-f4e8-4811-bc22-d7b0bd30083d
@@ -47209,6 +47487,7 @@ blacklist:
 - vless:lingering-boat-0b47.vpnetwork3567.workers.dev:443:c910e5f2-a662-7cfb-b5a6-5d39db212cba
 - vless:link.mrpgd.ir:6008:e19f406e-0f0f-4abd-9861-a3d2d213b650
 - vless:linouitehgt-production.up.railway.app:443:93022043-e4e1-4deb-a4bc-040cc7bb204d
+- vless:lioz.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:lists.soloramtin.cyou:443:67eb6b17-7797-4ded-bf52-423c4c5f6cbd
 - vless:lit.litiran.ir:2083:a397c3b2-315f-449c-9bfe-b207f529db7f
 - vless:lit3.litiran.ir:2053:f1632cd2-3dd7-41c3-9755-6fea5f85a8db
@@ -47243,12 +47522,17 @@ blacklist:
 - vless:log.bpminecraft.com:8880:df26029b-bffe-4ce2-9246-25b52ed2b1c7
 - vless:log.bpminecraft.com:8880:ed189537-41de-4abe-9f8b-bb75d457722d
 - vless:login-5.zanarod.pro:443:c72b9dcb-019f-4f5f-a5ec-ec449e271ef5
+- vless:login.arakphone.ir:1255:074c8736-7411-4f39-9fec-8af3f52e7b4e
 - vless:login.arakphone.ir:1255:1e960cb6-2573-47ae-ab82-b2e3d4b3e9a6
 - vless:login.arakphone.ir:1255:28662923-5113-45bb-88f3-a8fb2cbcb277
+- vless:login.arakphone.ir:1255:2e573239-9b3e-42ce-bdea-56d35cfbd86b
 - vless:login.arakphone.ir:1255:589cd0c8-9a44-4f86-ad0b-2c0da799fbb8
 - vless:login.arakphone.ir:1255:ac2e6a3c-4a41-4f26-9926-ed88929f6a98
+- vless:login.arakphone.ir:1255:bc0965a7-f3a2-41e7-a93e-6e8de5853d0c
+- vless:login.arakphone.ir:13323:074c8736-7411-4f39-9fec-8af3f52e7b4e
 - vless:login.arakphone.ir:13323:1e960cb6-2573-47ae-ab82-b2e3d4b3e9a6
 - vless:login.arakphone.ir:13323:255dbc5b-339c-4b8c-aa59-ffb65af344bd
+- vless:login.arakphone.ir:13323:2e573239-9b3e-42ce-bdea-56d35cfbd86b
 - vless:login.arakphone.ir:13323:34db2153-fbe9-441a-b3f1-31651902bc3e
 - vless:login.arakphone.ir:13323:4fff8013-939c-479f-9750-af23fb03d6f2
 - vless:login.arakphone.ir:13323:51daeb39-bbe3-47e0-98c9-0c2f9d45f9cb
@@ -47332,6 +47616,7 @@ blacklist:
 - vless:login.arakphone.ir:8591:35d200f6-7efa-47de-9b15-6d1ce422a295
 - vless:login.arakphone.ir:8591:e21e94ae-0c69-4d0f-af35-d6735d450082
 - vless:login.arakphone.ir:9420:1e960cb6-2573-47ae-ab82-b2e3d4b3e9a6
+- vless:login.arakphone.ir:9420:2e573239-9b3e-42ce-bdea-56d35cfbd86b
 - vless:login.arakphone.ir:9420:3c15925b-9ff2-47f5-ab35-657510572881
 - vless:login.arakphone.ir:9420:4fff8013-939c-479f-9750-af23fb03d6f2
 - vless:login.arakphone.ir:9420:848511c0-2ece-4593-a62a-c60698a05c23
@@ -47340,6 +47625,7 @@ blacklist:
 - vless:login.arakphone.ir:9742:16202ed0-c1e1-4663-84d2-901963e3f96d
 - vless:login.arakphone.ir:9742:255dbc5b-339c-4b8c-aa59-ffb65af344bd
 - vless:login.arakphone.ir:9742:28662923-5113-45bb-88f3-a8fb2cbcb277
+- vless:login.arakphone.ir:9742:2e573239-9b3e-42ce-bdea-56d35cfbd86b
 - vless:login.arakphone.ir:9742:4fff8013-939c-479f-9750-af23fb03d6f2
 - vless:login.arakphone.ir:9742:51daeb39-bbe3-47e0-98c9-0c2f9d45f9cb
 - vless:login.arakphone.ir:9742:589cd0c8-9a44-4f86-ad0b-2c0da799fbb8
@@ -47349,6 +47635,8 @@ blacklist:
 - vless:login.arakphone.ir:9742:858cb260-c4ba-4c61-b855-72db4a6e590e
 - vless:login.arakphone.ir:9742:9229f226-d519-4f84-90c4-39148f455d28
 - vless:login.arakphone.ir:9742:9a3fd9aa-f257-4531-85be-54369aa10f41
+- vless:login.arakphone.ir:9742:b3afce16-2382-4372-bfee-1256355a6404
+- vless:login.arakphone.ir:9742:bc0965a7-f3a2-41e7-a93e-6e8de5853d0c
 - vless:login.arakphone.ir:9742:cacd1dcc-d209-458e-b548-73c8d26387b8
 - vless:login.arakphone.ir:9742:f0183299-4f0f-4c21-958b-90bff30cbf42
 - vless:logout.spacecdn.ir:1926:1ebd4206-653e-426a-8588-7f4f09a67810
@@ -47379,6 +47667,7 @@ blacklist:
 - vless:lt-tcp.h1.vpnprime.ru:443:9c462694-93fe-4b43-a3a1-bc458d65de82
 - vless:lt.3apes.pro:443:13908eee-ea78-4363-adab-6cca98ecfce3
 - vless:lt.glassgrove.cloud:443:bb91dcce-035d-4759-b2d5-bd5bd63a283c
+- vless:lt.google-service765.com:443:7eea7347-c6dc-41e0-bf10-8dd0f750984e
 - vless:lt.happy-cozy.com:443:aeb891b8-defc-4148-5355-b078eefc9a58
 - vless:lt.krevetkabs111.net:14443:010be6fa-ab5f-404a-9edf-ab2db1f09f0c
 - vless:lt.memepn.com:443:f69e272f-e0e5-4e9d-b180-5be63930cde9
@@ -47462,10 +47751,13 @@ blacklist:
 - vless:mail.speedmizban.net:1517:0e8711ca-1a9f-41d7-9b75-12dc5f69e150
 - vless:mail.stargazing.wiki:443:106a7dd1-8701-4016-82fb-eb75226390ff
 - vless:mail1.besttotaldns.com:443:da14e323-6af7-406f-a5c2-1eb7975ada8b
+- vless:mail12.hotservice.icu:443:8625c9ef-c3a2-4721-84a1-196a96304e39
+- vless:mail12.hotservice.icu:443:c442e9d0-aff6-491d-ab85-9ed154461b81
 - vless:mail2.besttotaldns.com:443:08c97940-7646-494c-82f5-7bc19b973281
 - vless:mail3.besttotaldns.com:443:18fe142e-1522-47ae-af55-bd8daf627320
 - vless:mail3.besttotaldns.com:443:18fe142e-1522-47ae-af55-bd8daf6273df
 - vless:mail3.besttotaldns.com:443:57fe142e-1522-47ae-af55-bd8daf6273df
+- vless:mail51.hotservice.icu:443:8625c9ef-c3a2-4721-84a1-196a96304e39
 - vless:main.ig-panel.ir:1014:52e64518-e459-4826-9f31-566a991a2962
 - vless:main.ig-panel.ir:1015:52e64518-e459-4826-9f31-566a991a2962
 - vless:main.ig-panel.ir:1016:52e64518-e459-4826-9f31-566a991a2962
@@ -47559,6 +47851,7 @@ blacklist:
 - vless:mein-1.octavia.dpdns.org:6000:e1acad9b-e14e-4995-b2d6-5721823cb0a7
 - vless:mein-1.octavia.dpdns.org:6600:e1acad9b-e14e-4995-b2d6-5721823cb0a7
 - vless:mekfk.spider1999.kdns.fr:443:8ba8e5f9-ff30-4e0e-aa4d-5e48d99a559c
+- vless:meli.ertebatgoostar.ir:80:e70a7a89-e13d-44cb-be72-2284339c1188
 - vless:meli_tul.mygoldiran.com:8880:b7a28df9-fcfe-4667-89e5-980d4fe90ed0
 - vless:melo-mtn.outline-vpn.cloud:443:a3e76574-9458-4783-905b-970cf0ccdcd1
 - vless:melodybuy.shop:47470:b1db6b35-f446-4c7f-bd7b-335147c7d7de
@@ -47591,6 +47884,7 @@ blacklist:
 - vless:mhzedir.qzz.io:2059:8373f47d-5059-4ef5-90a6-aaff48572dd7
 - vless:mhzedir.qzz.io:2059:aada3b83-8862-484e-8ac4-31343acba3e1
 - vless:mi5678uyg-production.up.railway.app:443:97248448-f9c6-4a55-8dd4-3f87fc4f2022
+- vless:miall.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:midjourney.com:443:5988b269-9ed5-4061-97b0-9123a9062876
 - vless:milan.adaspoloandco.com:8443:69ac162b-1643-4acb-9f49-09d8b0fad609
 - vless:mild-wolf.nyc.boxd.sh:443:c8cd6460-ca0d-4d73-875b-abf6e7cf436e
@@ -47655,6 +47949,7 @@ blacklist:
 - vless:mo.xorfuno.ir:2083:ad34b325-9796-4b0b-a32e-bec50534b9b5
 - vless:mo01.dw.sh-cloudflare.sbs:11107:792ba6a8-b887-42bd-9480-4eb19b0a9b2b
 - vless:mobile.samesung.tr:8080:921515e7-ea51-4aa5-a33f-77044e254281
+- vless:modx-au.bachidze.com:443:3a308c69-233d-4f01-95cb-e9a3e394ee5f
 - vless:modx-au.bachidze.com:443:3bb97d46-789b-4229-88f6-9beb222a4137
 - vless:moer67gv-production.up.railway.app:443:9d0bc215-a201-43af-a2bc-7a9db1899294
 - vless:mohamed.vudfaro.ir:5116:9db58020-be36-4ce5-bd60-90773af5b679
@@ -47938,6 +48233,7 @@ blacklist:
 - vless:new-t11.vurneq.ir:443:7c1523db-2686-4103-995e-3ccc88061fe4
 - vless:new-t11.vurneq.ir:443:ae8976cc-f26d-45a6-8602-7a5de5808e32
 - vless:new-t11.vurneq.ir:443:fbdfc018-466d-4f29-a164-f80920774eee
+- vless:new.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:new1cn.bober.ac:443:b4c190fb-e77e-4aff-8545-6067ba70e54d
 - vless:newerson.online:443:b9abca13-8d45-43db-b0a2-4d26f85380c3
 - vless:news.cityguide.site:443:36c7a91d-d589-4c26-ac59-a4999d700eb2
@@ -48002,6 +48298,7 @@ blacklist:
 - vless:nl-full.privateip.net:443:3d66d33d-7c42-45a4-8eb6-21a554b87dcb
 - vless:nl-gemini.maxleshax.icu:443:2303184d-2b88-4244-905c-630182502084
 - vless:nl-globalcdn.msemse.ru:443:06285b43-b428-4512-9e49-715154406d4a
+- vless:nl-lin.xavqel.ir:20002:6e0c08ba-b77c-4200-9f59-bcefecba7003
 - vless:nl-modx-prime.storagedirectguide.com:443:5254c281-3bc1-40ee-ba89-1aaf8c251402
 - vless:nl-n7.kzn-vpn.ru:1443:046c2964-b823-4ee7-9ea5-c191e39b822a
 - vless:nl-next.mediastvor.cc:443:0d992386-68a6-42e3-a633-d2cfd3b48a4c
@@ -48042,6 +48339,7 @@ blacklist:
 - vless:nl.velqarion.ir:25149:3376ef38-588c-4953-8157-a800a3de3b94
 - vless:nl.vip.brelux.ir:30864:3ddf94f7-fe15-4285-84f8-6bface32bd2d
 - vless:nl.vip.brelux.ir:30864:b087c058-71dc-4645-86ef-1fee5cd9c524
+- vless:nl.wavostudio.com:443:d426873c-fe90-455b-ac01-b60ab08d6648
 - vless:nl.xelino.ir:2016:c07145bf-49c7-4378-a771-956f264856f0
 - vless:nl004.launch.tel:443:3f044365-9592-4301-8291-f2d93fcc2570
 - vless:nl02.iddns.ir:587:0199dc5b-98e2-4478-9743-23e1c1f6a6a4
@@ -48244,6 +48542,7 @@ blacklist:
 - vless:nvme.fun:8443:181e704d-83a5-468a-e0b6-3835778cfcaa
 - vless:nvpgdjpa79c.country-26.de-nfast.com:443:de7ae54c-163f-45e4-927c-2108acd4b5d7
 - vless:nx.shadowcrow.ir:2093:00d598f7-7273-4f8a-8ebb-c2715d3996c0
+- vless:nx.shadowcrow.ir:2093:b0be9e0e-6222-4fc1-9f45-bd8ab7b5d8ce
 - vless:nyan.nyanners.ir:443:c1e84bf2-9052-4135-9edf-29b52a6dfdf3
 - vless:o.server3peekconfig.workers.dev:443:78abbe41-95dd-4f6f-a500-1450913fb933
 - vless:o0.xxd-6.ccwu.cc:443:7f7170aa-567b-49d6-af23-9b9eec82a0bb
@@ -48393,6 +48692,7 @@ blacklist:
 - vless:p11real3.greewebservices.ir:1040:dfe6f2d9-5061-42c5-ba5b-ab21df2417c6
 - vless:p11real3.greewebservices.ir:2202:f234330e-f9df-46e3-8f60-b2af5173c147
 - vless:p1real1.greewebservices.ir:1230:08e75d41-4638-4cb1-80a1-d0d55083de36
+- vless:p1real1.greewebservices.ir:1230:2787fd1b-9ca6-4f42-ad3a-5f67f8969428
 - vless:p1real1.greewebservices.ir:1230:3b05596f-739b-4c1f-a35f-8e13b4716aa2
 - vless:p1real1.greewebservices.ir:1230:ade238d6-637e-4f6c-b1fc-268579b262f5
 - vless:p1real1.greewebservices.ir:1230:b0511969-f769-460b-963b-70c6b84b6967
@@ -48403,6 +48703,7 @@ blacklist:
 - vless:p1real2.greewebservices.ir:1240:e83af0e0-2691-4e18-b7bb-7de96a90cdd1
 - vless:p1real2.greewebservices.ir:1240:f234330e-f9df-46e3-8f60-b2af5173c147
 - vless:p1real3.greewebservices.ir:1250:1ca12389-0d86-4197-a79a-49d24539ce05
+- vless:p1real3.greewebservices.ir:1250:2787fd1b-9ca6-4f42-ad3a-5f67f8969428
 - vless:p1real3.greewebservices.ir:1250:4e03b02b-799e-49b8-986f-293e1dff029b
 - vless:p1real3.greewebservices.ir:1250:ade238d6-637e-4f6c-b1fc-268579b262f5
 - vless:p1real3.greewebservices.ir:1250:b0511969-f769-460b-963b-70c6b84b6967
@@ -48533,6 +48834,7 @@ blacklist:
 - vless:panel.jorvexo.ir:1152:6aae7880-ea7b-4265-ac0c-ec57d62712c8
 - vless:panel.jorvexo.ir:1152:83c8ff7b-7be9-4235-aaff-ea03630af89f
 - vless:panel.jorvexo.ir:1152:ae683a67-601f-47bb-b6a2-4ad8b27442c4
+- vless:panel.jorvexo.ir:1152:c81b7143-47fd-463b-9ce3-1ebf15d9ee12
 - vless:panel.jorvexo.ir:1152:ff1b9df0-e5c4-46c4-b2ba-4adcee9cc476
 - vless:panel.trapxan.ir:2053:be66e811-f281-4adb-93f3-faec7b8d88a3
 - vless:panel.trapxan.ir:2083:be66e811-f281-4adb-93f3-faec7b8d88a3
@@ -48579,6 +48881,8 @@ blacklist:
 - vless:passer02.ultranumber.top:19381:5ec8aebb-acd2-4b4b-958b-85a5d360e606
 - vless:passer03.ultranumber.top:21257:43ea87c7-ceb0-4c2a-9fb8-74a522127ece
 - vless:passer04.ultranumber.top:46875:65cb5591-6be5-461d-afe7-369866a2cbb6
+- vless:passgerdir03.passershopir9803.top:443:636ffdc5-8ec8-4901-b63c-6c1d2c3db959
+- vless:passgerdirtls04.passershopir9803.top:443:636ffdc5-8ec8-4901-b63c-6c1d2c3db959
 - vless:passgertuntls04.passershopir9803.top:443:a049f3d8-e46c-48ce-9dfc-f90aeb2b60a0
 - vless:patrick.zqpm.ir:36532:60b58845-3f7c-4c5d-ae87-10b4b14e61f4
 - vless:patrick.zqpm.ir:36532:9d6e77a8-caf1-4d92-9f35-00ab9bf470de
@@ -48689,6 +48993,7 @@ blacklist:
 - vless:pl.tiptop-1.top:8443:dbb91d75-3581-4117-9e4a-25cd3cc988a0
 - vless:pl.tiptop-1.top:8443:ea1fb226-a033-4999-9f86-49ec57629c0d
 - vless:pl.voskvpn.ru:20115:541b03bd-360c-4b0b-84be-0f49aa25ed4c
+- vless:pl.voskvpn.ru:443:946697cf-a179-40f3-aece-dacfbdb547ec
 - vless:pl.voskvpn.ru:8443:f3389c36-2a43-48d6-9231-63ae4a57c121
 - vless:pl.webasterix.com:443:732ca4a6-a438-4bc0-a0b1-d03f31a4629d
 - vless:pl001.yandexdisc.xyz:443:6f635af1-b314-4390-8d78-a4ab08311641
@@ -48768,6 +49073,7 @@ blacklist:
 - vless:player.study.golangwikito.cfd:8443:f8d52ece-fad4-478d-875d-df6eed3befa7
 - vless:playgames.vpsmvp.ru:8443:328e0f4d-3068-4a08-9275-1b5007a415f9
 - vless:plcdn-a2.msemse.ru:443:06285b43-b428-4512-9e49-715154406d4a
+- vless:plk.milas.click:443:bd433ebf-41a3-44e1-98d7-4d5006b93def
 - vless:plnext-01.avroraservice.online:8443:1ade7da3-edbe-4e1d-acd3-9738379a0dac
 - vless:plov.plus-hit.ru:443:9f9c913b-0b78-4d14-a4db-560794cbc90f
 - vless:plt.starferi.ir:8460:1205caca-020f-4b79-a002-e344cc81fb2c
@@ -48861,6 +49167,7 @@ blacklist:
 - vless:prime.jarbook.net:443:95d0e214-eab0-4701-93ed-fea4f1b56062
 - vless:primerecovery.comparecarprices.org:443:c5312595-04b9-4e6a-b268-29958c05903f
 - vless:prisonvpnc-production-c775.up.railway.app:443:9ae6d912-26fc-412b-9375-62ff5de8a68d
+- vless:prisw.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:privasi.turah.my.id:443:0fbf4f81-2598-4b6a-a623-0ead4cb9efa8
 - vless:private.netraidly.ru:40443:5e3f974b-06fc-4555-907a-6681391b7c17
 - vless:pro.riziro.ir:50272:ad926312-b7ea-41f6-ace4-d01038088653
@@ -48885,6 +49192,7 @@ blacklist:
 - vless:psf-2.weedly.top:80:33016f3d-8509-493c-bd8b-d26447d48135
 - vless:psf-3.weedly.top:80:b0fae3b7-02de-4002-b8ca-b7159fe33841
 - vless:pssdwynorv.newwl.pro:443:7955bf18-35c4-412d-aabd-c0b36c793063
+- vless:pst.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:psychology.nabatibooks.ir:50054:09246002-5901-4c0d-86bf-ec8573c4f9cc
 - vless:pub-07h33f.mydevelopertool.xyz:8000:74f5426b-19d9-4567-a7ff-865aa4c87cca
 - vless:pub.plumstatic.com:443:c9c0a897-3a9a-461d-9185-50654ed88180
@@ -49010,6 +49318,7 @@ blacklist:
 - vless:ragnarok-vpn.ru:8443:b7df9363-087b-48f7-a4ca-6e988ebf7f35
 - vless:raha.ertebatgoostar.ir:80:8c49bed5-dbb2-4c0d-a2f1-2577b12c6c66
 - vless:raha.ertebatgoostar.ir:80:e16db556-7bb2-435b-a75f-d928bd334bb4
+- vless:rail-data.top:443:5874ceeb-5b7c-417a-a233-9873b98866b4
 - vless:rainwater.elvano.website:443:0b6a7fe0-206b-4071-9f96-cd397d1ec01a
 - vless:ramtin.avairan.online:8080:4a7728fb-6e86-4a1d-8380-6e64c9bff6f0
 - vless:randomquaint.net:2053:95a608b6-bff1-4e10-bb61-0a39f221bb7d
@@ -49087,6 +49396,7 @@ blacklist:
 - vless:render.com:443:2470c1c2-c301-4605-bcc9-b1035b290610
 - vless:render.com:443:253d0ec6-6a98-4aaf-a22b-94ca72ef4d87
 - vless:render.com:443:28657a11-e739-4b16-abd5-1130387ee794
+- vless:render.com:443:47c5636b-1819-4517-9814-484b7a01352d
 - vless:render.com:443:56b91517-eecb-4e9f-b064-4474ebaef8c8
 - vless:render.com:443:90fcec9d-3497-4023-8071-b18139df348a
 - vless:render.com:443:95b09be3-503f-4829-af4a-7e6d5a78f0e7
@@ -49171,6 +49481,8 @@ blacklist:
 - vless:rosdevlanding.site:443:252d0866-314c-41f9-8d3c-c5382b6b94e2
 - vless:rose5.lhpuniversity.online:54338:44289654-8618-403b-a573-a79a849100ce
 - vless:rout-gemini-2.netvpslink.ru:443:83dbea21-0fcb-4946-9373-236f6ed511ce
+- vless:routeatlas-net.top:443:184b7402-a936-4122-b915-17b1384bf759
+- vless:routeatlas-net.top:443:5874ceeb-5b7c-417a-a233-9873b98866b4
 - vless:routerfreight.obshock.net:443:6bf8036c-585f-4038-893c-23ffde11d8ee
 - vless:rowan.gaznw.my:443:5788c099-b46c-470b-b984-11a31a67ac64
 - vless:rowanberry.moltex.click:443:0b6a7fe0-206b-4071-9f96-cd397d1ec01a
@@ -49310,6 +49622,8 @@ blacklist:
 - vless:s0.fu-2.ccwu.cc:443:2150219e-b4fa-461e-8d78-ff1db3f05184
 - vless:s0.taiwan-3.ccwu.cc:443:0f82ba4b-3a55-468d-bb89-ec2e25e21699
 - vless:s0.taiwan-3.ccwu.cc:443:7f7170aa-567b-49d6-af23-9b9eec82a0bb
+- vless:s01-fi-1011-up-np.gamerskadeh.ir:443:058cf952-988c-443b-848e-f6308572b67d
+- vless:s01-fi-1011-up-pr.qemlira.ir:443:058cf952-988c-443b-848e-f6308572b67d
 - vless:s04-de-1011-up-np.gamerskadeh.ir:443:73693583-587c-4000-b8f2-33d20815f960
 - vless:s1-api.denmexa.ir:2789:804eafbf-e793-461e-bc2b-ac8bf9a12091
 - vless:s1-api.denmexa.ir:2789:d14392a5-8fd5-4c19-be8e-3503e3cee9cf
@@ -49349,7 +49663,11 @@ blacklist:
 - vless:s1.seamlessness.ir:8080:89176823-e8ee-436a-be21-0b2ebfdd8582
 - vless:s1.taiwan-3.ccwu.cc:443:0f82ba4b-3a55-468d-bb89-ec2e25e21699
 - vless:s10.memqexa.ir:2087:55a40173-ed78-4939-13e4-3f72016f7ad7
+- vless:s101-alyp-83-np.gamerskadeh.ir:443:058cf952-988c-443b-848e-f6308572b67d
+- vless:s101-wypo-83-pr.melqora.ir:443:058cf952-988c-443b-848e-f6308572b67d
 - vless:s112.alborzmonit.ir:53999:774bcad2-7a6f-4d98-9873-9b7b921c54c1
+- vless:s117-klpm-93-np.gamerskadeh.ir:443:058cf952-988c-443b-848e-f6308572b67d
+- vless:s117-qqyz-93-pr.torqena.ir:443:058cf952-988c-443b-848e-f6308572b67d
 - vless:s12.bsh-net.ru:443:a0fa7e19-70ec-41e0-b0cc-bcc984d4201a
 - vless:s1217.sspcccdn.xyz:443:30e52776-55ac-3cb4-8d36-e2910f07e2c3
 - vless:s1243.csgfw.top:443:30e52776-55ac-3cb4-8d36-e2910f07e2c3
@@ -49364,6 +49682,8 @@ blacklist:
 - vless:s148.okgg.top:443:30e52776-55ac-3cb4-8d36-e2910f07e2c3
 - vless:s151.gogocs.xyz:443:30e52776-55ac-3cb4-8d36-e2910f07e2c3
 - vless:s151.wagahaha.xyz:443:30e52776-55ac-3cb4-8d36-e2910f07e2c3
+- vless:s17-al-0911-up-np.gamerskadeh.ir:443:058cf952-988c-443b-848e-f6308572b67d
+- vless:s17-al-0911-up-pr.nelqora.ir:443:058cf952-988c-443b-848e-f6308572b67d
 - vless:s170.gogocs.xyz:443:30e52776-55ac-3cb4-8d36-e2910f07e2c3
 - vless:s171.wagahaha.xyz:443:30e52776-55ac-3cb4-8d36-e2910f07e2c3
 - vless:s19.jivnex.ir:2053:a9f2fd6f-517b-4646-8c4b-a161f9d2b88d
@@ -49396,6 +49716,7 @@ blacklist:
 - vless:s299.kukuss.top:443:30e52776-55ac-3cb4-8d36-e2910f07e2c3
 - vless:s299.sspcccdn.xyz:443:41f4cb15-5a3f-3934-89fe-b4177146adf4
 - vless:s2ray.bot.cd:443:ee5f31d3-b1b3-48b4-87b2-c444abb0cb84
+- vless:s3-m3b.stream.mediavitrina.com:443:852be416-f2dc-4a4f-9e14-b3caa9a78da9
 - vless:s3.lemvuno.ir:2087:ce7efcad-80fe-4645-3053-88677cfb36cc
 - vless:s3.plumstatic.com:443:eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
 - vless:s3.taiwan-3.ccwu.cc:443:03e379c4-3598-4741-a67f-3736b5c394d0
@@ -49406,6 +49727,9 @@ blacklist:
 - vless:s4.kalampolo.com:8745:e9e5f015-811c-4579-8c0b-12266f7ffae8
 - vless:s4.tehranionliine.ir:80:937dde02-4ce6-4f0d-a3be-27aef7d3ef46
 - vless:s4.zynetraq.ir:2087:f96880ee-2505-435e-3e41-1330f92c53bc
+- vless:s47-rel.gamerskadeh.ir:443:058cf952-988c-443b-848e-f6308572b67d
+- vless:s47-sp81-np.gamerskadeh.ir:443:058cf952-988c-443b-848e-f6308572b67d
+- vless:s47-sp81-pr.zarveto.ir:443:058cf952-988c-443b-848e-f6308572b67d
 - vless:s480.gogocs.xyz:443:30e52776-55ac-3cb4-8d36-e2910f07e2c3
 - vless:s482.sspcccdn.xyz:443:30e52776-55ac-3cb4-8d36-e2910f07e2c3
 - vless:s482.wagahaha.xyz:10829:30e52776-55ac-3cb4-8d36-e2910f07e2c3
@@ -49421,6 +49745,8 @@ blacklist:
 - vless:s592.wagahaha.xyz:10829:30e52776-55ac-3cb4-8d36-e2910f07e2c3
 - vless:s593.sspcccdn.xyz:10829:30e52776-55ac-3cb4-8d36-e2910f07e2c3
 - vless:s6.fu-2.ccwu.cc:443:2150219e-b4fa-461e-8d78-ff1db3f05184
+- vless:s61-de1119-npd.gamerskadeh.ir:443:058cf952-988c-443b-848e-f6308572b67d
+- vless:s61-de1119-pr.torvixa.ir:443:058cf952-988c-443b-848e-f6308572b67d
 - vless:s734.csgfw.top:10829:30e52776-55ac-3cb4-8d36-e2910f07e2c3
 - vless:s784.uugfw.top:443:30e52776-55ac-3cb4-8d36-e2910f07e2c3
 - vless:s785.ccgfw.online:443:30e52776-55ac-3cb4-8d36-e2910f07e2c3
@@ -49428,6 +49754,8 @@ blacklist:
 - vless:s8.huangshang.hidns.co:443:5f58b3f5-e785-4d4f-8090-69b7780b5464
 - vless:s849.gogocs.xyz:443:30e52776-55ac-3cb4-8d36-e2910f07e2c3
 - vless:s849.kukuss.top:10829:30e52776-55ac-3cb4-8d36-e2910f07e2c3
+- vless:s87-qozx-215-pr.virelta.ir:443:058cf952-988c-443b-848e-f6308572b67d
+- vless:s87-zhjl-215-np.gamerskadeh.ir:443:058cf952-988c-443b-848e-f6308572b67d
 - vless:s8747.okgfwbackxyz.xyz:10829:30e52776-55ac-3cb4-8d36-e2910f07e2c3
 - vless:s8748.okgg.top:10829:30e52776-55ac-3cb4-8d36-e2910f07e2c3
 - vless:s880.gogocs.xyz:443:30e52776-55ac-3cb4-8d36-e2910f07e2c3
@@ -49436,6 +49764,10 @@ blacklist:
 - vless:s9.femqera.ir:2087:43016669-8351-4224-ac16-fc0ebcd29fd5
 - vless:s9.taiwan-3.ccwu.cc:443:0f82ba4b-3a55-468d-bb89-ec2e25e21699
 - vless:s9.taiwan-3.ccwu.cc:443:7f7170aa-567b-49d6-af23-9b9eec82a0bb
+- vless:s93-uskj-61-np.gamerskadeh.ir:443:058cf952-988c-443b-848e-f6308572b67d
+- vless:s93-xnbi-61-pr.zaverno.ir:443:058cf952-988c-443b-848e-f6308572b67d
+- vless:s99-isvq-29-pr.melqora.ir:443:058cf952-988c-443b-848e-f6308572b67d
+- vless:s99-wssl-29-np.gamerskadeh.ir:443:058cf952-988c-443b-848e-f6308572b67d
 - vless:s9nr8nad1b.claqera.ir:5500:d9aee382-8067-4cac-a536-d87ee8d031ab
 - vless:saar-est3.lalibobi.online:443:7d718630-7a1a-4af8-9332-aa0610634e8a
 - vless:saas.sin.fan:2053:5d7b401c-78fa-4254-872e-6d42bf7e75ec
@@ -49481,6 +49813,7 @@ blacklist:
 - vless:sawyers-debrief.sports-streams.org:443:20fd7bfc-03eb-4499-82b5-250a56487c55
 - vless:sawyers-debrief.sports-streams.org:443:41b1216b-01ba-4da7-83b1-4c7b69c4b213
 - vless:sawyers-debrief.sports-streams.org:443:66840070-92a1-42f5-9fef-9661a7c9dd68
+- vless:sawyers-debrief.sports-streams.org:443:79044830-103f-4cfd-8520-b45a96ef488a
 - vless:sawyers-debrief.sports-streams.org:443:a9cd49f0-72cf-4f97-bf68-7920ed49dab8
 - vless:sawyers-debrief.sports-streams.org:443:b9ab769a-f52a-4b95-bda7-5bdc81d16f48
 - vless:sawyers-debrief.sports-streams.org:443:c26ad11c-958d-427c-a027-89fbe073e84c
@@ -49607,6 +49940,7 @@ blacklist:
 - vless:sevira.helpower.ir:31206:21aa0a89-7d20-4960-81ea-273650463b09
 - vless:sevira.helpower.ir:31206:c9502a43-d870-459d-aea3-3f245f06157f
 - vless:sevira.helpower.ir:31206:d832dfcb-8f92-4298-ad16-0f10002feacb
+- vless:sevira.helpower.ir:31208:d4a78191-5856-4895-8a17-43847d38cb0e
 - vless:sevira.helpower.ir:8445:ba1bb361-3aa6-44aa-9562-1f9124f54a43
 - vless:sevira.helpower.ir:9445:78135704-67f9-4586-8ffd-d1fe541b3c6d
 - vless:sexi.carderrr.com:443:soonteam
@@ -49732,6 +50066,7 @@ blacklist:
 - vless:sky1.tw.fastline0927.com:443:6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
 - vless:sky2.hupcloud.com:1001:8038f7de-9bba-4ebd-8352-556bc7316c11
 - vless:sky2.tw.fastline0927.com:443:fcfa5730-09b4-4d98-bb4b-86cbe9d73d48
+- vless:slimelk.com:443:ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
 - vless:slot4.ipoxxo.online:2083:7e2f4de7-4ba9-4944-8791-809ff49d03dd
 - vless:slot4.ipoxxo.online:443:f54ce397-4e7e-4e24-b815-7f1891a4b511
 - vless:slowkd.sadiepinki.com:443:71091100-c6ed-41fa-84ac-acf7ff9eeb7f
@@ -49896,6 +50231,7 @@ blacklist:
 - vless:speedtest.org:8443:c3571d81-38bd-44a8-9b75-5af8a125fc42
 - vless:speedtest.velaroorts.ir:443:9d8bab78-bd7d-44e9-a5c4-75a71a6d5826
 - vless:speedtestcustom.com:80:240b8e0e-56b3-4b7a-a9e5-7ad323b3e52e
+- vless:spi.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:spiderpanel-production-66af.up.railway.app:443:dd2ca3cd-2dae-4ec5-8af0-20c0b83a1cd4
 - vless:spiderpanel-v2vip007.shiprr.dev:443:2456a2fe-9de5-490f-bbfa-d597bf0c3966
 - vless:spiderpanel-v2vip007.shiprr.dev:443:fa722803-c6cf-4fb9-a257-c07e5838d4df
@@ -50042,6 +50378,7 @@ blacklist:
 - vless:static.142.187.233.167.clients.your-server.de:443:d6bcf81e-a0d7-4fea-902f-b7df31ef6cb2
 - vless:static.144.252.225.46.clients.your-server.de:443:d6bcf81e-a0d7-4fea-902f-b7df31ef6cb2
 - vless:static.146.179.233.167.clients.your-server.de:443:3debd727-ec60-410c-8011-9e77313ff48c
+- vless:static.152.3.18.78.clients.your-server.de:443:95c84a70-d857-47de-bb3d-a5114321cc83
 - vless:static.152.3.18.78.clients.your-server.de:8443:bb7c15fa-c36a-439b-aba1-daaacc9900de
 - vless:static.156.101.98.91.clients.your-server.de:443:fffdad49-b201-4902-bc00-549a1c3d32f3
 - vless:static.158.242.109.65.clients.your-server.de:2091:c384b423-97a0-4c1e-a50d-feda1bf34620
@@ -50247,6 +50584,7 @@ blacklist:
 - vless:static.47.77.238.62.clients.your-server.de:443:04067326-f783-41ec-9bc4-c62d4a4a6e20
 - vless:static.47.77.238.62.clients.your-server.de:443:c478597d-4491-4b9a-b781-0df32bdf1a67
 - vless:static.49.99.78.5.clients.your-server.de:2050:c8794258-7027-4892-8a37-83896207d052
+- vless:static.54.132.13.49.clients.your-server.de:443:95c84a70-d857-47de-bb3d-a5114321cc83
 - vless:static.54.132.13.49.clients.your-server.de:8443:139152d1-eb62-4589-8a81-59691a4f95c2
 - vless:static.54.132.13.49.clients.your-server.de:8443:1a68de36-3279-4ca0-a719-bf082cf27489
 - vless:static.54.132.13.49.clients.your-server.de:8443:378b9a06-4725-426b-87ff-ac08278318d7
@@ -50378,6 +50716,7 @@ blacklist:
 - vless:sub.niggaishere.ir:3030:4f07dc53-a0df-4507-b308-899aad841601
 - vless:sub.niggaishere.ir:41329:4f07dc53-a0df-4507-b308-899aad841601
 - vless:sub.niggaishere.ir:50995:4f07dc53-a0df-4507-b308-899aad841601
+- vless:sub.python100.ir:542:f62c2263-42f8-4e25-9ac7-960105dc5f5e
 - vless:sub.qazrel.ir:8443:c461fb4d-891e-41a4-a1ce-b5434593e750
 - vless:sub.shadowsokstes.workers.dev:2096:70f5d3b8-7d31-4d7d-9467-e43752d66fca
 - vless:sub.skyshopnet.ir:2086:666ff032-2cd9-4713-a34c-29d7a67a99af
@@ -50517,6 +50856,8 @@ blacklist:
 - vless:sw1tzerl4nd.gxcore.net:443:b6ce8a51-19b9-4979-91ba-b4298c26d5fc
 - vless:sw6.yndx-game.com:443:eb83b44c-ad8c-4658-9923-313e59bb4d5e
 - vless:swcdnmega.surverssss.pro:8443:efa9d618-443e-4d9a-9c67-c4b3d9d73995
+- vless:swdell.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
+- vless:swdvv2.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:swe1.baterium.space:443:7d63243c-983e-44db-a1b8-13dc3fd6f7a2
 - vless:swe4.mlbaz.ir:2222:f4e7fdb5-9b1b-44e7-990a-40ee7da9cdc5
 - vless:swe4.mlbaz.ir:8880:237563d5-7a43-4b10-b8c3-e456e974cc31
@@ -50538,6 +50879,7 @@ blacklist:
 - vless:swo2.nexfile.net:4443:a35c508f-4d5d-4531-842e-6e9d43c762c0
 - vless:swself.yandex-api.com:443:1b7ee703-fa08-4305-8469-ae3e30e61e44
 - vless:swself2.yandex-api.com:443:1b7ee703-fa08-4305-8469-ae3e30e61e44
+- vless:swvv.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:swz.proxyplankton.ru:443:054362fb-e485-4a3f-9568-4c5b0f60e074
 - vless:syd5.vpntype.dev:443:aca38037-9e92-4347-8b7a-d6196a57dbde
 - vless:sync.2ml.bid:443:8344360f-0349-4784-a19f-33fd92e89389
@@ -50647,6 +50989,7 @@ blacklist:
 - vless:tickets.betust.net:443:95d0e214-eab0-4701-93ed-fea4f1b56062
 - vless:tidehunter.fonixapp.org:40745:140ae345-e7b8-49f5-8920-85f82085344e
 - vless:tify-binex-join.espikernajafi.ir:2053:2f28ff4e-218d-42de-ed49-960083a48228
+- vless:tile.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:tiles.livemusic.ac:443:31e407b3-6e1e-425f-98ea-fcf8f494c6a0
 - vless:time-and-data.ir:443:316a05e1-6b25-4d2c-9d5a-6e2184cb7528
 - vless:time.is:2096:9ea8c73c-01a3-420f-851b-aa5741b69355
@@ -50658,6 +51001,7 @@ blacklist:
 - vless:time.salphetka.ru:443:92295a0d-b610-4075-85e9-bfab09ec6f3a
 - vless:timete.hagrid-connected.com:443:beda6bd0-7ce4-477a-91f1-860d018dbfcb
 - vless:tiny-leaf-f59f.my-lla-s-a-njo-s-e.workers.dev:443:49d598ee-4dfc-4001-95ca-99a5b6002e3c
+- vless:tk.shopgardy.ir:8443:7a640349-2d9b-4d5a-b42c-555b78fd45c9
 - vless:tk1.high-speed-test-56424.me:443:37615d66-5467-44a3-bc23-f2c3bef7f761
 - vless:tkc9ljjr23a4.dop1000.com:443:24d69f7f-1d1c-46f2-aeab-6df739c77d81
 - vless:tkc9ljjr23a4.dop1000.com:8443:24d69f7f-1d1c-46f2-aeab-6df739c77d81
@@ -50728,7 +51072,9 @@ blacklist:
 - vless:tr-ist-3.koolb.org:443:95e4113c-f99c-4280-a30b-1eedc5677233
 - vless:tr-play.mobileemdad.top:42542:fcbfb2a6-efa9-4d48-953b-f9bb9c4bd097
 - vless:tr-pro.mobistora.ir:1091:4cebda86-2af3-4757-a83f-b31136856884
+- vless:tr-yo.xavqel.ir:31310:6e0c08ba-b77c-4200-9f59-bcefecba7003
 - vless:tr.0a0.uk:443:4a414062-e1b2-496a-bf50-d447e786f3f4
+- vless:tr.devmixa.ir:18139:b9ec45d9-0e0e-41e7-9807-937eebe982fd
 - vless:tr.drive-host.uk:443:af30161a-255f-462f-91a9-e87d469502b3
 - vless:tr.gacvpn.site:443:3f5e89d5-591f-4ac9-b071-b05680b573c3
 - vless:tr.iranbax.com:443:e313427c-da42-4f52-9922-057aa6e5da1e
@@ -50836,6 +51182,7 @@ blacklist:
 - vless:trn19.mobileemdad.top:443:b1ea01b5-2902-4ff6-a64d-fafd20aea9f1
 - vless:trn24.mobileemdad.top:443:7e108c2b-19e7-4b65-865b-2871b1ef4316
 - vless:trn24.mobileemdad.top:443:802dcc27-564f-427e-834c-991bbd160b0c
+- vless:trn24.mobileemdad.top:443:9bb82d23-853a-4fe3-acef-5baab7291174
 - vless:trn24.mobileemdad.top:443:d851e504-54b9-452a-9bab-6a3b821e1189
 - vless:trn26.mobileemdad.top:443:2bca38e7-c6b8-45ca-bfc4-311a359b8154
 - vless:trn26.mobileemdad.top:443:50742bb0-dbde-4e66-a0f2-72c721d57ad6
@@ -50844,6 +51191,7 @@ blacklist:
 - vless:trn33.mobileemdad.top:443:be21521c-ab53-473e-9041-f51888c9906f
 - vless:trn35.mobileemdad.top:443:871d8872-caff-4d13-b69a-b4a6e4c7535d
 - vless:trn36.mobileemdad.top:443:b1ea01b5-2902-4ff6-a64d-fafd20aea9f1
+- vless:trn37.mobileemdad.top:443:054f4679-2dfe-4718-af5c-bcaf267f9eee
 - vless:trn37.mobileemdad.top:443:17930566-4faa-43bc-9ebb-ad63356abd10
 - vless:trn37.mobileemdad.top:443:a2f9003e-dc03-476e-a2f4-94421c8c2c6f
 - vless:trsv1.ranfelo.ir:42542:1b0b1650-5125-43a1-a6bb-9886623f4bf9
@@ -50951,16 +51299,20 @@ blacklist:
 - vless:tun404.app9.ir:8023:5331050a-259c-414f-80e6-7bf10517217b
 - vless:tun7.velnorasrerae.ir:2015:975246d7-14a9-41f3-9142-f9a676ab0466
 - vless:tunel-aaasxa.gamepiu.com:5087:69b9d47e-59a9-4ba3-f8fe-4f581a624dfa
+- vless:tunel-lxxn.povrak.ir:1010:d9a4b599-d3d1-4b93-b092-fee5b294e3f8
 - vless:tunell2027.crackerbinam.org:48312:f47057d5-120d-4b42-b6d6-30469aef6813
 - vless:tunin.nexavps.ir:443:2470c1c2-c301-4605-bcc9-b1035b290610
+- vless:tunin.nexavps.ir:443:47c5636b-1819-4517-9814-484b7a01352d
 - vless:tunin.nexavps.ir:443:9c654da5-6cbf-4bbb-ae53-2a17b3452570
 - vless:tunir.helpower.ir:1098:be4c7ece-85ed-4b41-a8a3-6b5d6d7d7942
 - vless:tunir.helpower.ir:1099:e6ab522f-7fe4-4010-aedc-7c46f67a84b5
 - vless:tunir.helpower.ir:2096:433d1313-366a-40c6-adfa-48cdf287ac60
 - vless:tunir.helpower.ir:2096:9890272e-0c0b-401c-a345-f6128832b8c5
 - vless:tunir.helpower.ir:2097:9890272e-0c0b-401c-a345-f6128832b8c5
+- vless:tunir.helpower.ir:51901:d4a78191-5856-4895-8a17-43847d38cb0e
 - vless:tunir.helpower.ir:8099:433d1313-366a-40c6-adfa-48cdf287ac60
 - vless:tunir.helpower.ir:8099:9890272e-0c0b-401c-a345-f6128832b8c5
+- vless:tunir.helpower.ir:8099:d4a78191-5856-4895-8a17-43847d38cb0e
 - vless:tunir.helpower.ir:8099:e6ab522f-7fe4-4010-aedc-7c46f67a84b5
 - vless:tunir.helpower.ir:8443:ba1bb361-3aa6-44aa-9562-1f9124f54a43
 - vless:tunir.helpower.ir:8444:ba1bb361-3aa6-44aa-9562-1f9124f54a43
@@ -51084,6 +51436,7 @@ blacklist:
 - vless:ui4jta2q6n.lightfastpro.ir:350:d9aee382-8067-4cac-a536-d87ee8d031ab
 - vless:uil434ffsdifjsd.mexicanseed.lol:2096:1a1b6a74-d327-4443-9e7f-3c2d2aaeae49
 - vless:uio.918918.shop:443:603f6524-7a34-473c-94fe-a967b6b25095
+- vless:uisa.sorixset.ir:28729:39bcd21c-264f-4f9c-a137-179dfeea46bb
 - vless:uitestuywe-production.up.railway.app:443:b38c7347-7a51-4e57-85b1-41671457289b
 - vless:uitestytre-production.up.railway.app:443:6a9443a2-b756-21f8-0e91-5eacf9a86382
 - vless:uiuxtestrew-production.up.railway.app:443:7bfc5bc2-4983-48c8-ab04-dd22e9519ebc
@@ -51093,6 +51446,7 @@ blacklist:
 - vless:uk-full.privateip.net:443:b8b1cad2-af20-4e44-9347-49af03908474
 - vless:uk-tube-01.stre4m.net:443:f85ba8bb-a3da-4389-a67a-2b0afde7bbc1
 - vless:uk-tunned.nexavps.ir:443:2470c1c2-c301-4605-bcc9-b1035b290610
+- vless:uk-tunned.nexavps.ir:443:47c5636b-1819-4517-9814-484b7a01352d
 - vless:uk-tunned.nexavps.ir:443:82325aab-fefa-4af2-9977-2ac1a9c32144
 - vless:uk-tunned.nexavps.ir:443:9c654da5-6cbf-4bbb-ae53-2a17b3452570
 - vless:uk.1more.mobileahmadreza.ir:8080:76456f2c-332a-4342-8420-508bb608756d
@@ -51131,6 +51485,10 @@ blacklist:
 - vless:ul-japan1.09vpn.com:8443:8b54a6c7-2544-4a07-9520-b4e5252ba2b7
 - vless:ul-uae2.09vpn.com:80:7996d412-0b2a-4533-bba1-f7531861f1ec
 - vless:ul-uae2.09vpn.com:8443:7996d412-0b2a-4533-bba1-f7531861f1ec
+- vless:ultra.yaghoote-sorkh.ir:5600:596604ed-d207-4fa6-be66-3a5100c69fb1
+- vless:ultra.yaghoote-sorkh.ir:5601:596604ed-d207-4fa6-be66-3a5100c69fb1
+- vless:ultra.yaghoote-sorkh.ir:5602:596604ed-d207-4fa6-be66-3a5100c69fb1
+- vless:ultra.yaghoote-sorkh.ir:5603:596604ed-d207-4fa6-be66-3a5100c69fb1
 - vless:ultrade9.scalenot.com:443:a9326747-fcd9-466d-b451-9495457edfae
 - vless:ultrade9.scalenot.com:443:fe77a8e5-93bc-4465-8352-97c5d0631244
 - vless:ultrafi2.scalenot.com:443:a9326747-fcd9-466d-b451-9495457edfae
@@ -51160,6 +51518,7 @@ blacklist:
 - vless:uqsidi-lt.happy-cozy.com:443:b8eeb3e8-0049-5247-e2d1-cc1f3bb81928
 - vless:urfddtest-production.up.railway.app:443:327ad26c-1501-41b3-9f33-12b85de39d5f
 - vless:urk35.dendi.best:443:02d3da11-b621-4b38-8af5-4b83117cd713
+- vless:url.valuenethealth.ir:443:152ed3d9-5311-1a3f-6221-f7273a0d2ec6
 - vless:url.valuenethealth.ir:443:2d8a9bbe-e3a0-642f-ef53-4dede527b315
 - vless:url.valuenethealth.ir:443:e1d26d48-1485-f0af-3289-c4b4eeead539
 - vless:url.valuenethealth.ir:443:e2503076-9efb-dc26-58ab-015174650b25
@@ -51211,6 +51570,7 @@ blacklist:
 - vless:us1.alligatostore.shop:443:29e64e77-e9db-4578-8937-e283216baa7d
 - vless:us1.cvs-a.com:443:e3479472-3d5d-4142-842a-44a32b501bd7
 - vless:us1.oh-node.com:443:4bcf0215-f07e-4a0b-97e2-7464a565e8f1
+- vless:us1.transitbp2systems.com:443:f1811eb4-f1c0-11f1-992d-bae97b3a6843
 - vless:us10.h1cloud.net:25336:eb49d7c0-b97f-470a-86eb-323587467980
 - vless:us10.ssr.ee:443:9d0a75d2-f747-4afa-b43f-d208af9e8f9a
 - vless:us12.h1cloud.net:25155:62995b2a-8f82-41f8-ac80-dfdfc1253e76
@@ -51343,6 +51703,7 @@ blacklist:
 - vless:v3.xxd-7.ccwu.cc:443:0f82ba4b-3a55-468d-bb89-ec2e25e21699
 - vless:v39r98u5.puoya.ir:2053:69530f2b-9241-0005-98b1-9b6a6e99836d
 - vless:v4.milkmilk.dpdns.org:443:aaba5b4e-9ab3-4d64-acce-63e0cfe69193
+- vless:v4.x99999999x-i.kdns.fr:443:5f58b3f5-e785-4d4f-8090-69b7780b5464
 - vless:v5.20260721-72f1-4608-8e6d-621aa9dbfce2.ccwu.cc:443:e7a235f3-0255-4b62-9155-53d1fcb79e2e
 - vless:v5p.sabermusic.ir:443:eaeb9077-b90c-45e3-a52c-da847f5f86d7
 - vless:v62.electrowizard.ir:5002:41bcd5ea-f90c-4227-ab6f-23de50b0a226
@@ -51529,6 +51890,7 @@ blacklist:
 - vless:vr.ir.paxaro.ir:11850:512dc683-4fb5-4f3a-a0f4-eaf187674134
 - vless:vtbinamvt.crackerbinam.org:42701:98d48aae-9adf-4132-88f0-713ce84b9c6a
 - vless:vv9bo423qfvc.cloudymedia.click:443:fb390da4-00c5-54f1-a1b4-c8e2bb6378c2
+- vless:vvl2.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:vvsvvs.soreanapanel.com:443:913dc759-8639-4890-9bfc-a9acdc5090cf
 - vless:vvv.floorshoping22.com:2087:58ceae57-1ea5-4056-869d-cc10255a5e90
 - vless:vvvv.000-4.kdns.fr:443:33275620-4a54-4c21-b7e2-4297f07ee92d
@@ -51536,12 +51898,14 @@ blacklist:
 - vless:vxc.galardoxtn.ir:443:5f65c1ae-9e7a-48ea-8ecf-6822365cd177
 - vless:w.fugui.us:443:21096a6d-88df-49c7-8882-d09e73b4da95
 - vless:w.geogame.ir:2053:fbda2834-b1e7-4148-afb9-deda31036a30
+- vless:w.manqexa.ir:25565:1597dfa1-3a1e-4c01-be39-4aada0cefb64
 - vless:w2.sylarsun.eu.org:443:dfb18c6f-731a-4898-a1c4-cc36c6055a90
 - vless:w7.20260926-1x.ccwu.cc:443:fa18c8eb-32f1-474f-9b36-8f8e928a3e8c
 - vless:w7sdeq.filimino.ir:2087:69530f2b-9241-4475-98b1-9b6a6e99836d
 - vless:w7tjfftjdt.vk-maps.net:52006:ad297a2b-ae17-4d2d-8fce-e2eafb89b145
 - vless:w8.fllow.ir:2083:2e70d9ae-7906-4e34-a6f9-187987823e0b
 - vless:w907rj.orbitacorp.dev:443:e75ad2eb-6c1f-45ce-8023-f5f10875df66
+- vless:wab22.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:wallop-ibises.cdn-content.com:443:03548fbd-70f9-43a8-827f-3a94424e26a2
 - vless:wallweb-285c.acq.lat:443:285c39ff-a58f-4bd3-b7c7-c1da44396081
 - vless:wallweb-39fb-web-5686cfaf.hosted.cumin.dev:443:39fb741d-6d6f-404a-8d30-74a36bfb5fd6
@@ -51562,6 +51926,9 @@ blacklist:
 - vless:ware.tunnelgate.org:443:4deb9957-e037-4ae2-8892-da357cc6f99f
 - vless:waterlily.moltex.click:443:749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - vless:waw.projectcube.tech:8443:b59f2a1e-e9a0-4faf-b04f-196a3ddabff3
+- vless:wb3.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
+- vless:wb4.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
+- vless:wbam.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:web-production-397a4.up.railway.app:443:default
 - vless:web-production-416e4892.up.railway.app:443:2afe043f-7ab2-465c-b3b1-f1060ff77a7f
 - vless:web-production-6ffd7.up.railway.app:443:19307550-126a-4b8b-a1a3-115197320370
@@ -51592,6 +51959,9 @@ blacklist:
 - vless:web.xhamster.biz.id:443:aaaaaaa1-bbbb-4ccc-accc-eeeeeeeeeee1
 - vless:web2.webbaz.pw:2096:ce8697fc-7075-46c8-ba52-52b4f5d75f5d
 - vless:web3.uferbuslub.com:443:683f302b-ab0f-4778-a85d-51b49ae669a1
+- vless:webam1.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
+- vless:webam2.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
+- vless:webam3.freezen.shop:2053:7cd19b78-82d9-41a7-ab3b-deb35a923496
 - vless:webb.rnko.ir:443:unboundwave
 - vless:webdade.dearhossein-taktaz.ir:2087:bd341433-ca5e-4002-9c3e-cdde79ae5361
 - vless:webdisk.jaggyslawa.org:443:73cb2a0d-e2a9-4e61-a343-f2845e8c272e
@@ -51670,6 +52040,7 @@ blacklist:
 - vless:windytrout.net:2053:37af0181-5598-4aad-a040-d926bcb65757
 - vless:windytrout.net:8443:2c634977-584e-4e1f-b501-1b70c77a6743
 - vless:wit-2ip.gymyoga.ir:443:304c5811-2287-4099-bd6a-221fba76ad08
+- vless:wit-2ip.xorqelo.ir:443:83e25355-f95f-4cba-bb7c-1a3cd0013ada
 - vless:withc.monqela.ir:443:15c69d65-fcf9-456c-a778-85e674dd14e8
 - vless:wjoymoup.blog-cloud.ir:2087:27b53581-e75d-4026-ae31-785e30d7ee7c
 - vless:wl.tw.bridge.daugava-analytics.com:443:34899740-16ab-4f8a-bc13-051cf6f62a86
@@ -51841,6 +52212,7 @@ blacklist:
 - vless:www.pexqelo.ir:443:d06c8427-572c-4802-9743-332685053df9
 - vless:www.pexqelo.ir:443:d7c86d50-e74c-4a29-8499-3f4d49fdfaa0
 - vless:www.pexqelo.ir:443:da6bf21f-29e5-4e47-8c59-2fcf64732881
+- vless:www.pexqelo.ir:443:e290c260-1d5a-4f7b-b62a-3dc957c868e5
 - vless:www.pexqelo.ir:443:e3f8d22a-83bd-4566-ae6f-aaa37afa2fa7
 - vless:www.pexqelo.ir:443:e4dd2767-fbb6-4e9a-b8f4-2dda663d5995
 - vless:www.pexqelo.ir:443:ea1a5024-d601-49c5-90e1-01d91136ba37
@@ -52553,6 +52925,18 @@ blacklist:
 - vless:zardaloo.soblink.workers.dev:2087:62282cac-e061-44e2-b071-3dddd96cb977
 - vless:zavqeron.ir:2053:d2edc028-3452-46b5-8098-c22690cd4549
 - vless:zcfo9mxpjs.jorlima.ir:600:d9aee382-8067-4cac-a536-d87ee8d031ab
+- vless:zeus-2.yaghoote-sabz.ir:5502:596604ed-d207-4fa6-be66-3a5100c69fb1
+- vless:zeus-2.yaghoote-sabz.ir:5503:596604ed-d207-4fa6-be66-3a5100c69fb1
+- vless:zeus-2.yaghoote-sabz.ir:5506:596604ed-d207-4fa6-be66-3a5100c69fb1
+- vless:zeus-2.yaghoote-sabz.ir:5508:596604ed-d207-4fa6-be66-3a5100c69fb1
+- vless:zeus-2.yaghoote-sabz.ir:5510:596604ed-d207-4fa6-be66-3a5100c69fb1
+- vless:zeus-2.yaghoote-sorkh.ir:5501:596604ed-d207-4fa6-be66-3a5100c69fb1
+- vless:zeus-2.yaghoote-sorkh.ir:5503:596604ed-d207-4fa6-be66-3a5100c69fb1
+- vless:zeus-2.yaghoote-sorkh.ir:5504:596604ed-d207-4fa6-be66-3a5100c69fb1
+- vless:zeus-2.yaghoote-sorkh.ir:5505:596604ed-d207-4fa6-be66-3a5100c69fb1
+- vless:zeus-2.yaghoote-sorkh.ir:5506:596604ed-d207-4fa6-be66-3a5100c69fb1
+- vless:zeus-2.yaghoote-sorkh.ir:5511:596604ed-d207-4fa6-be66-3a5100c69fb1
+- vless:zeus-2.yaghoote-sorkh.ir:5513:596604ed-d207-4fa6-be66-3a5100c69fb1
 - vless:zfapi.zalolink.com:11802:57beeeb0-03fc-4fc9-94da-7604488a7134
 - vless:zfapi.zalolink.com:30322:57beeeb0-03fc-4fc9-94da-7604488a7134
 - vless:zfapi.zalolink.com:35460:57beeeb0-03fc-4fc9-94da-7604488a7134
@@ -54549,6 +54933,7 @@ blacklist:
 - vmess:135.148.47.240:80:deafc56d-ba76-4ff2-b3b3-a9335b0982e0
 - vmess:135.181.41.63:31908:3f8a796e-d433-4c2c-e88a-9655cd380e5e
 - vmess:136.175.178.176mgmg.xhtk.cc:443:23b3724b-3d90-2074-a5bf-09388a9806b7
+- vmess:136.176.200.15:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:136.176.200.6:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:136.243.83.105:46277:aa8a26cd-94f4-4f11-a3b3-48f30a127627
 - vmess:137.175.10.241:38003:418048af-a293-4b99-9b0c-98ca3580dd24
@@ -54604,6 +54989,8 @@ blacklist:
 - vmess:139.59.169.132:49243:96412c98-fcb1-4c5c-9d6f-d8f7fe30191f
 - vmess:139.59.24.215:3389:9c050a86-d612-48f1-ec32-e573df08a1b7
 - vmess:139.59.85.231:8080:7002330d-fe27-4b56-b22f-d7e3eb825fdb
+- vmess:139.64.165.146:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:139.64.165.6:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:139.64.166.25:443:03fcc618-b93d-6796-6aed-8a38c975d581
 - vmess:139.99.135.182:80:e7df0582-d168-43af-bfff-90c25af7d085
 - vmess:139.99.236.163:443:572126f8-5301-83c2-0a26-c30ced3db7c4
@@ -54848,6 +55235,7 @@ blacklist:
 - vmess:147.135.213.72:20236:2225ad93-b018-464c-8ec3-b33022668c80
 - vmess:147.135.213.72:20236:9aab7c6b-374f-43a0-a821-b6a5f3d3c326
 - vmess:147.135.213.72:20287:dcbb251a-90f2-454d-bf54-fc5efa789dbd
+- vmess:147.136.86.6:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:147.139.7.144:80:c6747da4-fb2e-4a2a-bdb7-8614bdd6b0b3
 - vmess:147.182.215.158:2082:9211eba6-22f8-4a44-8aba-b3e15d7edfbe
 - vmess:147.185.161.169:443:824c58b1-65ba-4680-a609-663a000dbb92
@@ -54887,6 +55275,7 @@ blacklist:
 - vmess:149.30.232.103:15097:460908b8-de16-42e9-bd0d-191522ab92a5
 - vmess:149.30.232.103:18393:2c1807ce-6a63-4451-9add-a778d2507160
 - vmess:149.30.232.103:31469:5381445d-6ae4-4948-b61a-a16d9498d21b
+- vmess:149.34.243.244:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:149.50.215.238:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:149.50.215.240:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:149.56.95.159:23784:1c78909e-18a8-4c7f-f6a0-e092aae6243f
@@ -54949,11 +55338,16 @@ blacklist:
 - vmess:151.241.19.44:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:151.242.165.160:6233:c3d17f1d-9201-4644-b184-6cd1414c6cc5
 - vmess:151.243.173.119:33736:b3a11068-1a7e-4643-85de-7c82cce46943
+- vmess:151.245.149.15:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:151.245.168.3:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:151.247.44.17:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:151.247.44.6:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:151.247.88.44:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:152.228.145.5:2086:f6361af8-bb8f-4609-bf5d-3fc0f688f47b
 - vmess:152.228.191.232:443:572126f8-5301-83c2-0a26-c30ced3db7c4
 - vmess:152.228.191.232:443:91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
 - vmess:152.228.229.14:443:b28bd4c0-86e3-11ed-ae56-e341819d545b
+- vmess:152.233.20.225:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:152.67.218.38:443:b5e9480a-b7aa-40a4-f9a7-5299b5e363b4
 - vmess:152.67.251.232:443:e537f2f5-2a0c-4f59-92c9-832ca6433bf3
 - vmess:152.67.254.16:43815:7a9f026f-f7a8-40ca-f2f9-3b380c287c0d
@@ -55003,6 +55397,7 @@ blacklist:
 - vmess:154.37.223.105:22926:1a8f32ce-387e-44fc-dde9-acb04f7613a6
 - vmess:154.37.223.56:52080:f1ac5c82-00a4-400b-bb20-530c91b7c5bb
 - vmess:154.47.19.225:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:154.47.19.45:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:154.47.21.54:8099:fa1897db-1925-4c86-a495-939a959af900
 - vmess:154.64.239.22:26421:9fa732d6-dcd6-47bb-c255-094bad71765d
 - vmess:154.64.243.19:38533:9bc23ccf-4769-4e9a-b278-2dfa8d9ef425
@@ -55104,14 +55499,18 @@ blacklist:
 - vmess:157.254.193.68:10020:f1f45005-f074-430b-a4db-7109f50c3bce
 - vmess:157.254.227.87:443:5b411308-d796-4694-b58d-d252e35bb475
 - vmess:157.254.231.31:443:56380b67-e2fe-49d1-a9dd-6c3a422b8e8c
+- vmess:157.254.251.17:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:157.90.20.18:443:6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
 - vmess:158.101.146.3:54516:6d0b24b6-6622-44b2-8da0-ef1e67651325
 - vmess:158.101.150.139:2095:e94c706a-235f-4663-e214-edfa052f256e
 - vmess:158.101.7.8:80:95b45c49-f5c0-4959-bb64-2b8fbc4a869c
 - vmess:158.160.180.165:24212:c58c1205-b308-416f-8503-c04557abf93d
 - vmess:158.160.211.200:11556:e2733dbc-1bc6-4835-b90a-447806f9efcd
+- vmess:158.173.134.208:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:158.173.196.72:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:158.173.198.6:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:158.173.246.98:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:158.173.247.130:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:158.178.239.36:46236:056cbc6a-8a51-4d1d-b825-555f4a269f64
 - vmess:158.178.239.36:63360:2dbf7b63-01d3-4e4c-b4e8-0aaf44d0afc4
 - vmess:158.180.228.226:443:9b456c2a-f2c1-45e1-87a9-b7628b04bb24
@@ -55488,8 +55887,10 @@ blacklist:
 - vmess:162.19.226.84:80:a4025f5a-3beb-435d-895d-f89209c3b2de
 - vmess:162.19.237.33:2053:db22f124-5247-4c1a-ab22-f99a43c31e12
 - vmess:162.19.82.57:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:162.251.60.11:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:162.251.60.97:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:162.251.61.46:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:162.251.61.62:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:162.251.62.115:22324:04621bae-ab36-11ec-b909-0242ac120002
 - vmess:162.251.62.31:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:162.251.62.35:1270:5c040f1d-45db-43bd-8d46-e4950e433735
@@ -55571,6 +55972,7 @@ blacklist:
 - vmess:167.88.62.51:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:167.88.62.56:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:167.88.62.69:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:167.88.63.35:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:167.88.63.37:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:167.88.63.39:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:167.88.63.47:1270:5c040f1d-45db-43bd-8d46-e4950e433735
@@ -55598,7 +56000,10 @@ blacklist:
 - vmess:169.150.208.48:18000:f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - vmess:169.150.208.83:18000:f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - vmess:169.150.208.84:18000:f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- vmess:169.197.140.227:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:169.197.141.159:443:ee716238-0808-4db5-a6be-145dab475114
+- vmess:169.197.141.169:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:169.197.141.74:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:169.197.142.22:18000:f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - vmess:169.197.142.68:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:169.197.143.116:22324:04621bae-ab36-11ec-b909-0242ac120002
@@ -55647,9 +56052,12 @@ blacklist:
 - vmess:172.111.36.126:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:172.111.36.137:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:172.111.36.147:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:172.111.36.149:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:172.111.36.205:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:172.111.36.244:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:172.111.36.253:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:172.111.38.100:22324:04621bae-ab36-11ec-b909-0242ac120002
+- vmess:172.111.38.196:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:172.111.38.246:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:172.204.8.10:550:81bbca70-a35f-487e-88a4-8bd5856b10a5
 - vmess:172.232.103.186:22324:04621bae-ab36-11ec-b909-0242ac120002
@@ -55670,6 +56078,7 @@ blacklist:
 - vmess:172.238.96.215:2053:9a1a05d9-69be-45d3-e326-c6621edf7b31
 - vmess:172.245.106.236:23567:94b804fa-f7f0-4105-9544-ec667c876bee
 - vmess:172.245.106.236:52080:069b590d-895b-4707-bf71-7c204c3f6e77
+- vmess:172.252.128.42:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:172.252.72.140:48859:08673fea-ef78-4a5f-9e43-658d32b64276
 - vmess:172.64.103.211:443:1052f24e-7b09-45eb-b0c5-d858eb124192
 - vmess:172.64.104.143:2095:417d27fb-cb93-3bd8-9bf7-71cd91319821
@@ -56065,8 +56474,11 @@ blacklist:
 - vmess:172.99.190.12:22324:04621bae-ab36-11ec-b909-0242ac120002
 - vmess:172.99.190.207:55577:e922d485-98a7-475a-9a47-cde3722ac82e
 - vmess:172.99.190.209:443:03fcc618-b93d-6796-6aed-8a38c975d581
+- vmess:173.208.207.210:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:173.208.51.193:20086:b1726eb2-271b-4cb6-bae8-37647e78b776
 - vmess:173.211.42.221:29633:f808ff53-b475-415d-840a-f05cb6af85f3
+- vmess:173.232.182.123:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:173.232.182.168:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:173.245.49.10:8443:a6a37e04-5e81-44c9-be53-baa3ff46eb8b
 - vmess:173.245.49.111:8443:a6a37e04-5e81-44c9-be53-baa3ff46eb8b
 - vmess:173.245.49.141:8443:a6a37e04-5e81-44c9-be53-baa3ff46eb8b
@@ -56151,6 +56563,7 @@ blacklist:
 - vmess:178.157.57.166:15003:edf4c847-3164-4d63-ab9b-c98acba96f1e
 - vmess:178.175.135.155:443:7e4219ae-8bf1-4f79-902b-4f259c64533d
 - vmess:178.208.178.6:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:178.208.186.6:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.208.87.144:10473:cbf8bb76-803d-4e5c-9fdb-f1c405be4cc6
 - vmess:178.208.87.144:45015:21f54c15-c624-460a-d6f3-95bb2041ea4a
 - vmess:178.239.144.185:2050:07838ddb-54ba-43dc-b9fa-02c430cef4a4
@@ -56165,24 +56578,36 @@ blacklist:
 - vmess:178.63.237.148:2053:c69fd960-c455-4a05-88d1-d83e9431bc76
 - vmess:178.63.237.148:2053:de3fae7b-a2c4-4517-8198-6b18ac8e6d09
 - vmess:178.63.237.158:2053:2d4dd672-180f-415c-9035-e2fc461dd95a
+- vmess:178.83.114.105:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:178.83.114.107:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.114.114:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:178.83.114.116:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.114.15:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.114.17:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.114.24:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:178.83.114.26:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:178.83.114.33:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.114.35:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.114.42:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.114.44:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:178.83.114.51:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.114.53:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.114.60:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.114.62:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.114.69:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.114.6:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:178.83.114.71:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:178.83.114.78:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.114.80:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:178.83.114.87:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.114.89:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.114.8:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.114.96:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.114.98:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.83.45.29:38998:48422300-458f-4dbb-b0f5-96f45450ab9f
+- vmess:178.83.96.15:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:178.93.212.195:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:178.93.212.78:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:178.95.176.16:2086:f6361af8-bb8f-4609-bf5d-3fc0f688f47b
 - vmess:178.95.224.6:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:179.254.95.57:26032:804334e2-04ca-434c-8311-3ccee8218175
@@ -56266,6 +56691,7 @@ blacklist:
 - vmess:185.146.173.59:80:1052f24e-7b09-45eb-b0c5-d858eb124192
 - vmess:185.146.173.82:80:d967ffca-de90-4daa-bd00-d527e5bae11f
 - vmess:185.148.104.118:443:6c168fcc-2231-4f3b-8c1e-f6391692df4a
+- vmess:185.156.110.20:660:1936ace2-4dfb-4b86-a8e9-1b3af9cf520a
 - vmess:185.16.110.212:8880:b209dfbf-6bb0-30b2-a77a-286e230466b5
 - vmess:185.160.24.45:80:54ac298f-7cbf-400c-8dc2-520b03f030f1
 - vmess:185.162.228.110:443:c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
@@ -56383,6 +56809,7 @@ blacklist:
 - vmess:185.233.203.113:443:db50a20e-7ff5-4e70-948f-17cc9ca7c154
 - vmess:185.24.255.24:80:80abb903-24e0-4dbd-9c2f-a57e9a267555
 - vmess:185.242.161.206:25212:43a988d1-8c8c-4303-9e03-8d651de6f376
+- vmess:185.242.5.218:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:185.242.87.161:55254:00af6fd7-799c-43ef-e852-fc0675fb3c9c
 - vmess:185.246.152.159:443:5f72f180-b21b-4b7a-8484-240759012604
 - vmess:185.250.38.63:550:0c6abb66-660e-4db9-9e64-3a2625639278
@@ -56406,6 +56833,8 @@ blacklist:
 - vmess:186.190.215.4:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:186.190.215.75:443:03fcc618-b93d-6796-6aed-8a38c975d581
 - vmess:186.190.215.93:22324:04621bae-ab36-11ec-b909-0242ac120002
+- vmess:186.241.190.6:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:186.241.190.8:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:187.54.52.254:14455:601cb3b6-a056-40cb-a8fe-90832111fca2
 - vmess:188.114.96.145:80:43dcdce1-3cea-4193-bc8d-90b92071d779
 - vmess:188.114.96.19:2095:2c3cee3a-67b5-43ec-848d-c5ce0a7e3352
@@ -56805,6 +57234,7 @@ blacklist:
 - vmess:2001:bc8:32d7:30b::201:40011:bd7c5633-70df-4d6d-b104-a3e9580498f7
 - vmess:202.153.4.171:31172:2bb735a0-b26e-4628-9f1a-23a6661b1275
 - vmess:202.47.89.133:53548:3a03613b-bbac-4a22-bee6-2c9a751a2761
+- vmess:202.50.253.33:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:202.61.141.130:443:aba50dd4-5484-3b05-b14a-4661caf862d5
 - vmess:202.64.124.252:80:58d4ad2b-82d5-4847-b88c-889de4d38c19
 - vmess:202.78.162.5:443:118287d2-e968-42e1-80d0-12fa2f5d38d6
@@ -57045,6 +57475,7 @@ blacklist:
 - vmess:212.32.248.38:45754:d46fd92b-a9db-41f3-c0dd-6ba95cee8252
 - vmess:212.43.156.143:443:db50a20e-7ff5-4e70-948f-17cc9ca7c154
 - vmess:212.47.250.77:919:a3aabbed-7636-41a6-8263-c6aadd723d29
+- vmess:212.60.154.15:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:212.64.193.83:34162:7cf5af29-7bc3-44b6-9269-dd67f295def3
 - vmess:212.74.39.64:8080:446e349f-9007-4d3a-9e0d-2456e128cfab
 - vmess:212.74.39.64:8080:891db494-d44d-4e3d-9df4-b9267ebd6a80
@@ -57087,6 +57518,7 @@ blacklist:
 - vmess:216.122.186.8:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:216.128.136.23:8881:db5afae4-ac23-41a6-8378-f307a9a47436
 - vmess:216.128.176.166:28809:ebca559c-a4a1-4062-9453-6412d8ff5255
+- vmess:216.152.149.160:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:216.152.152.187:22324:04621bae-ab36-11ec-b909-0242ac120002
 - vmess:216.167.20.110:17034:4c3a066a-33fe-44d4-8683-f31fd2d5cd34
 - vmess:216.167.34.227:45979:23bdf6df-c482-46d0-c0f4-5a98d534ea11
@@ -57097,6 +57529,8 @@ blacklist:
 - vmess:217.142.138.61:80:ac1b933d-afff-4487-93ef-f57130a55dff
 - vmess:217.160.45.31:8880:4e186678-fcca-4325-e4bc-b2916bdf6708
 - vmess:217.182.76.202:443:2e68015f-a8b2-4893-a7a3-4edb19b178d9
+- vmess:217.216.246.8:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:217.217.207.8:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:217.217.212.17:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:217.60.151.22:33744:339d3d71-51cb-44dc-84fa-2ea9583adb10
 - vmess:217.60.183.95:33744:b3a11068-1a7e-4643-85de-7c82cce46943
@@ -57169,6 +57603,7 @@ blacklist:
 - vmess:23.227.38.26:443:c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
 - vmess:23.227.38.27:443:c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
 - vmess:23.227.38.38:443:40d496a6-ceeb-4096-baeb-4cc52b205621
+- vmess:23.227.38.38:443:9379fea0-006d-4fd3-8e35-d45a5af72aa2
 - vmess:23.227.38.38:443:c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
 - vmess:23.227.38.39:443:4612618c-24cd-4379-9924-cfdf3d61fa5a
 - vmess:23.227.38.39:443:56a2188b-2ab7-402c-b9b8-34847fdf0958
@@ -57306,7 +57741,10 @@ blacklist:
 - vmess:31.76.11.83:26662:57160c16-b7db-40d8-bd06-ced30edd4df6
 - vmess:31.76.11.83:50551:57160c16-b7db-40d8-bd06-ced30edd4df6
 - vmess:31.76.11.83:55969:049a57b9-4913-4f9f-9cda-a861989ee59d
+- vmess:31.77.117.17:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:31.77.223.21:443:db50a20e-7ff5-4e70-948f-17cc9ca7c154
+- vmess:31.77.75.78.sslip.io:2096:55eb34d8-5d1a-4417-9ef8-93d7afdbf721
+- vmess:31.77.75.78:2096:55eb34d8-5d1a-4417-9ef8-93d7afdbf721
 - vmess:31.77.8.97:110:8e9687fc-a3a7-414a-8676-8e2136797cfe
 - vmess:31.77.8.97:110:d2d8601b-c14b-42c6-b8ea-33889bce152a
 - vmess:31.77.8.97:110:e8758bf0-c234-4809-89f7-25fd868316d0
@@ -57445,18 +57883,24 @@ blacklist:
 - vmess:37.48.102.95:42066:147e8924-4079-4125-be5f-15b3d0462c4d
 - vmess:37.59.112.70:80:dc23b36a-b723-43c8-b5ac-e756592d6400
 - vmess:37.72img.xyz:443:81d93f62-15a2-4994-adb9-0b5d906aac7e
+- vmess:38.107.226.154:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:38.107.226.17:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.107.226.227:22324:04621bae-ab36-11ec-b909-0242ac120002
 - vmess:38.107.226.227:443:03fcc618-b93d-6796-6aed-8a38c975d581
 - vmess:38.107.226.5:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.107.234.57:80:567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+- vmess:38.109.228.102:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.109.228.113:21809:a6179475-489c-4bcc-b05c-481386295b93
+- vmess:38.109.228.232:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.11.69.48:30004:418048af-a293-4b99-9b0c-98ca3580dd24
 - vmess:38.11.9.173:37008:418048af-a293-4b99-9b0c-98ca3580dd24
 - vmess:38.110.1.246:18000:f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - vmess:38.111.114.153:14812:0146fc40-5962-4e9a-b36a-2b606d001467
 - vmess:38.114.120.12:47567:cda5dfaa-99e8-42d6-9f0b-6ef30f76e92c
+- vmess:38.114.120.212:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.114.123.42:18000:f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - vmess:38.12.83.217:30002:418048af-a293-4b99-9b0c-98ca3580dd24
+- vmess:38.121.43.235:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.128.66.212:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.128.66.241:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.128.66.249:1270:5c040f1d-45db-43bd-8d46-e4950e433735
@@ -57473,6 +57917,7 @@ blacklist:
 - vmess:38.174.162.114:38003:418048af-a293-4b99-9b0c-98ca3580dd24
 - vmess:38.207.164.31:26925:5840ab2d-ab59-4eb0-9dea-122d0fbbd2d9
 - vmess:38.209.115.187:41740:2afede5a-ff2d-4c98-8767-1849e34aa9d0
+- vmess:38.22.17.16:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.22.17.197:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.22.17.251:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.22.17.64:1270:5c040f1d-45db-43bd-8d46-e4950e433735
@@ -57511,16 +57956,21 @@ blacklist:
 - vmess:38.63.17.164:30000:418048af-a293-4b99-9b0c-98ca3580dd24
 - vmess:38.64.138.135:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.64.138.187:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:38.64.138.84:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:38.68.134.111:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.68.135.131:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.72img.xyz:443:81d93f62-15a2-4994-adb9-0b5d906aac7e
 - vmess:38.75.137.27:22324:04621bae-ab36-11ec-b909-0242ac120002
 - vmess:38.84.201.53:32080:2d8f4b86-93e5-449d-834e-fd026ad38579
+- vmess:38.86.135.159:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.86.135.210:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.91.100.16:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.91.100.228:443:03fcc618-b93d-6796-6aed-8a38c975d581
 - vmess:38.91.100.69:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:38.91.101.201:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.91.106.159:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.91.106.182:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:38.91.107.11:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.91.107.188:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:38.91.107.49:18000:f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - vmess:38.91.107.57:1270:5c040f1d-45db-43bd-8d46-e4950e433735
@@ -57567,6 +58017,7 @@ blacklist:
 - vmess:4.182.7.0:8081:ec65b970-dce5-4ff1-9ec4-95ea0b01b15c
 - vmess:4.240.73.55:14118:d513bfb2-b7c2-4dc6-a3f9-55145f198705
 - vmess:4.72img.xyz:443:81d93f62-15a2-4994-adb9-0b5d906aac7e
+- vmess:40.160.12.168:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:40.160.16.216:443:03fcc618-b93d-6796-6aed-8a38c975d581
 - vmess:40.160.16.219:443:03fcc618-b93d-6796-6aed-8a38c975d581
 - vmess:40.160.6.81:10019:da1f1cfc-1fab-4127-f5db-0b83701b6669
@@ -57693,6 +58144,7 @@ blacklist:
 - vmess:45.39.230.71:41086:7e790904-7aaa-46f2-8606-69f30580957e
 - vmess:45.39.255.99:2053:d49a2534-7ac4-429f-879d-de48296d19b4
 - vmess:45.39.33.10:8443:4d6997cf-7856-4aab-85e5-f22169e56e65
+- vmess:45.43.206.35:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:45.58.152.70:30000:418048af-a293-4b99-9b0c-98ca3580dd24
 - vmess:45.58.174.92:443:418048af-a293-4b99-9b0c-98ca3580dd24
 - vmess:45.63.116.75:2087:023979f5-b0c7-4a1a-8a76-70490d352f61
@@ -58087,6 +58539,7 @@ blacklist:
 - vmess:5.159.49.75:40983:0681e610-f1b3-4083-9a0e-7f1e9e0fafc0
 - vmess:5.160.131.158:80:8e5dcb02-f31f-45c1-a1db-2739aad2a737
 - vmess:5.160.131.227:9022:11c9da87-198b-40d5-a83e-546e8c73a50e
+- vmess:5.160.144.128:443:c3077668-699b-40ad-93df-b6c55f7a97cb
 - vmess:5.161.105.171:80:5e9d0956-4f00-45ce-cb2f-f35d7c9b71aa
 - vmess:5.161.106.72:40969:2fb9f60e-d4dc-458b-e3b2-d9b44f9bbd9e
 - vmess:5.161.106.72:50978:89e6248b-0152-4317-a6ed-b6a0cf41f2cb
@@ -58253,6 +58706,7 @@ blacklist:
 - vmess:57.128.164.21:80:10029c03-5d2f-4185-aab2-cbf91eef7361
 - vmess:57.128.164.21:80:6c443cb3-9fe8-45e6-a86f-ef6ed19d481e
 - vmess:57.128.164.21:80:bda82bcd-f6e2-46ae-9552-673f0b87ac30
+- vmess:57.128.164.21:80:d94c0c3e-94cc-4177-ae6d-9a2ead84cd97
 - vmess:57.128.184.119:443:03fcc618-b93d-6796-6aed-8a38c975d581
 - vmess:57.128.184.127:443:03fcc618-b93d-6796-6aed-8a38c975d581
 - vmess:57.128.189.143:443:03fcc618-b93d-6796-6aed-8a38c975d581
@@ -58354,7 +58808,9 @@ blacklist:
 - vmess:62.60.220.107:9007:e1a60374-d92f-41c6-b8cd-c0145bce0b52
 - vmess:62.60.245.128:18188:7ba52802-3108-4cfa-8d44-917965ff61dd
 - vmess:62.93.164.113:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:62.93.166.180:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:62.93.166.184:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:62.93.176.10:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:63.180.248.105:1003:e147fa91-0c93-4bf8-af6c-02ca5179f585
 - vmess:63.181.37.22:1003:86ddeb8d-288e-4399-b496-3e8f2ca45247
 - vmess:64.112.42.73:443:4946f776-0af3-49f3-acad-d157475d253e
@@ -58366,6 +58822,7 @@ blacklist:
 - vmess:64.188.117.165:443:db50a20e-7ff5-4e70-948f-17cc9ca7c154
 - vmess:64.188.82.159:443:db50a20e-7ff5-4e70-948f-17cc9ca7c154
 - vmess:64.188.97.153:443:db50a20e-7ff5-4e70-948f-17cc9ca7c154
+- vmess:64.204.147.150:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:64.225.109.206:2082:48264b45-64b8-4e9f-8a88-cef41f20c736
 - vmess:64.32.13.37:443:4dc574eb-94e8-439e-aad6-4d74df1a38c5
 - vmess:64.32.8.216:443:418048af-a293-4b99-9b0c-98ca3580dd24
@@ -58425,6 +58882,7 @@ blacklist:
 - vmess:66.154.113.180:443:1c3fb1c0-1204-49db-b842-f72d50f014c1
 - vmess:66.154.113.180:443:235e318a-8bcb-4480-b256-7b65cc5d0b0a
 - vmess:66.163.113.176:22324:04621bae-ab36-11ec-b909-0242ac120002
+- vmess:66.163.114.233:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:66.163.115.23:443:03fcc618-b93d-6796-6aed-8a38c975d581
 - vmess:66.163.117.58:22324:04621bae-ab36-11ec-b909-0242ac120002
 - vmess:66.163.117.58:443:03fcc618-b93d-6796-6aed-8a38c975d581
@@ -58460,6 +58918,7 @@ blacklist:
 - vmess:67.220.74.250:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:67.220.74.86:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:67.220.85.46:18000:f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- vmess:67.220.95.246:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:67.220.95.3:0:f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - vmess:67.220.95.3:18000:f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - vmess:67.220.95.49:1270:5c040f1d-45db-43bd-8d46-e4950e433735
@@ -58475,10 +58934,12 @@ blacklist:
 - vmess:68.67.199.107:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:68.67.199.114:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:68.67.199.116:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:68.67.199.123:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:68.67.199.125:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:68.67.199.132:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:68.67.199.134:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:68.67.199.150:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:68.67.199.26:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:68.67.199.33:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:68.67.199.35:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:68.67.199.6:11371:5c040f1d-45db-43bd-8d46-e4950e433735
@@ -58528,6 +58989,7 @@ blacklist:
 - vmess:77.92.151.66:26215:6c8f5cfb-75f2-45b4-887c-59f909ef61ba
 - vmess:77.92.151.89:2053:55401d73-6988-4943-92fd-9bebfedbd739
 - vmess:77.v2ray1.xyz:443:17b2a313-37a0-4945-a8e4-e63375506b4a
+- vmess:78.105.114.15:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:78.111.102.232:3389:9c050a86-d612-48f1-ec32-e573df08a1b7
 - vmess:78.135.77.145:1114:78c8ab17-814e-4c10-a642-f616c9be979d
 - vmess:78.135.77.91:25020:nitro_skybot@
@@ -58540,6 +59002,7 @@ blacklist:
 - vmess:78.47.131.39:8081:822a646e-6f69-4758-9008-494e137e26ac
 - vmess:78.47.131.39:8443:4d598e48-234f-4c60-fdd3-fa90e084770d
 - vmess:78.ae1.indevs.in:80:0c6b96bc-5e3a-4500-8497-6dead1965609
+- vmess:79.127.141.119:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:79.132.133.38:54458:31b022f2-5441-4e9a-ffe7-43fee7ab0688
 - vmess:79.133.126.233:8443:6acc18fb-2cfb-40f8-a795-f6fea701cc44
 - vmess:79.133.126.86:2083:5be9cd41-d66c-4ffa-903b-f99ac830f444
@@ -58823,6 +59286,7 @@ blacklist:
 - vmess:8.222.222.64:80:7e7f8398-bd39-49d8-9ce6-e48ffef463dd
 - vmess:8.6.112.0:2083:e6395c20-4571-4b34-d6b1-55a5d36e49ea
 - vmess:8.8.8.8:53:d13fc2f5-3e05-4795-81eb-44143a09e552
+- vmess:80.174.120.17:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:80.240.252.241:443:db50a20e-7ff5-4e70-948f-17cc9ca7c154
 - vmess:80.74.25.110:443:db50a20e-7ff5-4e70-948f-17cc9ca7c154
 - vmess:80.93.217.193:2083:b4904296-5df5-430c-9849-22bef703174c
@@ -58845,6 +59309,7 @@ blacklist:
 - vmess:82.152.192.21:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:82.152.197.167:20003:1c7b2d6c-ddd8-4944-9329-d0eb6eb64686
 - vmess:82.152.197.167:20004:1c7b2d6c-ddd8-4944-9329-d0eb6eb64686
+- vmess:82.153.62.35:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:82.197.69.131:39674:5a89386a-827b-4f54-8778-2f1b5122c6ef
 - vmess:82.198.246.214:180:d13fc2f5-3e05-4795-81eb-44143a09e552
 - vmess:82.198.246.233:180:d13fc2f5-3e05-4795-81eb-44143a09e552
@@ -58856,6 +59321,7 @@ blacklist:
 - vmess:82.198.246.9:180:d13fc2f5-3e05-4795-81eb-44143a09e552
 - vmess:82.22.99.6:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:82.29.132.9:20086:b2c61f53-a359-429c-900e-255f02def6be
+- vmess:82.40.51.17:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:82.40.62.115:41547:60379c1b-7aee-475c-a5f3-ad10ee01a0d1
 - vmess:82.40.62.170:8080:68b26471-6252-49f0-9b23-0eb5191d4ea8
 - vmess:82.40.62.191:35823:6adff010-82b6-4bb2-ac90-9f66d3c42836
@@ -58909,6 +59375,11 @@ blacklist:
 - vmess:87.236.215.157:9081:f732eba3-a91f-46cb-aab0-ab5b860c8e2a
 - vmess:87.254.31.23:41647:aae02fcc-179b-4edc-aa69-6878ff29d01c
 - vmess:87.82.206.15:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:87.82.206.17:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:87.82.61.24:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:87.83.235.6:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:87.83.235.8:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:87.86.208.15:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:88.151.194.96:16730:72de9632-04ca-46c7-be62-41b876c7bc8e
 - vmess:88.151.194.96:34862:442489dc-669e-46ac-9fc4-45873d3824ff
 - vmess:88.198.104.211:443:6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
@@ -58931,6 +59402,7 @@ blacklist:
 - vmess:89.163.247.25:30001:b8aedf50-c4f5-4255-b73d-3779db661d70
 - vmess:89.169.13.60:28838:b9d3c414-89cc-455d-b717-10c7ca1665a1
 - vmess:89.218.15.100:10000:b644c39c-959b-11ef-9636-37042336d259
+- vmess:89.222.112.196:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:89.223.95.77:22324:04621bae-ab36-11ec-b909-0242ac120002
 - vmess:89.31.120.192:443:44537595-9ccc-4b83-8936-5f9ad3229019
 - vmess:89.39.161.157:443:03fcc618-b93d-6796-6aed-8a38c975d581
@@ -59001,7 +59473,11 @@ blacklist:
 - vmess:91.108.146.32:443:1fcf7664-a923-4a71-90f6-ff212fbb062e
 - vmess:91.108.152.89:3051:7b752188-1bc0-466f-b1a9-1f840f3c3aed
 - vmess:91.132.197.5:443:418048af-a293-4b99-9b0c-98ca3580dd24
+- vmess:91.134.35.106:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:91.134.35.19:11371:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:91.134.35.39:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:91.134.35.72:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:91.134.54.237:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:91.134.8.100:443:03fcc618-b93d-6796-6aed-8a38c975d581
 - vmess:91.134.8.101:443:03fcc618-b93d-6796-6aed-8a38c975d581
 - vmess:91.134.8.102:443:03fcc618-b93d-6796-6aed-8a38c975d581
@@ -59048,6 +59524,7 @@ blacklist:
 - vmess:91.99.2.86:8880:9a99466d-58ee-4f97-8a8b-cb0bd3d786a1
 - vmess:91.99.72.205:285:3622fa34-2468-4335-be66-5befc20ddee0
 - vmess:92.112.126.22:8443:39372035-3320-4537-a031-303120313030
+- vmess:92.113.194.8:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:92.223.44.168:20118:e9f666fb-12d9-4f1b-e9e6-3e48e615e714
 - vmess:92.223.61.25:80:22aa72b1-605b-4807-8a81-fb414cbb409c
 - vmess:92.243.64.36:443:b04394ff-1a23-4a5a-d4d4-53f6007f84e1
@@ -59125,7 +59602,9 @@ blacklist:
 - vmess:95.164.4.140:52937:71820e62-7b99-4ed9-a836-1e0f814c33a1
 - vmess:95.164.69.27:80:cd4a6d0d-4b26-4ee1-8a42-c2878b5c3b2a
 - vmess:95.164.90.133:443:db50a20e-7ff5-4e70-948f-17cc9ca7c154
+- vmess:95.173.217.122:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:95.174.71.96:3331:57e0cb4d-eae5-48ec-8091-149dc2b309e0
+- vmess:95.177.87.46:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:95.177.87.46:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:95.177.87.56:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:95.179.160.117:2087:92afc96e-63c9-420a-9a5c-410f529d8b23
@@ -59304,6 +59783,7 @@ blacklist:
 - vmess:ausbeb7vtjqr13wy.v.3dns.vip:443:545a503ba94849b38105e6a0fbc493e8
 - vmess:ausbeb7vtjqr13wy.v.3dns.vip:443:88888888-8888-8888-8888-888888888888
 - vmess:auth.speedtest.net:443:03fcc618-b93d-6796-6aed-8a38c975d581
+- vmess:auto-fish-denied-spatial.trycloudflare.com:443:430a785b-5eaf-42a8-83c0-7f08aa42639a
 - vmess:avgobeat.org:443:ee716238-0808-4db5-a6be-145dab475114
 - vmess:awlix4.pcjxq.digital:8443:9dcb8d73-cc0b-4fcc-a12d-d7affb56267c
 - vmess:aws-beijing-1.dnspro.icu:20022:72528103-0642-30c0-a2b3-8aa77a73cec9
@@ -59515,6 +59995,7 @@ blacklist:
 - vmess:cdn-cloudflare455.korvexe.ir:2095:8000e374-6b7f-4bbf-b45f-2272657ed5f9
 - vmess:cdn.anymath.ir:80:a222c4e3-645a-4051-b62f-ddec1b2ef8e9
 - vmess:cdn.sfacg.uk:2083:ac251237-576f-40c8-a543-554960c958b1
+- vmess:cdn.shop.mygharehshop.ir:16460:94aee461-1980-42c2-bfa9-c54147380ca9
 - vmess:cdnde.irteyz.today:443:3b5e258e-8c5e-45d3-b7d2-02c8f5fc0bb2
 - vmess:cdnjs.com:443:6b880b07-e952-4c0b-b4a3-6c9ac4cf9d3f
 - vmess:cdns.doon.eu.org:443:1f46fd94-aad5-4880-a355-a909e34c65de
@@ -59717,8 +60198,11 @@ blacklist:
 - vmess:dashboard.nixamarket.top:12427:e261deb9-98ec-4231-8744-4afe0ecfebc0
 - vmess:dashboard.nixamarket.top:12427:fd69c3a6-bba8-4888-a639-c9214d3d99d6
 - vmess:dashboard.nixcmarket.top:36822:f739ccf8-7587-418d-9d1e-8b8d07dcfbe6
+- vmess:dashboard.nixonthost.top:41042:3fd49554-8fcd-427d-9836-3387ece35eb4
 - vmess:dashboard.nixonthost.top:41042:81c88f46-231b-4a9f-bc7b-8cfd9be5c21f
 - vmess:dashboard.nixonthost.top:41042:9fe2f79b-4312-400d-af97-926f48e93b95
+- vmess:dashboard.nixonthost.top:41042:ab388638-8e56-48ac-961e-bd66fa952785
+- vmess:dashboard.nixonthost.top:41042:d11d427d-8d10-4ef9-b45e-444f884cd06b
 - vmess:dashboard.nixonthost.top:41042:d7128f34-c8c0-43e7-ab1a-03fc291a803f
 - vmess:dashboard.nixonvhost.top:36822:f5a1ea85-6a36-41d1-ac46-b971ef23a42f
 - vmess:dashboard.nixrmarket.top:18434:ac56138a-8398-41ca-a793-10f8e325aefc
@@ -60311,6 +60795,7 @@ blacklist:
 - vmess:hn1xxwdhvzivjlpd.v.3dns.vip:443:185229d401c34fc988127db14324c98b
 - vmess:ho.duravexv.ir:10380:b1b0fef2-b2fc-4265-9512-524c34d3700c
 - vmess:hohm.microsoft.com:443:2b214122-1906-428a-bbb7-a039cbb7cd5c
+- vmess:hohm.microsoft.com:443:4612618c-24cd-4379-9924-cfdf3d61fa5a
 - vmess:hohm.microsoft.com:443:56a2188b-2ab7-402c-b9b8-34847fdf0958
 - vmess:hohm.microsoft.com:443:e3eba3ac-5bea-409f-ac5c-6c964e04d0c4
 - vmess:hong.1.povrak.ir:47014:29c6f854-2068-4899-8d68-7a5f0ffb92d1
@@ -60440,9 +60925,12 @@ blacklist:
 - vmess:irhms03.dongfeng.cfd:443:fa5b55cd-cafc-4de0-a4c8-722e02a9f58e
 - vmess:irpnl.janebx.ir:444:523d8d78-411a-4849-b17f-ccff6bcbf564
 - vmess:irr.seervexo.ir:4056:f2cedb5b-f863-44fc-9f21-f106077b65af
+- vmess:irusahfz.pudnox.ir:12345:ace4f09e-0c9d-4af0-8783-4baf121ecacd
 - vmess:irvideo.cfd:443:e537f2f5-2a0c-4f59-92c9-832ca6433bf3
 - vmess:irx-maxuup.ir.maxuup.fun:3040:88f9d297-44e1-a6d2-3875-9914bb45f96e
 - vmess:irx-maxuup.ir.maxuup.fun:3480:88f9d297-44e1-a6d2-3875-9914bb45f96e
+- vmess:isiai-1-1-----1------1----1-1--2-3-2------2------2.kafsh-topakin.ir:8080:1df60b27-cf63-4f5b-b948-c48889dfb7e8
+- vmess:isiai-1-1-----1------1----1-1--2-3-2------2------2.kafsh-topakin.ir:8080:a04e5114-689e-4666-a2e0-4ae2e494932e
 - vmess:isroisuagfstpkpj.v.3dns.vip:443:a263bd66-828f-45ee-9197-ffc801ab019c
 - vmess:iu44nxj-g04.jp02-e3-vm0.entry.fr0528.art:11776:d687b024-a5cf-3433-8d06-1c99e2e28821
 - vmess:iu49q4j-g04.jp02-e3-vm0.entry.fr0528.art:11776:d687b024-a5cf-3433-8d06-1c99e2e28821
@@ -60543,6 +61031,7 @@ blacklist:
 - vmess:kalavryta.org:443:03fcc618-b93d-6796-6aed-8a38c975d581
 - vmess:kampong.org:443:03fcc618-b93d-6796-6aed-8a38c975d581
 - vmess:kapelleng.com:443:03fcc618-b93d-6796-6aed-8a38c975d581
+- vmess:karaj.romapanel.ir:2074:db0803d8-d9a3-4688-8306-43e04ffdb506
 - vmess:karemddert-production.up.railway.app:443:5ce30b34-b2ca-4651-8600-ad217f62e866
 - vmess:kbd17k34br3haoj2.v.3dns.vip:443:e4cfeb24-c58f-4813-b0c8-d2b6b52cd244
 - vmess:kbondxw9lifci4h4.v.3dns.vip:443:88888888-8888-8888-8888-888888888888
@@ -60632,6 +61121,7 @@ blacklist:
 - vmess:leviko-br6130.shopingggg.ir:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:leviko-br6188.shopingggg.ir:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:leviko-fr6835.shopingggg.ir:1270:5c040f1d-45db-43bd-8d46-e4950e433735
+- vmess:leviko-gb3794.shopingggg.ir:11371:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:leviko-gb5585.shopingggg.ir:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:leviko-gb9114.shopingggg.ir:1270:5c040f1d-45db-43bd-8d46-e4950e433735
 - vmess:leviko-ie6364.shopingggg.ir:59236:2387bfbc-10a6-4bd7-dc55-7cba954ce6e8
@@ -60749,6 +61239,7 @@ blacklist:
 - vmess:me6.movieseryalirani.ir:57361:ed815caa-bff1-4419-8c61-1d108eabaf1f
 - vmess:me7.movieseryalirani.ir:57361:d0b164f6-f805-42a2-bf59-f30c6c4ff0b2
 - vmess:meroiy.icu:443:03fcc618-b93d-6796-6aed-8a38c975d581
+- vmess:mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev:443:2aef2302-fc3f-4e92-81c4-0edea047d6ff
 - vmess:mh7r5ardl0z5jtgy.v.3dns.vip:443:f23bb427c1f94373876c2f43e9f790f3
 - vmess:mhzedir.qzz.io:4584:7f84b1ef-b804-4d50-9079-17183bf46172
 - vmess:mi4lkpu-g06.jp06-jz-vm0.entry.fr0528.art:28788:2375151e-88f8-3a69-bf57-c462ff20c6d8
@@ -60947,6 +61438,7 @@ blacklist:
 - vmess:nomino.11hi8itbaf.workers.dev:443:3aa71202-a099-49c1-99fc-6662f3335369
 - vmess:nomino.11hi8itbaf.workers.dev:443:6a89a215-22bf-4bd7-9642-b95b2e09583a
 - vmess:nomino.11hi8itbaf.workers.dev:443:a9f4de8b-68f1-44b6-b6a2-1db60940503a
+- vmess:novin.pelnaro.ir:8080:dca503fb-8b4d-4388-ac46-cd2cf1f7e26c
 - vmess:nowibreatheflameseachtimeitalk.fairisfair.ir:8080:cd4ac563-40d6-4825-885b-a4d9422a3fd8
 - vmess:npfwckei7p3n4x5l.v.3dns.vip:443:1d84e480-8fd2-4fae-96de-e46fe36ffe86
 - vmess:npmjs.com:443:telegram-channel-freewireguard
@@ -61270,6 +61762,7 @@ blacklist:
 - vmess:sada.seervexo.ir:1995:0b3be258-3456-444c-9ecb-2e77e62ef2e0
 - vmess:sada.seervexo.ir:1995:8896c158-a596-4b0a-a32e-9491e1e62339
 - vmess:sareikela.com:443:03fcc618-b93d-6796-6aed-8a38c975d581
+- vmess:sarmsakhnadarim.909080.savfasf.ir:41787:e088de8e-8a04-4edc-b7a7-2cdbab0d242b
 - vmess:sbl2.shabijichang.com:80:c458695d-6908-45c3-9512-e0c46418454c
 - vmess:sbskwkekeoepeojskxoeoeooo.vahidzhv.ir:40864:2ffe4ed0-b9d1-445b-80f2-3ed06a0b36d0
 - vmess:scheretest01.sobhsepid.com:443:3df270df-3e80-5315-8f4c-bcefc86de371
@@ -61296,6 +61789,7 @@ blacklist:
 - vmess:serv3.savalanservice.com:443:a088c7fa-8819-42aa-a5c3-aed4ec70dae2
 - vmess:server31.beheshtbaneh.com:8880:4154143c-bbba-47a4-9f79-c2ed087cbcc9
 - vmess:server32.beheshtbaneh.com:8880:044ba8ed-7285-472a-bc14-fb91dc6be4c9
+- vmess:sevira.helpower.ir:31210:268484ea-7fd5-4758-a9c9-518876e81a01
 - vmess:sew.shadoww345.ir:7447:36b80cff-dfc2-430c-8ed7-5799485cd588
 - vmess:sfo1.nuker.biz:443:d5862d3a-154f-43c9-bfa4-335361c020ba
 - vmess:sg-full.privateip.net:443:ecb90d6e-1bbf-42ec-a742-822fad6936da
@@ -61518,6 +62012,7 @@ blacklist:
 - vmess:trf-nld.ip-static.com:5006:de3aeea2-d8af-4fea-afdc-4d8a451f4d1f
 - vmess:trtr1.dfsah.org:3667:7fce633b-3ef1-4f2e-9db1-b704bd4e0526
 - vmess:tsfzhjmbvtakzhve.v.3dns.vip:443:75f02dc9df7042a084bfd303537ae3e3
+- vmess:tst.irtst.goalir.co.uk:8880:96a2be27-b178-40ee-962d-60b0d553bcb2
 - vmess:tst00.paydar.site:443:014ee7ce-1d68-44bf-bfa5-638cb94769ba
 - vmess:tst00.paydar.site:443:8f48fcdb-66d8-4966-a185-04dd6c95041c
 - vmess:ttr2.dfsah.org:3667:7fce633b-3ef1-4f2e-9db1-b704bd4e0526
@@ -62100,6 +62595,7 @@ blacklist:
 - vmess:xsmlqr4auuopmsmn.v.3dns.vip:443:edd281f6-71e4-4c1e-ac6b-a1c52e2e1270
 - vmess:xt.ylks01.eu.org:2095:b710770a-fdaf-41fb-bbe4-68a6c41e2605
 - vmess:xuedinge.cycmpr.com:443:65a6c5f1-1bf0-4bcb-d7a6-ecae45263b40
+- vmess:xuipanel.ahbpanel.ir:42075:dadbcaaa-9400-4e33-9039-f35e85654646
 - vmess:xvon.fast.hosting-ip.com:80:39dbe83a-3dac-43e7-8c14-97270749f420
 - vmess:xxrenderxx.onrender.com:443:60d95d79-0355-4593-a669-933c29cf9e64
 - vmess:xxxccfrt.922922.shop:80:bce0c7cb-08d1-46a7-b77b-7bff8b46252f
